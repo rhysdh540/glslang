@@ -1352,7 +1352,7 @@ void TBuiltIns::initialize(int version, EProfile profile, const SpvVersion& spvV
     }
 
     // GL_AMD_shader_trinary_minmax
-    if (profile != EEsProfile) {
+    if (profile != EEsProfile && version >= 130) {
         commonBuiltins.append(
             "float min3(float, float, float);"
             "vec2  min3(vec2,  vec2,  vec2);"
@@ -9328,7 +9328,7 @@ void TBuiltIns::identifyBuiltIns(int version, EProfile profile, const SpvVersion
             symbolTable.setFunctionExtensions("addInvocationsExclusiveScanNonUniformAMD",   1, &E_GL_AMD_shader_ballot);
         }
 
-        if (profile != EEsProfile) {
+        if (profile != EEsProfile && version >= 130) {
             symbolTable.setFunctionExtensions("min3", 1, &E_GL_AMD_shader_trinary_minmax);
             symbolTable.setFunctionExtensions("max3", 1, &E_GL_AMD_shader_trinary_minmax);
             symbolTable.setFunctionExtensions("mid3", 1, &E_GL_AMD_shader_trinary_minmax);
