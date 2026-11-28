@@ -850,7 +850,7 @@ public:
     {
         switch (language) {
         case EShLangGeometry:
-            return isPipeInput();
+            return ! patch && isPipeInput();
         case EShLangTessControl:
             return ! patch && (isPipeInput() || isPipeOutput());
         case EShLangTessEvaluation:
@@ -2346,7 +2346,12 @@ public:
     bool isInconsistentGLPerVertexMember(const TString& name) const
     {
         if (name == "gl_SecondaryPositionNV" ||
-            name == "gl_PositionPerViewNV")
+            name == "gl_PositionPerViewNV" ||
+            name == "gl_ViewportMask" ||
+            name == "gl_SecondaryViewportMaskNV" ||
+            name == "gl_ViewportMaskPerViewNV" ||
+            name == "gl_ViewportIndex" ||
+            name == "gl_Layer")
             return true;
         return false;
     }

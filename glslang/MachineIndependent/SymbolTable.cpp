@@ -751,6 +751,8 @@ bool TType::sameStructType(const TType& right, int* lpidx, int* rpidx) const
         }
         if (li < structure->size() && ri < right.structure->size()) {
             if ((*structure)[li].type->getFieldName() == (*right.structure)[ri].type->getFieldName()) {
+                if ((*structure)[li].type->hiddenMember() || (*right.structure)[ri].type->hiddenMember())
+                    continue;
                 if (*(*structure)[li].type != *(*right.structure)[ri].type)
                     return false;
             } else {

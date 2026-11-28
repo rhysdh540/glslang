@@ -788,7 +788,8 @@ void TParseContext::makeEditable(TSymbol*& symbol)
 bool TParseContext::isIoResizeArray(const TType& type) const
 {
     return type.isArray() &&
-           ((language == EShLangGeometry    && type.getQualifier().storage == EvqVaryingIn) ||
+           ((language == EShLangGeometry    && type.getQualifier().storage == EvqVaryingIn &&
+                ! type.getQualifier().patch) ||
             (language == EShLangTessControl && type.getQualifier().storage == EvqVaryingOut &&
                 ! type.getQualifier().patch) ||
             (language == EShLangFragment && type.getQualifier().storage == EvqVaryingIn &&
