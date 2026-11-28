@@ -331,7 +331,7 @@ extern int yylex(YYSTYPE*, TParseContext&);
 
 %type <interm.type> type_qualifier fully_specified_type type_specifier
 %type <interm.type> single_type_qualifier
-%type <interm.type> image_qualifier image_qualifier_list
+%type <interm.type> image_qualifier image_qualifier_list image_type_specifier image_fully_specified_type
 %type <interm.type> type_specifier_nonarray
 %type <interm.type> struct_specifier
 %type <interm.type> block_heap_inner_structure
@@ -1141,6 +1141,22 @@ parameter_declarator
         $$.loc = $2.loc;
         $$.param = param;
     }
+    | image_type_specifier IDENTIFIER {
+        parseContext.reservedErrorCheck($2.loc, *$2.string);
+        TParameter param = {$2.string, new TType($1), {}};
+        $$.loc = $2.loc;
+        $$.param = param;
+    }
+    | image_type_specifier IDENTIFIER array_specifier {
+        TType* type = new TType($1);
+        type->transferArraySizes($3.arraySizes);
+        parseContext.arrayOfArrayVersionCheck($2.loc, type->getArraySizes());
+        parseContext.arraySizeRequiredCheck($3.loc, *$3.arraySizes);
+        parseContext.reservedErrorCheck($2.loc, *$2.string);
+        TParameter param = { $2.string, type, {} };
+        $$.loc = $2.loc;
+        $$.param = param;
+    }
     ;
 
 parameter_declaration
@@ -1247,6 +1263,16 @@ single_declaration
     | fully_specified_type IDENTIFIER EQUAL initializer {
         $$.type = $1;
         TIntermNode* declNode = parseContext.declareVariable($2.loc, *$2.string, $1, 0, $4);
+        $$.intermNode = parseContext.intermediate.growAggregate(nullptr, declNode, $2.loc);
+    }
+    | image_fully_specified_type IDENTIFIER {
+        $$.type = $1;
+        TIntermNode* declNode = parseContext.declareVariable($2.loc, *$2.string, $1);
+        $$.intermNode = parseContext.intermediate.growAggregate(nullptr, declNode, $2.loc);
+    }
+    | image_fully_specified_type IDENTIFIER array_specifier {
+        $$.type = $1;
+        TIntermNode* declNode = parseContext.declareVariable($2.loc, *$2.string, $1, $3.arraySizes);
         $$.intermNode = parseContext.intermediate.growAggregate(nullptr, declNode, $2.loc);
     }
 
@@ -1788,12 +1814,22 @@ type_specifier
         $$.arraySizes = $3.arraySizes;
         parseContext.typeParametersCheck($1.loc, $$);
     }
-    | type_specifier_nonarray image_qualifier_list {
-        parseContext.requireExtensions($2.loc, 1, &E_GL_EXT_shader_image_load_store, "qualifier after the type");
+    ;
+
+image_type_specifier
+    : type_specifier image_qualifier_list {
+        if (! parseContext.imageQualifierAfterTypeCheck($2.loc, $1))
+            YYABORT;
         $$ = $1;
-        $$.qualifier.precision = parseContext.getDefaultPrecision($$);
-        if (! $$.isImage())
-            parseContext.error($2.loc, "memory qualifiers cannot be used on this type", "", "");
+        parseContext.mergeQualifiers($2.loc, $$.qualifier, $2.qualifier, false);
+    }
+    ;
+
+image_fully_specified_type
+    : fully_specified_type image_qualifier_list {
+        if (! parseContext.imageQualifierAfterTypeCheck($2.loc, $1))
+            YYABORT;
+        $$ = $1;
         parseContext.mergeQualifiers($2.loc, $$.qualifier, $2.qualifier, false);
     }
     ;

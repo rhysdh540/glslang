@@ -13071,6 +13071,17 @@ const TTypeList* TParseContext::recordStructCopy(TStructRecord& record, const TT
     return originStruct;
 }
 
+bool TParseContext::imageQualifierAfterTypeCheck(const TSourceLoc& loc, const TPublicType& publicType)
+{
+    if (! extensionTurnedOn(E_GL_EXT_shader_image_load_store))
+        error(loc, "syntax error, unexpected memory qualifier after the type without GL_EXT_shader_image_load_store", "", "");
+    else if (! publicType.isImage())
+        error(loc, "syntax error, unexpected memory qualifier after a type that is not an image", "", "");
+    else
+        return true;
+    return false;
+}
+
 TLayoutFormat TParseContext::mapLegacyLayoutFormat(const TSourceLoc& loc, TLayoutFormat legacyLayoutFormat, TBasicType imageType)
 {
     TLayoutFormat layoutFormat = ElfNone;

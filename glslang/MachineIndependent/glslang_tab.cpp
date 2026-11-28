@@ -694,87 +694,89 @@ enum yysymbol_kind_t
   YYSYMBOL_non_uniform_qualifier = 570,    /* non_uniform_qualifier  */
   YYSYMBOL_type_name_list = 571,           /* type_name_list  */
   YYSYMBOL_type_specifier = 572,           /* type_specifier  */
-  YYSYMBOL_image_qualifier_list = 573,     /* image_qualifier_list  */
-  YYSYMBOL_image_qualifier = 574,          /* image_qualifier  */
-  YYSYMBOL_array_specifier = 575,          /* array_specifier  */
-  YYSYMBOL_type_parameter_specifier_opt = 576, /* type_parameter_specifier_opt  */
-  YYSYMBOL_type_parameter_specifier = 577, /* type_parameter_specifier  */
-  YYSYMBOL_type_parameter_specifier_list = 578, /* type_parameter_specifier_list  */
-  YYSYMBOL_type_specifier_nonarray = 579,  /* type_specifier_nonarray  */
-  YYSYMBOL_precision_qualifier = 580,      /* precision_qualifier  */
-  YYSYMBOL_struct_specifier = 581,         /* struct_specifier  */
-  YYSYMBOL_582_3 = 582,                    /* $@3  */
-  YYSYMBOL_583_4 = 583,                    /* $@4  */
-  YYSYMBOL_struct_declaration_list = 584,  /* struct_declaration_list  */
-  YYSYMBOL_struct_declaration = 585,       /* struct_declaration  */
-  YYSYMBOL_block_heap_inner_structure = 586, /* block_heap_inner_structure  */
-  YYSYMBOL_587_5 = 587,                    /* $@5  */
-  YYSYMBOL_struct_declaration_no_inline_block_list = 588, /* struct_declaration_no_inline_block_list  */
-  YYSYMBOL_struct_declaration_no_inline_block = 589, /* struct_declaration_no_inline_block  */
-  YYSYMBOL_struct_declarator_list = 590,   /* struct_declarator_list  */
-  YYSYMBOL_struct_declarator = 591,        /* struct_declarator  */
-  YYSYMBOL_initializer = 592,              /* initializer  */
-  YYSYMBOL_initializer_list = 593,         /* initializer_list  */
-  YYSYMBOL_declaration_statement = 594,    /* declaration_statement  */
-  YYSYMBOL_statement = 595,                /* statement  */
-  YYSYMBOL_simple_statement = 596,         /* simple_statement  */
-  YYSYMBOL_demote_statement = 597,         /* demote_statement  */
-  YYSYMBOL_compound_statement = 598,       /* compound_statement  */
-  YYSYMBOL_599_6 = 599,                    /* $@6  */
-  YYSYMBOL_600_7 = 600,                    /* $@7  */
-  YYSYMBOL_statement_no_new_scope = 601,   /* statement_no_new_scope  */
-  YYSYMBOL_statement_scoped = 602,         /* statement_scoped  */
-  YYSYMBOL_603_8 = 603,                    /* $@8  */
-  YYSYMBOL_604_9 = 604,                    /* $@9  */
-  YYSYMBOL_compound_statement_no_new_scope = 605, /* compound_statement_no_new_scope  */
-  YYSYMBOL_statement_list = 606,           /* statement_list  */
-  YYSYMBOL_expression_statement = 607,     /* expression_statement  */
-  YYSYMBOL_selection_statement = 608,      /* selection_statement  */
-  YYSYMBOL_selection_statement_nonattributed = 609, /* selection_statement_nonattributed  */
-  YYSYMBOL_selection_rest_statement = 610, /* selection_rest_statement  */
-  YYSYMBOL_condition = 611,                /* condition  */
-  YYSYMBOL_switch_statement = 612,         /* switch_statement  */
-  YYSYMBOL_switch_statement_nonattributed = 613, /* switch_statement_nonattributed  */
-  YYSYMBOL_614_10 = 614,                   /* $@10  */
-  YYSYMBOL_switch_statement_list = 615,    /* switch_statement_list  */
-  YYSYMBOL_case_label = 616,               /* case_label  */
-  YYSYMBOL_iteration_statement = 617,      /* iteration_statement  */
-  YYSYMBOL_iteration_statement_nonattributed = 618, /* iteration_statement_nonattributed  */
-  YYSYMBOL_619_11 = 619,                   /* $@11  */
-  YYSYMBOL_620_12 = 620,                   /* $@12  */
-  YYSYMBOL_621_13 = 621,                   /* $@13  */
-  YYSYMBOL_for_init_statement = 622,       /* for_init_statement  */
-  YYSYMBOL_conditionopt = 623,             /* conditionopt  */
-  YYSYMBOL_for_rest_statement = 624,       /* for_rest_statement  */
-  YYSYMBOL_jump_statement = 625,           /* jump_statement  */
-  YYSYMBOL_translation_unit = 626,         /* translation_unit  */
-  YYSYMBOL_external_declaration = 627,     /* external_declaration  */
-  YYSYMBOL_function_definition = 628,      /* function_definition  */
-  YYSYMBOL_629_14 = 629,                   /* $@14  */
-  YYSYMBOL_attribute = 630,                /* attribute  */
-  YYSYMBOL_attribute_list = 631,           /* attribute_list  */
-  YYSYMBOL_single_attribute = 632,         /* single_attribute  */
-  YYSYMBOL_spirv_requirements_list = 633,  /* spirv_requirements_list  */
-  YYSYMBOL_spirv_requirements_parameter = 634, /* spirv_requirements_parameter  */
-  YYSYMBOL_spirv_extension_list = 635,     /* spirv_extension_list  */
-  YYSYMBOL_spirv_capability_list = 636,    /* spirv_capability_list  */
-  YYSYMBOL_spirv_execution_mode_qualifier = 637, /* spirv_execution_mode_qualifier  */
-  YYSYMBOL_spirv_execution_mode_parameter_list = 638, /* spirv_execution_mode_parameter_list  */
-  YYSYMBOL_spirv_execution_mode_parameter = 639, /* spirv_execution_mode_parameter  */
-  YYSYMBOL_spirv_execution_mode_id_parameter_list = 640, /* spirv_execution_mode_id_parameter_list  */
-  YYSYMBOL_spirv_storage_class_qualifier = 641, /* spirv_storage_class_qualifier  */
-  YYSYMBOL_spirv_decorate_qualifier = 642, /* spirv_decorate_qualifier  */
-  YYSYMBOL_spirv_decorate_parameter_list = 643, /* spirv_decorate_parameter_list  */
-  YYSYMBOL_spirv_decorate_parameter = 644, /* spirv_decorate_parameter  */
-  YYSYMBOL_spirv_decorate_id_parameter_list = 645, /* spirv_decorate_id_parameter_list  */
-  YYSYMBOL_spirv_decorate_id_parameter = 646, /* spirv_decorate_id_parameter  */
-  YYSYMBOL_spirv_decorate_string_parameter_list = 647, /* spirv_decorate_string_parameter_list  */
-  YYSYMBOL_spirv_type_specifier = 648,     /* spirv_type_specifier  */
-  YYSYMBOL_spirv_type_parameter_list = 649, /* spirv_type_parameter_list  */
-  YYSYMBOL_spirv_type_parameter = 650,     /* spirv_type_parameter  */
-  YYSYMBOL_spirv_instruction_qualifier = 651, /* spirv_instruction_qualifier  */
-  YYSYMBOL_spirv_instruction_qualifier_list = 652, /* spirv_instruction_qualifier_list  */
-  YYSYMBOL_spirv_instruction_qualifier_id = 653 /* spirv_instruction_qualifier_id  */
+  YYSYMBOL_image_type_specifier = 573,     /* image_type_specifier  */
+  YYSYMBOL_image_fully_specified_type = 574, /* image_fully_specified_type  */
+  YYSYMBOL_image_qualifier_list = 575,     /* image_qualifier_list  */
+  YYSYMBOL_image_qualifier = 576,          /* image_qualifier  */
+  YYSYMBOL_array_specifier = 577,          /* array_specifier  */
+  YYSYMBOL_type_parameter_specifier_opt = 578, /* type_parameter_specifier_opt  */
+  YYSYMBOL_type_parameter_specifier = 579, /* type_parameter_specifier  */
+  YYSYMBOL_type_parameter_specifier_list = 580, /* type_parameter_specifier_list  */
+  YYSYMBOL_type_specifier_nonarray = 581,  /* type_specifier_nonarray  */
+  YYSYMBOL_precision_qualifier = 582,      /* precision_qualifier  */
+  YYSYMBOL_struct_specifier = 583,         /* struct_specifier  */
+  YYSYMBOL_584_3 = 584,                    /* $@3  */
+  YYSYMBOL_585_4 = 585,                    /* $@4  */
+  YYSYMBOL_struct_declaration_list = 586,  /* struct_declaration_list  */
+  YYSYMBOL_struct_declaration = 587,       /* struct_declaration  */
+  YYSYMBOL_block_heap_inner_structure = 588, /* block_heap_inner_structure  */
+  YYSYMBOL_589_5 = 589,                    /* $@5  */
+  YYSYMBOL_struct_declaration_no_inline_block_list = 590, /* struct_declaration_no_inline_block_list  */
+  YYSYMBOL_struct_declaration_no_inline_block = 591, /* struct_declaration_no_inline_block  */
+  YYSYMBOL_struct_declarator_list = 592,   /* struct_declarator_list  */
+  YYSYMBOL_struct_declarator = 593,        /* struct_declarator  */
+  YYSYMBOL_initializer = 594,              /* initializer  */
+  YYSYMBOL_initializer_list = 595,         /* initializer_list  */
+  YYSYMBOL_declaration_statement = 596,    /* declaration_statement  */
+  YYSYMBOL_statement = 597,                /* statement  */
+  YYSYMBOL_simple_statement = 598,         /* simple_statement  */
+  YYSYMBOL_demote_statement = 599,         /* demote_statement  */
+  YYSYMBOL_compound_statement = 600,       /* compound_statement  */
+  YYSYMBOL_601_6 = 601,                    /* $@6  */
+  YYSYMBOL_602_7 = 602,                    /* $@7  */
+  YYSYMBOL_statement_no_new_scope = 603,   /* statement_no_new_scope  */
+  YYSYMBOL_statement_scoped = 604,         /* statement_scoped  */
+  YYSYMBOL_605_8 = 605,                    /* $@8  */
+  YYSYMBOL_606_9 = 606,                    /* $@9  */
+  YYSYMBOL_compound_statement_no_new_scope = 607, /* compound_statement_no_new_scope  */
+  YYSYMBOL_statement_list = 608,           /* statement_list  */
+  YYSYMBOL_expression_statement = 609,     /* expression_statement  */
+  YYSYMBOL_selection_statement = 610,      /* selection_statement  */
+  YYSYMBOL_selection_statement_nonattributed = 611, /* selection_statement_nonattributed  */
+  YYSYMBOL_selection_rest_statement = 612, /* selection_rest_statement  */
+  YYSYMBOL_condition = 613,                /* condition  */
+  YYSYMBOL_switch_statement = 614,         /* switch_statement  */
+  YYSYMBOL_switch_statement_nonattributed = 615, /* switch_statement_nonattributed  */
+  YYSYMBOL_616_10 = 616,                   /* $@10  */
+  YYSYMBOL_switch_statement_list = 617,    /* switch_statement_list  */
+  YYSYMBOL_case_label = 618,               /* case_label  */
+  YYSYMBOL_iteration_statement = 619,      /* iteration_statement  */
+  YYSYMBOL_iteration_statement_nonattributed = 620, /* iteration_statement_nonattributed  */
+  YYSYMBOL_621_11 = 621,                   /* $@11  */
+  YYSYMBOL_622_12 = 622,                   /* $@12  */
+  YYSYMBOL_623_13 = 623,                   /* $@13  */
+  YYSYMBOL_for_init_statement = 624,       /* for_init_statement  */
+  YYSYMBOL_conditionopt = 625,             /* conditionopt  */
+  YYSYMBOL_for_rest_statement = 626,       /* for_rest_statement  */
+  YYSYMBOL_jump_statement = 627,           /* jump_statement  */
+  YYSYMBOL_translation_unit = 628,         /* translation_unit  */
+  YYSYMBOL_external_declaration = 629,     /* external_declaration  */
+  YYSYMBOL_function_definition = 630,      /* function_definition  */
+  YYSYMBOL_631_14 = 631,                   /* $@14  */
+  YYSYMBOL_attribute = 632,                /* attribute  */
+  YYSYMBOL_attribute_list = 633,           /* attribute_list  */
+  YYSYMBOL_single_attribute = 634,         /* single_attribute  */
+  YYSYMBOL_spirv_requirements_list = 635,  /* spirv_requirements_list  */
+  YYSYMBOL_spirv_requirements_parameter = 636, /* spirv_requirements_parameter  */
+  YYSYMBOL_spirv_extension_list = 637,     /* spirv_extension_list  */
+  YYSYMBOL_spirv_capability_list = 638,    /* spirv_capability_list  */
+  YYSYMBOL_spirv_execution_mode_qualifier = 639, /* spirv_execution_mode_qualifier  */
+  YYSYMBOL_spirv_execution_mode_parameter_list = 640, /* spirv_execution_mode_parameter_list  */
+  YYSYMBOL_spirv_execution_mode_parameter = 641, /* spirv_execution_mode_parameter  */
+  YYSYMBOL_spirv_execution_mode_id_parameter_list = 642, /* spirv_execution_mode_id_parameter_list  */
+  YYSYMBOL_spirv_storage_class_qualifier = 643, /* spirv_storage_class_qualifier  */
+  YYSYMBOL_spirv_decorate_qualifier = 644, /* spirv_decorate_qualifier  */
+  YYSYMBOL_spirv_decorate_parameter_list = 645, /* spirv_decorate_parameter_list  */
+  YYSYMBOL_spirv_decorate_parameter = 646, /* spirv_decorate_parameter  */
+  YYSYMBOL_spirv_decorate_id_parameter_list = 647, /* spirv_decorate_id_parameter_list  */
+  YYSYMBOL_spirv_decorate_id_parameter = 648, /* spirv_decorate_id_parameter  */
+  YYSYMBOL_spirv_decorate_string_parameter_list = 649, /* spirv_decorate_string_parameter_list  */
+  YYSYMBOL_spirv_type_specifier = 650,     /* spirv_type_specifier  */
+  YYSYMBOL_spirv_type_parameter_list = 651, /* spirv_type_parameter_list  */
+  YYSYMBOL_spirv_type_parameter = 652,     /* spirv_type_parameter  */
+  YYSYMBOL_spirv_instruction_qualifier = 653, /* spirv_instruction_qualifier  */
+  YYSYMBOL_spirv_instruction_qualifier_list = 654, /* spirv_instruction_qualifier_list  */
+  YYSYMBOL_spirv_instruction_qualifier_id = 655 /* spirv_instruction_qualifier_id  */
 };
 typedef enum yysymbol_kind_t yysymbol_kind_t;
 
@@ -789,7 +791,7 @@ typedef enum yysymbol_kind_t yysymbol_kind_t;
 extern int yylex(YYSTYPE*, TParseContext&);
 
 
-#line 793 "glslang_tab.cpp"
+#line 795 "glslang_tab.cpp"
 
 
 #ifdef short
@@ -1111,18 +1113,18 @@ union yyalloc
 #endif /* !YYCOPY_NEEDED */
 
 /* YYFINAL -- State number of the termination state.  */
-#define YYFINAL  503
+#define YYFINAL  506
 /* YYLAST -- Last index in YYTABLE.  */
-#define YYLAST   15643
+#define YYLAST   15657
 
 /* YYNTOKENS -- Number of terminals.  */
 #define YYNTOKENS  516
 /* YYNNTS -- Number of nonterminals.  */
-#define YYNNTS  138
+#define YYNNTS  140
 /* YYNRULES -- Number of rules.  */
-#define YYNRULES  768
+#define YYNRULES  773
 /* YYNSTATES -- Number of states.  */
-#define YYNSTATES  1024
+#define YYNSTATES  1031
 
 /* YYMAXUTOK -- Last valid token kind.  */
 #define YYMAXUTOK   770
@@ -1235,71 +1237,72 @@ static const yytype_int16 yyrline[] =
      864,   868,   873,   877,   881,   885,   889,   893,   897,   904,
      907,   918,   925,   930,   937,   942,   947,   954,   957,   960,
      963,   968,   976,   976,   988,   992,   999,  1004,  1012,  1020,
-    1032,  1035,  1042,  1055,  1075,  1082,  1105,  1120,  1139,  1150,
-    1161,  1171,  1181,  1191,  1200,  1203,  1208,  1213,  1218,  1226,
-    1231,  1237,  1242,  1247,  1256,  1266,  1294,  1303,  1310,  1317,
-    1324,  1331,  1339,  1347,  1357,  1367,  1374,  1384,  1390,  1393,
-    1401,  1405,  1409,  1417,  1427,  1430,  1441,  1444,  1447,  1451,
-    1455,  1459,  1463,  1466,  1471,  1475,  1480,  1488,  1492,  1497,
-    1503,  1509,  1516,  1521,  1526,  1534,  1539,  1551,  1565,  1573,
-    1578,  1583,  1588,  1596,  1604,  1612,  1620,  1628,  1636,  1644,
-    1652,  1660,  1668,  1675,  1682,  1686,  1691,  1696,  1701,  1706,
-    1711,  1716,  1720,  1724,  1728,  1732,  1736,  1742,  1748,  1758,
-    1765,  1768,  1776,  1783,  1791,  1802,  1805,  1812,  1816,  1820,
-    1824,  1831,  1836,  1844,  1848,  1858,  1861,  1867,  1873,  1879,
-    1887,  1897,  1901,  1905,  1909,  1913,  1918,  1922,  1927,  1932,
-    1937,  1942,  1947,  1952,  1957,  1962,  1967,  1973,  1979,  1985,
-    1990,  1995,  2000,  2005,  2010,  2015,  2020,  2025,  2030,  2035,
-    2040,  2045,  2052,  2057,  2062,  2067,  2072,  2077,  2082,  2087,
-    2092,  2097,  2102,  2107,  2112,  2117,  2122,  2127,  2132,  2137,
-    2142,  2147,  2155,  2163,  2171,  2177,  2183,  2189,  2195,  2201,
-    2207,  2213,  2219,  2225,  2231,  2237,  2243,  2249,  2255,  2261,
-    2267,  2273,  2279,  2285,  2291,  2297,  2303,  2309,  2315,  2321,
-    2327,  2333,  2339,  2345,  2351,  2357,  2363,  2369,  2375,  2381,
-    2387,  2393,  2399,  2405,  2411,  2417,  2423,  2429,  2435,  2441,
-    2447,  2453,  2459,  2465,  2471,  2477,  2483,  2489,  2495,  2501,
-    2507,  2513,  2521,  2529,  2537,  2545,  2553,  2561,  2569,  2577,
-    2585,  2593,  2601,  2609,  2615,  2621,  2627,  2633,  2639,  2645,
-    2651,  2657,  2663,  2669,  2675,  2681,  2687,  2693,  2699,  2705,
-    2711,  2717,  2723,  2729,  2735,  2741,  2747,  2753,  2759,  2765,
-    2771,  2777,  2783,  2789,  2795,  2801,  2807,  2813,  2819,  2825,
-    2829,  2833,  2837,  2842,  2847,  2852,  2857,  2862,  2867,  2872,
-    2877,  2882,  2887,  2892,  2897,  2902,  2907,  2913,  2919,  2925,
-    2931,  2937,  2943,  2949,  2955,  2961,  2967,  2973,  2979,  2985,
-    2990,  2995,  3000,  3005,  3010,  3015,  3020,  3025,  3030,  3035,
-    3040,  3045,  3050,  3055,  3060,  3065,  3070,  3075,  3080,  3085,
-    3090,  3095,  3100,  3105,  3110,  3115,  3120,  3125,  3130,  3135,
-    3140,  3145,  3150,  3156,  3162,  3167,  3172,  3177,  3183,  3188,
-    3193,  3198,  3204,  3209,  3214,  3219,  3225,  3230,  3235,  3240,
-    3246,  3252,  3258,  3264,  3269,  3275,  3281,  3287,  3292,  3297,
-    3302,  3307,  3312,  3318,  3323,  3328,  3333,  3339,  3344,  3349,
-    3354,  3360,  3365,  3370,  3375,  3381,  3386,  3391,  3396,  3402,
-    3407,  3412,  3417,  3423,  3428,  3433,  3438,  3444,  3449,  3454,
-    3459,  3465,  3470,  3475,  3480,  3486,  3491,  3496,  3501,  3507,
-    3512,  3517,  3522,  3528,  3533,  3538,  3543,  3549,  3554,  3559,
-    3564,  3570,  3575,  3580,  3585,  3591,  3596,  3601,  3606,  3612,
-    3617,  3622,  3627,  3632,  3637,  3642,  3647,  3652,  3657,  3662,
-    3667,  3672,  3677,  3682,  3687,  3692,  3697,  3702,  3707,  3712,
-    3717,  3722,  3727,  3732,  3738,  3744,  3750,  3756,  3762,  3768,
-    3774,  3781,  3788,  3794,  3800,  3806,  3812,  3819,  3826,  3833,
-    3840,  3845,  3850,  3854,  3860,  3866,  3872,  3876,  3880,  3884,
-    3889,  3907,  3912,  3917,  3925,  3925,  3941,  3941,  3951,  3954,
-    3967,  3970,  3987,  3987,  4003,  4006,  4019,  4041,  4069,  4073,
-    4079,  4084,  4095,  4098,  4104,  4110,  4119,  4122,  4128,  4132,
-    4133,  4139,  4140,  4141,  4142,  4143,  4144,  4145,  4146,  4150,
-    4158,  4159,  4163,  4159,  4177,  4178,  4182,  4182,  4189,  4189,
-    4203,  4206,  4216,  4224,  4235,  4236,  4240,  4243,  4250,  4257,
-    4261,  4269,  4273,  4282,  4285,  4292,  4292,  4312,  4315,  4321,
-    4333,  4345,  4348,  4356,  4356,  4375,  4375,  4397,  4397,  4418,
-    4421,  4427,  4430,  4436,  4440,  4447,  4452,  4457,  4464,  4467,
-    4471,  4475,  4479,  4488,  4492,  4501,  4504,  4507,  4515,  4515,
-    4558,  4563,  4566,  4571,  4574,  4577,  4580,  4585,  4588,  4593,
-    4596,  4601,  4604,  4609,  4612,  4617,  4621,  4626,  4630,  4635,
-    4639,  4646,  4649,  4654,  4657,  4660,  4663,  4666,  4671,  4680,
-    4691,  4696,  4704,  4708,  4713,  4717,  4722,  4726,  4731,  4735,
-    4742,  4745,  4750,  4753,  4756,  4759,  4764,  4767,  4772,  4778,
-    4781,  4784,  4787,  4792,  4796,  4801,  4805,  4810,  4814,  4821,
-    4824,  4829,  4832,  4837,  4840,  4846,  4849,  4854,  4857
+    1032,  1035,  1042,  1055,  1075,  1082,  1105,  1120,  1139,  1144,
+    1150,  1166,  1177,  1187,  1197,  1207,  1216,  1219,  1224,  1229,
+    1234,  1242,  1247,  1253,  1258,  1263,  1268,  1273,  1282,  1292,
+    1320,  1329,  1336,  1343,  1350,  1357,  1365,  1373,  1383,  1393,
+    1400,  1410,  1416,  1419,  1427,  1431,  1435,  1443,  1453,  1456,
+    1467,  1470,  1473,  1477,  1481,  1485,  1489,  1492,  1497,  1501,
+    1506,  1514,  1518,  1523,  1529,  1535,  1542,  1547,  1552,  1560,
+    1565,  1577,  1591,  1599,  1604,  1609,  1614,  1622,  1630,  1638,
+    1646,  1654,  1662,  1670,  1678,  1686,  1694,  1701,  1708,  1712,
+    1717,  1722,  1727,  1732,  1737,  1742,  1746,  1750,  1754,  1758,
+    1762,  1768,  1774,  1784,  1791,  1794,  1802,  1809,  1820,  1829,
+    1838,  1841,  1848,  1852,  1856,  1860,  1867,  1872,  1880,  1884,
+    1894,  1897,  1903,  1909,  1915,  1923,  1933,  1937,  1941,  1945,
+    1949,  1954,  1958,  1963,  1968,  1973,  1978,  1983,  1988,  1993,
+    1998,  2003,  2009,  2015,  2021,  2026,  2031,  2036,  2041,  2046,
+    2051,  2056,  2061,  2066,  2071,  2076,  2081,  2088,  2093,  2098,
+    2103,  2108,  2113,  2118,  2123,  2128,  2133,  2138,  2143,  2148,
+    2153,  2158,  2163,  2168,  2173,  2178,  2183,  2191,  2199,  2207,
+    2213,  2219,  2225,  2231,  2237,  2243,  2249,  2255,  2261,  2267,
+    2273,  2279,  2285,  2291,  2297,  2303,  2309,  2315,  2321,  2327,
+    2333,  2339,  2345,  2351,  2357,  2363,  2369,  2375,  2381,  2387,
+    2393,  2399,  2405,  2411,  2417,  2423,  2429,  2435,  2441,  2447,
+    2453,  2459,  2465,  2471,  2477,  2483,  2489,  2495,  2501,  2507,
+    2513,  2519,  2525,  2531,  2537,  2543,  2549,  2557,  2565,  2573,
+    2581,  2589,  2597,  2605,  2613,  2621,  2629,  2637,  2645,  2651,
+    2657,  2663,  2669,  2675,  2681,  2687,  2693,  2699,  2705,  2711,
+    2717,  2723,  2729,  2735,  2741,  2747,  2753,  2759,  2765,  2771,
+    2777,  2783,  2789,  2795,  2801,  2807,  2813,  2819,  2825,  2831,
+    2837,  2843,  2849,  2855,  2861,  2865,  2869,  2873,  2878,  2883,
+    2888,  2893,  2898,  2903,  2908,  2913,  2918,  2923,  2928,  2933,
+    2938,  2943,  2949,  2955,  2961,  2967,  2973,  2979,  2985,  2991,
+    2997,  3003,  3009,  3015,  3021,  3026,  3031,  3036,  3041,  3046,
+    3051,  3056,  3061,  3066,  3071,  3076,  3081,  3086,  3091,  3096,
+    3101,  3106,  3111,  3116,  3121,  3126,  3131,  3136,  3141,  3146,
+    3151,  3156,  3161,  3166,  3171,  3176,  3181,  3186,  3192,  3198,
+    3203,  3208,  3213,  3219,  3224,  3229,  3234,  3240,  3245,  3250,
+    3255,  3261,  3266,  3271,  3276,  3282,  3288,  3294,  3300,  3305,
+    3311,  3317,  3323,  3328,  3333,  3338,  3343,  3348,  3354,  3359,
+    3364,  3369,  3375,  3380,  3385,  3390,  3396,  3401,  3406,  3411,
+    3417,  3422,  3427,  3432,  3438,  3443,  3448,  3453,  3459,  3464,
+    3469,  3474,  3480,  3485,  3490,  3495,  3501,  3506,  3511,  3516,
+    3522,  3527,  3532,  3537,  3543,  3548,  3553,  3558,  3564,  3569,
+    3574,  3579,  3585,  3590,  3595,  3600,  3606,  3611,  3616,  3621,
+    3627,  3632,  3637,  3642,  3648,  3653,  3658,  3663,  3668,  3673,
+    3678,  3683,  3688,  3693,  3698,  3703,  3708,  3713,  3718,  3723,
+    3728,  3733,  3738,  3743,  3748,  3753,  3758,  3763,  3768,  3774,
+    3780,  3786,  3792,  3798,  3804,  3810,  3817,  3824,  3830,  3836,
+    3842,  3848,  3855,  3862,  3869,  3876,  3881,  3886,  3890,  3896,
+    3902,  3908,  3912,  3916,  3920,  3925,  3943,  3948,  3953,  3961,
+    3961,  3977,  3977,  3987,  3990,  4003,  4006,  4023,  4023,  4039,
+    4042,  4055,  4077,  4105,  4109,  4115,  4120,  4131,  4134,  4140,
+    4146,  4155,  4158,  4164,  4168,  4169,  4175,  4176,  4177,  4178,
+    4179,  4180,  4181,  4182,  4186,  4194,  4195,  4199,  4195,  4213,
+    4214,  4218,  4218,  4225,  4225,  4239,  4242,  4252,  4260,  4271,
+    4272,  4276,  4279,  4286,  4293,  4297,  4305,  4309,  4318,  4321,
+    4328,  4328,  4348,  4351,  4357,  4369,  4381,  4384,  4392,  4392,
+    4411,  4411,  4433,  4433,  4454,  4457,  4463,  4466,  4472,  4476,
+    4483,  4488,  4493,  4500,  4503,  4507,  4511,  4515,  4524,  4528,
+    4537,  4540,  4543,  4551,  4551,  4594,  4599,  4602,  4607,  4610,
+    4613,  4616,  4621,  4624,  4629,  4632,  4637,  4640,  4645,  4648,
+    4653,  4657,  4662,  4666,  4671,  4675,  4682,  4685,  4690,  4693,
+    4696,  4699,  4702,  4707,  4716,  4727,  4732,  4740,  4744,  4749,
+    4753,  4758,  4762,  4767,  4771,  4778,  4781,  4786,  4789,  4792,
+    4795,  4800,  4803,  4808,  4814,  4817,  4820,  4823,  4828,  4832,
+    4837,  4841,  4846,  4850,  4857,  4860,  4865,  4868,  4873,  4876,
+    4882,  4885,  4890,  4893
 };
 #endif
 
@@ -1448,11 +1451,12 @@ static const char *const yytname[] =
   "layout_qualifier", "layout_qualifier_id_list", "layout_qualifier_id",
   "precise_qualifier", "type_qualifier", "single_type_qualifier",
   "storage_qualifier", "non_uniform_qualifier", "type_name_list",
-  "type_specifier", "image_qualifier_list", "image_qualifier",
-  "array_specifier", "type_parameter_specifier_opt",
-  "type_parameter_specifier", "type_parameter_specifier_list",
-  "type_specifier_nonarray", "precision_qualifier", "struct_specifier",
-  "$@3", "$@4", "struct_declaration_list", "struct_declaration",
+  "type_specifier", "image_type_specifier", "image_fully_specified_type",
+  "image_qualifier_list", "image_qualifier", "array_specifier",
+  "type_parameter_specifier_opt", "type_parameter_specifier",
+  "type_parameter_specifier_list", "type_specifier_nonarray",
+  "precision_qualifier", "struct_specifier", "$@3", "$@4",
+  "struct_declaration_list", "struct_declaration",
   "block_heap_inner_structure", "$@5",
   "struct_declaration_no_inline_block_list",
   "struct_declaration_no_inline_block", "struct_declarator_list",
@@ -1490,12 +1494,12 @@ yysymbol_name (yysymbol_kind_t yysymbol)
 }
 #endif
 
-#define YYPACT_NINF (-935)
+#define YYPACT_NINF (-905)
 
 #define yypact_value_is_default(Yyn) \
   ((Yyn) == YYPACT_NINF)
 
-#define YYTABLE_NINF (-763)
+#define YYTABLE_NINF (-768)
 
 #define yytable_value_is_error(Yyn) \
   0
@@ -1504,109 +1508,110 @@ yysymbol_name (yysymbol_kind_t yysymbol)
    STATE-NUM.  */
 static const yytype_int16 yypact[] =
 {
-    5131,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -352,  -282,  -264,
-    -252,  -214,  -200,  -145,  -133,  -935,  -935,  -935,  -935,  -935,
-    -231,  -935,  -935,  -935,  -935,  -935,  -124,  -935,  -935,  -935,
-    -935,  -935,  -349,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -111,   -86,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -350,   -93,  -185,   -62, 10261,  -294,  -935,   -91,  -935,
-    -935,  -935,  -935,  6157,  -935,  -935,  -935,  -935,    18,  -935,
-    -935,  1027,  -935,  -935, 10261,   -59,  -935,  -935,  -935,  6670,
-     -84,  -289,  -274,  -240,  -230,  -194,   -84,  -167,  -298, 15165,
-    -935,   -45,  -382,   -76,  -935,  -340,  -935,   -41,   -38,  7183,
-    -935,  -935,  -935, 10261,   -72,   -71,  -935,  -341,  -935,   -36,
-    -138,  -935,  -935,  -935,  -935, 13701,  -935,  -935,  -935,    10,
-    -935,   -33,  -935,  -935,  -935,   -31,   -67, 10261,  -935,   -34,
-     -37,   -30,  -935,  -338,  -935,  -287,   -35,   -29,   -28,   -27,
-    -260,   -26,   -25,   -24,   -23,   -22,   -21,  -256,   -14,   -18,
-    -935,  -935,   -10,  -270,  -935,   -19, 10261,  -935,   -17,  -935,
-    -239,  -935,  -935,  -235, 11749,  -935,  -305,  1540,  -935,  -935,
-     -13,  -935,  -935,  -935,  -344,  -335,  -935, 12237,  -303,  -935,
-     -44,  -935, 13701, 13701,  -935, 13701,  -935,  -935,  -935,  -935,
-   13701,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -285,  -935,  -935,  -935,    -6,  -232, 14189,    -3,  -935,
-   13701,  -935,     1,  -316,  -935,    -2,   -38,     3,  -935,  -363,
-     -84,  -935,   -20,  -935,  -358,     8,  -159, 13701,  -158,  -935,
-    -175,  -154,  -187,  -153,     6,  -152,   -84,  -935, 14677,  -935,
-    -148, 13701,    -1,  -298,  -935,  7696,   -15,  8209,  -935,   -15,
-    -935, 10261, 13701,  -935,  -382,  -935,   -12,  -935,  -935,   -77,
-    -117,  -276,  -336,  -130,   -11,    -9,   -16,    23,    25,  -337,
-      13,  -935, 12725,  -935,    12,  -935,  -935,    20,    17,    21,
-    -935,    24,    28,    29, 13213,    30, 13701,    26,    31,    32,
-      34,    35,  -266,  -935,  -935,  -114,  -935,   -93,    38,     1,
-    -935,  -935,  -935,  -935,  -935,  2053,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  5644,    41, 12237,    -2, 12237,
-    -290, 10773,  -935,  -935, 12237, 10261,  -935,  -935,  -935,  -225,
-      14,  -935,  -935,  -935,    15, 13701,    16,  -935,  -935, 13701,
-      49,  -935,  -935,  -935, 13701,  -935,  -935,  -935,  -348,  -935,
-    -935,  -220,    42,  -935,  -935,  -935,  -935,  -935,  -935,  -213,
-    -935,  -211,  -935,  -935,  -198,    45,  -935,  -935,  -935,  -935,
-    -189,  -935,  -188,  -935,  -935,  -935,  -935,  -935,  -186,  -935,
-      48,  -935,  -184,    56,  -181,    42,  -935,     7,  -177,  -935,
-      69,    70,  -935,  -935,  -935,   -15,   -33,  -100,  -935,  -935,
-    -935,   -99,  8722,  -935,  -935,  -935, 13701, 13701, 13701, 13701,
-   13701, 13701, 13701, 13701, 13701, 13701, 13701, 13701, 13701, 13701,
-   13701, 13701, 13701, 13701, 13701,  -935,  -935,  -935,    73,  -935,
-    2566,  -935,  -935,  -935,  2566,  -935, 13701,  -935,  -935,   -98,
-   13701,  -134,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935, 13701, 13701,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935, 12237,
-    -935,  -935,   -64,  -935,  9235,  -935, 13701,  -935,    75,    65,
-    -935,  -935,  -935,  -935,  -935,  -229,  -224,  -935,  -345,  -935,
-    -358,  -935,  -358,  -935, 13701, 13701,  -935,  -175,  -935,  -175,
-    -935,  -187,  -187,  -935,    36,     6,  -935, 14677,  -935, 13701,
-    -935,  -935, 10261,   -94,    -2,   -15,  -935,  -935,  -935,  -935,
-    -935,  -935,   -77,   -77,  -117,  -117,  -276,  -276,  -276,  -276,
-    -336,  -336,  -130,   -11,    -9,   -16,    23,    25, 13701,  -935,
-    2566,  4618,    33,  4105,  -176,  -935,  -174,  -935,  -935,  -935,
-    -935,  -935, 11261,  -935,  -935,  -935,  -935,    81,  -935,    46,
-    -935,  -173,  -935,  -172,  -935,  -169,  -935,  -165,  -935,  -164,
-    -162,  -935, 10261,  9748,  -935,  -935,  -935,   -58,    77,    65,
-      51,    85,    87,  -935,  -935,  4618,    86,  -935,  -935,  -935,
-    -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-   13701,  -935,    82,  3079, 13701,  -935,    84,    91,    52,    92,
-    3592,  -935,    94,  -935, 12237,  -935,  -935,  -935,  -161, 13701,
-    3079,    86,  -935,  -935,  2566,  -935,    89,    65,  -935,  -935,
-    2566,    90,  -935,  -935
+    5145,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -313,  -257,  -248,
+    -207,  -205,  -203,  -185,  -152,  -905,  -905,  -905,  -905,  -905,
+    -141,  -905,  -905,  -905,  -905,  -905,  -119,  -905,  -905,  -905,
+    -905,  -905,  -363,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -137,  -110,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -348,  -164,  -136,  -115, 10275,  -253,  -905,    11,  -905,
+    -905,  -905,  -905,  6171,  -905,  -905,  -905,  -905,   -97,  -156,
+    -905,  -905,  1041,  -905,  -905, 10275,  -109,  -905,  -905,  -905,
+    6684,   -95,  -161,  -155,  -151,  -150,  -149,   -95,  -139,  -283,
+   15179,  -905,   -48,  -393,   -67,  -905,  -345,  -905,   -31,   -21,
+    7197,  -905,  -905,  -905, 10275,    17,   -56,   -55,  -905,  -905,
+    -262,  -905,  -905,  -905,    20,  -905,  -905,   -20,  -129,  -905,
+    -905,   -17,  -905, 13715,   -17,  -905,  -905,  -905,   -15,   -51,
+   10275,  -905,   -22,   -19,   -18,  -905,  -340,  -905,  -337,   -16,
+     -13,   -12,   -11,  -256,   -10,    -9,    -8,    -7,    -6,    -5,
+    -232,     6,    -4,  -905,  -905,     8,  -274,  -905,    -1, 10275,
+    -905,    -3,  -905,  -221,  -905,  -905,  -218, 11763,  -905,  -318,
+    1554,  -905,  -905,     7,  -905,  -905,  -905,  -305,    20,   -17,
+    -286,  -905, 12251,  -265,  -905,  -905,   -47,  -905,     3, 13715,
+   13715,  -905, 13715,  -905,  -905,  -905,  -905, 13715,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -285,  -905,
+    -905,  -905,    13,  -217, 14203,    12,  -905, 13715,  -905,    15,
+    -321,     3,   -21,    18,  -905,  -352,   -95,  -905,    -2,  -905,
+    -355,    14,  -135, 13715,  -133,  -905,  -168,  -126,  -180,  -122,
+      21,  -121,   -95,  -905, 14691,  -905,  -120, 13715,    19,  -283,
+    -905,  7710,     1,  8223,  -905,     1,  -905, 10275, 13715,  -905,
+    -393,  -905,     9,  -905,  -905,   -54,  -366,  -271,  -342,   -64,
+      10,    23,    25,    31,    33,  -351,    24,  -905, 12739,  -905,
+      26,  -905,  -905,    28,    27,    36,  -905,    29,    30,    40,
+   13227,    34, 13715,    43,    44,    53,    58,    60,  -231,  -905,
+    -905,   -60,  -905,  -164,    35,    15,  -905,  -905,  -905,  -905,
+    -905,  2067,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  5658,    32, 12251,     3,     3, 12251,  -261, 10787,  -905,
+    -905, 12251, 10275,  -905,  -905,  -905,  -213,  -347,  -905,  -905,
+    -905,    39, 13715,    41,  -905,  -905, 13715,    52,  -905,  -905,
+    -905, 13715,  -905,  -905,  -905,  -362,  -905,  -905,  -195,    62,
+    -905,  -905,  -905,  -905,  -905,  -905,  -194,  -905,  -191,  -905,
+    -905,  -190,    65,  -905,  -905,  -905,  -905,  -182,  -905,  -181,
+    -905,  -905,  -905,  -905,  -905,  -179,  -905,    67,  -905,  -178,
+      71,  -177,    62,  -905,  -287,  -174,  -905,    81,    82,  -905,
+    -905,  -905,     1,   -17,   -59,  -905,  -905,  -905,   -58,  8736,
+    -905,  -905,  -905, 13715, 13715, 13715, 13715, 13715, 13715, 13715,
+   13715, 13715, 13715, 13715, 13715, 13715, 13715, 13715, 13715, 13715,
+   13715, 13715,  -905,  -905,  -905,    38,  -905,  2580,  -905,  -905,
+    -905,  2580,  -905, 13715,  -905,  -905,   -53, 13715,   -43,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905, 13715, 13715,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905, 12251,  -905,  -905,  -235,
+    -905,  9249,  -905, 13715,  -905,    84,    77,  -905,  -905,  -905,
+    -905,  -905,  -222,  -211,  -905,  -350,  -905,  -355,  -905,  -355,
+    -905, 13715, 13715,  -905,  -168,  -905,  -168,  -905,  -180,  -180,
+    -905,    89,    21,  -905, 14691,  -905, 13715,  -905,  -905, 10275,
+     -52,     3,     1,  -905,  -905,  -905,  -905,  -905,  -905,   -54,
+     -54,  -366,  -366,  -271,  -271,  -271,  -271,  -342,  -342,   -64,
+      10,    23,    25,    31,    33, 13715,  -905,  2580,  4632,   -27,
+    4119,  -170,  -905,  -169,  -905,  -905,  -905,  -905,  -905, 11275,
+    -905,  -905,  -905,  -905,    91,  -905,    57,  -905,  -167,  -905,
+    -166,  -905,  -165,  -905,  -162,  -905,  -158,  -157,  -905, 10275,
+    9762,  -905,  -905,  -905,   -41,    88,    77,    56,    94,    96,
+    -905,  -905,  4632,    22,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,  -905,  -905,  -905,  -905, 13715,  -905,    90,
+    3093, 13715,  -905,    87,    97,    50,    98,  3606,  -905,    99,
+    -905, 12251,  -905,  -905,  -905,  -154, 13715,  3093,    22,  -905,
+    -905,  2580,  -905,   103,    77,  -905,  -905,  2580,   101,  -905,
+    -905
 };
 
 /* YYDEFACT[STATE-NUM] -- Default reduction number in state STATE-NUM.
@@ -1614,147 +1619,148 @@ static const yytype_int16 yypact[] =
    means the default is an error.  */
 static const yytype_int16 yydefact[] =
 {
-       0,   177,   246,   244,   245,   243,   250,   251,   252,   253,
-     254,   255,   256,   257,   258,   247,   248,   249,   259,   260,
-     261,   262,   263,   264,   265,   266,   267,   268,   269,   270,
-     404,   405,   406,   407,   408,   409,   410,   430,   431,   432,
-     433,   434,   435,   436,   445,   458,   459,   446,   447,   449,
-     448,   450,   451,   452,   453,   454,   455,   456,   457,   186,
-     187,   273,   274,   272,   280,   281,   271,   282,   275,   276,
-     277,   278,   279,   289,   290,   287,   288,   285,   286,   283,
-     284,   336,   337,   338,   348,   349,   350,   333,   334,   335,
-     345,   346,   347,   330,   331,   332,   342,   343,   344,   327,
-     328,   329,   339,   340,   341,   291,   292,   293,   351,   352,
-     353,   294,   295,   296,   297,   298,   299,   300,   301,   302,
-     303,   304,   305,   306,   307,   308,   309,   310,   311,   312,
-     313,   314,   315,   316,   317,   318,   319,   320,   363,   364,
-     365,   321,   322,   323,   375,   376,   377,   324,   325,   326,
-     387,   388,   389,   354,   355,   356,   357,   358,   359,   360,
-     361,   362,   366,   367,   368,   369,   370,   371,   372,   373,
-     374,   378,   379,   380,   381,   382,   383,   384,   385,   386,
-     390,   391,   392,   393,   394,   395,   396,   397,   398,   402,
-     399,   400,   401,   586,   587,   588,   589,   593,   595,   597,
-     193,   598,   194,   590,   591,   594,   414,   415,   438,   441,
-     403,   412,   413,   429,   411,   460,   461,   464,   465,   466,
-     468,   469,   470,   472,   473,   474,   476,   477,   573,   574,
-     437,   439,   440,   416,   417,   418,   462,   419,   423,   424,
-     427,   467,   471,   475,   420,   421,   425,   426,   463,   422,
-     428,   507,   509,   510,   511,   513,   514,   515,   517,   518,
-     519,   521,   522,   523,   525,   526,   527,   529,   530,   531,
-     533,   534,   535,   537,   538,   539,   541,   542,   543,   545,
-     546,   547,   549,   550,   508,   512,   516,   520,   524,   532,
-     536,   540,   528,   544,   548,   551,   552,   553,   554,   555,
-     556,   557,   558,   559,   560,   561,   562,   563,   564,   565,
-     566,   567,   568,   569,   570,   571,   572,   442,   443,   444,
-     478,   487,   489,   483,   488,   490,   491,   493,   494,   495,
-     497,   498,   499,   501,   502,   503,   505,   506,   479,   480,
-     481,   492,   482,   484,   485,   486,   496,   500,   504,   578,
-     579,   582,   583,   584,   585,   580,   581,     0,     0,     0,
-       0,     0,     0,     0,     0,   175,   176,   575,   576,   577,
-       0,   697,   146,   601,   602,   603,     0,   600,   181,   179,
-     180,   178,     0,   241,   182,   184,   185,   183,   148,   147,
-       0,   216,   592,   196,   198,   192,   200,   202,   197,   199,
-     195,   201,   203,   188,   189,   219,   190,   191,   204,   211,
-     212,   213,   214,   215,   205,   206,   207,   208,   209,   210,
-     149,   150,   152,   151,   153,   155,   156,   154,   218,   163,
-     696,     0,   698,     0,   121,   120,     0,   134,   139,   170,
-     169,   167,   171,     0,   164,   166,   172,   144,   236,   168,
-     599,     0,   693,   695,     0,     0,   173,   174,   596,     0,
+       0,   181,   251,   249,   250,   248,   255,   256,   257,   258,
+     259,   260,   261,   262,   263,   252,   253,   254,   264,   265,
+     266,   267,   268,   269,   270,   271,   272,   273,   274,   275,
+     409,   410,   411,   412,   413,   414,   415,   435,   436,   437,
+     438,   439,   440,   441,   450,   463,   464,   451,   452,   454,
+     453,   455,   456,   457,   458,   459,   460,   461,   462,   190,
+     191,   278,   279,   277,   285,   286,   276,   287,   280,   281,
+     282,   283,   284,   294,   295,   292,   293,   290,   291,   288,
+     289,   341,   342,   343,   353,   354,   355,   338,   339,   340,
+     350,   351,   352,   335,   336,   337,   347,   348,   349,   332,
+     333,   334,   344,   345,   346,   296,   297,   298,   356,   357,
+     358,   299,   300,   301,   302,   303,   304,   305,   306,   307,
+     308,   309,   310,   311,   312,   313,   314,   315,   316,   317,
+     318,   319,   320,   321,   322,   323,   324,   325,   368,   369,
+     370,   326,   327,   328,   380,   381,   382,   329,   330,   331,
+     392,   393,   394,   359,   360,   361,   362,   363,   364,   365,
+     366,   367,   371,   372,   373,   374,   375,   376,   377,   378,
+     379,   383,   384,   385,   386,   387,   388,   389,   390,   391,
+     395,   396,   397,   398,   399,   400,   401,   402,   403,   407,
+     404,   405,   406,   591,   592,   593,   594,   598,   600,   602,
+     197,   603,   198,   595,   596,   599,   419,   420,   443,   446,
+     408,   417,   418,   434,   416,   465,   466,   469,   470,   471,
+     473,   474,   475,   477,   478,   479,   481,   482,   578,   579,
+     442,   444,   445,   421,   422,   423,   467,   424,   428,   429,
+     432,   472,   476,   480,   425,   426,   430,   431,   468,   427,
+     433,   512,   514,   515,   516,   518,   519,   520,   522,   523,
+     524,   526,   527,   528,   530,   531,   532,   534,   535,   536,
+     538,   539,   540,   542,   543,   544,   546,   547,   548,   550,
+     551,   552,   554,   555,   513,   517,   521,   525,   529,   537,
+     541,   545,   533,   549,   553,   556,   557,   558,   559,   560,
+     561,   562,   563,   564,   565,   566,   567,   568,   569,   570,
+     571,   572,   573,   574,   575,   576,   577,   447,   448,   449,
+     483,   492,   494,   488,   493,   495,   496,   498,   499,   500,
+     502,   503,   504,   506,   507,   508,   510,   511,   484,   485,
+     486,   497,   487,   489,   490,   491,   501,   505,   509,   583,
+     584,   587,   588,   589,   590,   585,   586,     0,     0,     0,
+       0,     0,     0,     0,     0,   179,   180,   580,   581,   582,
+       0,   702,   150,   606,   607,   608,     0,   605,   185,   183,
+     184,   182,     0,   246,   186,   188,   189,   187,   152,   151,
+       0,   220,   597,   200,   202,   196,   204,   206,   201,   203,
+     199,   205,   207,   192,   193,   223,   194,   195,   208,   215,
+     216,   217,   218,   219,   209,   210,   211,   212,   213,   214,
+     153,   154,   156,   155,   157,   159,   160,   158,   222,   167,
+     701,     0,   703,     0,   121,   120,     0,   136,   141,   174,
+     173,   171,   175,     0,   168,   170,   176,   148,     0,   241,
+     172,   604,     0,   698,   700,     0,     0,   177,   178,   601,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-     606,     0,     0,     0,   107,     0,   102,     0,   116,     0,
-     130,   122,   132,     0,   133,     0,   105,   140,   110,   114,
-       0,   165,   145,   230,   242,     0,   227,   228,   229,   224,
-     225,   222,   235,     1,   694,     0,     0,     0,   104,     0,
-       0,     0,   707,     0,   765,     0,     0,     0,     0,     0,
+       0,   611,     0,     0,     0,   107,     0,   102,     0,   116,
+       0,   132,   122,   134,     0,   135,     0,     0,   105,   235,
+     142,   232,   233,   234,   229,   230,   110,   114,     0,   169,
+     149,   146,   247,     0,   226,   240,     1,   699,     0,     0,
+       0,   104,     0,     0,     0,   712,     0,   770,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-     705,   706,   703,     0,   701,     0,     0,   604,   160,   162,
-       0,   158,   220,     0,     0,   108,     0,     0,   699,   117,
-       0,   123,   129,   131,   126,   135,   125,     0,   141,   112,
-       0,   111,     0,     0,     9,     0,    51,    50,    52,    49,
-       0,     5,     6,     7,     8,     2,    16,    14,    15,    17,
-      10,    11,    18,    19,    20,    21,    22,    12,    13,     3,
-      23,    43,    25,    31,    32,     0,     0,    36,     0,   239,
-       0,    42,   238,     0,   226,   223,   118,     0,   103,     0,
-       0,   763,     0,   715,     0,     0,     0,     0,     0,   732,
-       0,     0,     0,     0,     0,     0,     0,   757,     0,   730,
-       0,     0,     0,     0,   106,     0,     0,     0,   608,     0,
-     610,     0,     0,   157,     0,   217,     0,   231,    53,    57,
-      60,    63,    68,    71,    73,    75,    77,    79,    81,    83,
-       0,    40,     0,   109,   641,   650,   654,     0,     0,     0,
-     675,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,    53,    86,    99,     0,   628,     0,   172,   144,
-     631,   652,   630,   638,   629,     0,   632,   633,   656,   634,
-     663,   635,   636,   671,   637,     0,     0,     0,   127,     0,
-     136,     0,   622,   143,     0,     0,   115,    44,    45,     0,
-     236,    48,    28,    29,     0,     0,     0,    34,    33,     0,
-     241,    37,    39,    46,     0,   237,   119,   767,     0,   768,
-     708,     0,     0,   766,   727,   723,   724,   725,   726,     0,
-     721,     0,   101,   728,     0,     0,   742,   743,   744,   745,
-       0,   740,     0,   749,   750,   751,   752,   748,     0,   746,
-       0,   753,     0,     0,     0,     2,   761,   236,     0,   759,
-       0,     0,   700,   702,   612,     0,   620,     0,   618,   607,
-     609,     0,     0,   161,   159,   221,     0,     0,     0,     0,
+       0,     0,     0,   710,   711,   708,     0,   706,     0,     0,
+     609,   164,   166,     0,   162,   224,     0,     0,   108,     0,
+       0,   704,   117,     0,   123,   131,   133,   126,   228,   129,
+     137,   125,     0,   143,   231,   112,     0,   111,   147,     0,
+       0,     9,     0,    51,    50,    52,    49,     0,     5,     6,
+       7,     8,     2,    16,    14,    15,    17,    10,    11,    18,
+      19,    20,    21,    22,    12,    13,     3,    23,    43,    25,
+      31,    32,     0,     0,    36,     0,   244,     0,    42,   243,
+       0,   227,   118,     0,   103,     0,     0,   768,     0,   720,
+       0,     0,     0,     0,     0,   737,     0,     0,     0,     0,
+       0,     0,     0,   762,     0,   735,     0,     0,     0,     0,
+     106,     0,     0,     0,   613,     0,   615,     0,     0,   161,
+       0,   221,     0,   236,    53,    57,    60,    63,    68,    71,
+      73,    75,    77,    79,    81,    83,     0,    40,     0,   109,
+     646,   655,   659,     0,     0,     0,   680,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,    53,    86,
+      99,     0,   633,     0,   176,   148,   636,   657,   635,   643,
+     634,     0,   637,   638,   661,   639,   668,   640,   641,   676,
+     642,     0,     0,     0,   127,   130,     0,   138,     0,   627,
+     145,     0,     0,   115,    44,    45,     0,   241,    48,    28,
+      29,     0,     0,     0,    34,    33,     0,   246,    37,    39,
+      46,     0,   242,   119,   772,     0,   773,   713,     0,     0,
+     771,   732,   728,   729,   730,   731,     0,   726,     0,   101,
+     733,     0,     0,   747,   748,   749,   750,     0,   745,     0,
+     754,   755,   756,   757,   753,     0,   751,     0,   758,     0,
+       0,     0,     2,   766,   241,     0,   764,     0,     0,   705,
+     707,   617,     0,   625,     0,   623,   612,   614,     0,     0,
+     165,   163,   225,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,    84,   232,   233,     0,   640,
-       0,   673,   686,   685,     0,   677,     0,   689,   687,     0,
-       0,     0,   670,   690,   691,   692,   639,    89,    90,    92,
-      91,    94,    95,    96,    97,    98,    93,    88,     0,     0,
-     655,   651,   653,   657,   664,   672,   124,   128,   138,     0,
-     625,   626,     0,   142,     0,     4,     0,    27,     0,    30,
-      26,    38,   240,   711,   713,     0,     0,   764,     0,   717,
-       0,   716,     0,   719,     0,     0,   734,     0,   733,     0,
-     736,     0,     0,   738,     0,     0,   758,     0,   755,     0,
-     731,   704,     0,     0,   621,     0,   616,   611,   605,    54,
-      55,    56,    59,    58,    61,    62,    66,    67,    64,    65,
-      69,    70,    72,    74,    76,    78,    80,    82,     0,   234,
-     642,     0,     0,     0,     0,   688,     0,   669,    87,   100,
-     137,   623,     0,   113,    47,    24,   709,     0,   710,     0,
-     722,     0,   729,     0,   741,     0,   747,     0,   754,     0,
-       0,   760,     0,     0,   614,   617,   619,     0,     0,   661,
-       0,     0,     0,   680,   679,   682,   648,   665,   624,   627,
-     712,   714,   718,   720,   735,   737,   739,   756,   613,   615,
-       0,   643,     0,     0,     0,   681,     0,     0,   660,     0,
-       0,   658,     0,    85,     0,   645,   674,   644,     0,   683,
-       0,   648,   647,   649,   667,   662,     0,   684,   678,   659,
-     668,     0,   676,   666
+       0,     0,    84,   237,   238,     0,   645,     0,   678,   691,
+     690,     0,   682,     0,   694,   692,     0,     0,     0,   675,
+     695,   696,   697,   644,    89,    90,    92,    91,    94,    95,
+      96,    97,    98,    93,    88,     0,     0,   660,   656,   658,
+     662,   669,   677,   124,   128,   140,     0,   630,   631,     0,
+     144,     0,     4,     0,    27,     0,    30,    26,    38,   245,
+     716,   718,     0,     0,   769,     0,   722,     0,   721,     0,
+     724,     0,     0,   739,     0,   738,     0,   741,     0,     0,
+     743,     0,     0,   763,     0,   760,     0,   736,   709,     0,
+       0,   626,     0,   621,   616,   610,    54,    55,    56,    59,
+      58,    61,    62,    66,    67,    64,    65,    69,    70,    72,
+      74,    76,    78,    80,    82,     0,   239,   647,     0,     0,
+       0,     0,   693,     0,   674,    87,   100,   139,   628,     0,
+     113,    47,    24,   714,     0,   715,     0,   727,     0,   734,
+       0,   746,     0,   752,     0,   759,     0,     0,   765,     0,
+       0,   619,   622,   624,     0,     0,   666,     0,     0,     0,
+     685,   684,   687,   653,   670,   629,   632,   717,   719,   723,
+     725,   740,   742,   744,   761,   618,   620,     0,   648,     0,
+       0,     0,   686,     0,     0,   665,     0,     0,   663,     0,
+      85,     0,   650,   679,   649,     0,   688,     0,   653,   652,
+     654,   672,   667,     0,   689,   683,   664,   673,     0,   681,
+     671
 };
 
 /* YYPGOTO[NTERM-NUM].  */
 static const yytype_int16 yypgoto[] =
 {
-    -935,  -597,  -935,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,  -935,  -483,  -935,  -452,  -451,  -545,  -455,  -313,  -310,
-    -300,  -314,  -296,  -299,  -935,  -529,  -935,  -549,  -935,  -537,
-    -598,    11,  -935,  -935,  -935,     5,  -440,  -935,  -935,    37,
-      39,    43,  -935,  -935,  -453,  -935,  -935,  -935,  -935,  -125,
-    -935,  -432,  -439,  -935,     9,  -935,     0,  -935,    22,  -449,
-    -935,  -935,  -935,  -558,   148,  -935,  -935,  -935,  -612,  -617,
-    -935,  -935,  -935,  -872,  -613,  -380,  -672,  -935,  -406,  -677,
-    -934,  -935,  -471,  -935,  -935,  -481,  -479,  -935,  -935,    53,
-    -797,  -400,  -935,  -171,  -935,  -438,  -935,  -170,  -935,  -935,
-    -935,  -935,  -166,  -935,  -935,  -935,  -935,  -935,  -935,  -935,
-    -935,    93,  -935,  -935,     2,  -935,   -95,  -312,  -424,  -935,
-    -935,  -935,  -342,  -339,  -343,  -935,  -935,  -334,  -333,  -346,
-    -332,  -347,  -935,  -331,  -330,  -935,  -442,  -596
+    -905,  -609,  -905,  -905,  -905,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -486,  -905,  -443,  -438,  -545,  -441,  -388,  -315,
+    -319,  -310,  -303,  -302,  -905,  -537,  -905,  -550,  -905,  -563,
+    -599,     5,  -905,  -905,  -905,     4,  -440,  -905,  -905,    37,
+      42,    45,  -905,  -905,  -452,  -905,  -905,  -905,  -905,  -132,
+    -905,  -434,  -437,  -905,    16,  -905,     0,  -905,  -905,    46,
+    -464,  -453,  -905,  -905,  -905,  -565,   144,  -905,  -905,  -905,
+    -614,  -625,  -905,  -905,  -905,  -882,  -620,  -389,  -663,  -905,
+    -416,  -690,  -904,  -905,  -481,  -905,  -905,  -490,  -485,  -905,
+    -905,    59,  -805,  -412,  -905,  -176,  -905,  -448,  -905,  -173,
+    -905,  -905,  -905,  -905,  -171,  -905,  -905,  -905,  -905,  -905,
+    -905,  -905,  -905,    92,  -905,  -905,     2,  -905,   -98,  -268,
+    -502,  -905,  -905,  -905,  -346,  -341,  -343,  -905,  -905,  -354,
+    -349,  -339,  -344,  -338,  -905,  -357,  -353,  -905,  -439,  -605
 };
 
 /* YYDEFGOTO[NTERM-NUM].  */
 static const yytype_int16 yydefgoto[] =
 {
-       0,   589,   590,   591,   868,   592,   593,   594,   595,   596,
-     597,   598,   682,   600,   649,   650,   651,   652,   653,   654,
-     655,   656,   657,   658,   659,   683,   928,   684,   848,   685,
-     776,   686,   431,   715,   490,   687,   433,   434,   435,   480,
-     481,   482,   436,   437,   438,   439,   440,   441,   540,   541,
-     442,   443,   444,   445,   601,   543,   661,   499,   500,   546,
-     501,   502,   603,   448,   449,   450,   641,   536,   637,   638,
-     639,   902,   963,   640,   787,   788,   713,   862,   690,   691,
-     692,   693,   694,   820,   968,  1006,   998,   999,  1000,  1007,
-     695,   696,   697,   698,  1001,   971,   699,   700,  1002,  1021,
-     701,   702,   703,   931,   824,   933,   975,   996,   997,   704,
-     451,   452,   453,   477,   705,   533,   534,   511,   512,   875,
-     876,   455,   749,   750,   754,   456,   457,   760,   761,   768,
-     769,   772,   458,   778,   779,   459,   513,   514
+       0,   596,   597,   598,   875,   599,   600,   601,   602,   603,
+     604,   605,   688,   607,   655,   656,   657,   658,   659,   660,
+     661,   662,   663,   664,   665,   689,   935,   690,   855,   691,
+     783,   692,   431,   722,   498,   693,   433,   434,   435,   481,
+     482,   483,   436,   437,   438,   439,   440,   441,   543,   544,
+     442,   443,   444,   445,   608,   546,   667,   486,   448,   494,
+     495,   549,   504,   505,   610,   449,   450,   451,   647,   539,
+     643,   644,   645,   909,   970,   646,   794,   795,   720,   869,
+     696,   697,   698,   699,   700,   827,   975,  1013,  1005,  1006,
+    1007,  1014,   701,   702,   703,   704,  1008,   978,   705,   706,
+    1009,  1028,   707,   708,   709,   938,   831,   940,   982,  1003,
+    1004,   710,   452,   453,   454,   478,   711,   536,   537,   514,
+     515,   882,   883,   456,   756,   757,   761,   457,   458,   767,
+     768,   775,   776,   779,   459,   785,   786,   460,   516,   517
 };
 
 /* YYTABLE[YYPACT[STATE-NUM]] -- What to do in state STATE-NUM.  If
@@ -1762,520 +1768,111 @@ static const yytype_int16 yydefgoto[] =
    number is the opposite.  If YYTABLE_NINF, syntax error.  */
 static const yytype_int16 yytable[] =
 {
-     447,   506,   454,   483,   491,   432,   506,   720,   712,   446,
-     493,   430,   599,   493,   505,   660,   743,   493,   852,   753,
-     790,   493,   507,   930,   527,   767,   791,   507,   719,   792,
-     964,   737,   743,   781,   738,   857,   744,   858,   558,   861,
-     803,   804,   863,   460,   491,   814,   873,   483,   731,   737,
-     470,   538,   605,   544,   556,   474,   544,   544,   611,  1005,
-     707,   648,   544,   557,   612,   545,  1013,   739,   491,   709,
-     777,   745,   746,   747,   748,   539,  1005,   805,   806,   717,
-     718,   815,   874,   475,   471,   739,   734,   721,   752,   722,
-     723,   989,   662,   793,   662,   724,   801,   802,   735,   752,
-     663,   714,   752,   864,   635,   708,   710,   662,   485,   613,
-     -41,   486,   725,   461,   859,   614,   726,   733,   837,   838,
-     839,   840,   841,   842,   843,   844,   845,   846,   632,   530,
-     531,   462,   633,   818,   648,   532,   619,   829,   847,   831,
-     627,   515,   620,   463,   516,   648,   628,   932,   648,   517,
-     519,   521,   523,   525,   526,   529,   518,   643,   712,   516,
-     712,   645,   712,   644,   728,   712,   468,   646,   741,   946,
-     729,   865,   903,   947,   948,   790,   877,   849,   949,   648,
-     871,   464,   612,   879,   774,   881,   740,   940,   869,   880,
-     520,   882,   740,   516,   740,   465,   491,   740,   883,   740,
-     522,   740,   740,   516,   884,   635,   740,   886,   888,   635,
-     890,   478,   893,   887,   889,   896,   891,  1020,   894,   898,
-     976,   897,   977,   982,   983,   899,   849,   984,   849,   880,
-     884,   985,   986,   887,   987,  1016,   524,   891,   894,   516,
-     899,   849,   763,   764,   765,   766,   575,   790,   807,   808,
-     466,   872,   506,   852,   756,   757,   758,   759,   916,   917,
-     918,   919,   467,   528,   560,   505,   516,   561,   849,   937,
-     979,   751,   755,   507,   516,   516,   762,   770,   773,   516,
-     516,   516,   780,   635,   472,   516,   952,   753,   849,   934,
-     799,   850,   800,   936,   767,   767,   373,   374,   375,   938,
-     939,   743,   905,   905,   849,   906,   907,   935,   905,   473,
-     712,   965,   476,   909,   910,   911,   648,   648,   648,   648,
-     648,   648,   648,   648,   648,   648,   648,   648,   648,   648,
-     648,   648,  1015,   796,   797,   798,   941,   904,   942,   777,
-     479,   777,   487,   852,   849,   990,   508,   912,   913,   510,
-     914,   915,   920,   921,   537,   752,   752,   542,   547,   370,
-     635,   554,   555,   559,   544,   606,   607,   609,   752,   615,
-     752,   608,   610,   616,   617,   618,   621,   622,   623,   624,
-     625,   626,   629,   944,   630,   631,   634,   642,   706,   716,
-     727,   967,   732,   712,   969,   662,   -40,   782,   556,   811,
-     771,   648,   648,  -762,   812,   738,   809,   810,   813,  -762,
-     866,   816,   819,   742,   648,   821,   648,   494,   786,   825,
-     495,   795,   822,   826,   494,   830,   823,   495,   494,   832,
-     958,   495,   635,   -42,   827,   484,   833,   834,   969,   835,
-     836,  1003,   856,   492,   446,   -35,   878,   885,   867,   870,
-     892,   447,   446,   454,   447,   712,   432,  1008,   895,   447,
-     446,   454,   430,   446,   509,   900,   901,   849,   446,   535,
-     962,   929,  1017,   945,   972,   980,   981,   991,   970,   484,
-     549,   993,   994,   484,   992,  -646,  1004,  1010,   446,  1009,
-    1023,   664,   446,  1014,  1022,   602,   922,  1011,   925,   507,
-     923,   496,   497,   498,   496,   497,   498,   492,   496,   497,
-     498,   924,   496,   497,   498,   927,   446,   926,   551,   794,
-     552,   604,   970,   491,   469,   966,   553,   973,  1012,  1018,
-     548,   962,  1019,   974,   853,   854,   636,   995,   783,   855,
-     951,   950,   953,   507,   504,   446,   957,   689,   959,     0,
-       0,     0,     0,     0,   954,   955,   688,     0,     0,   956,
-       0,     0,     0,     0,     0,     0,   960,     0,     0,   961,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,   736,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,   785,     0,   636,     0,     0,
-       0,   636,     0,     0,   446,     0,   446,     0,     0,     0,
-     446,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,   689,     0,     0,     0,     0,
-       0,     0,     0,     0,   688,   447,     0,     0,     0,     0,
-       0,     0,     0,     0,   446,   636,     0,     0,     0,     0,
-       0,     0,     0,     0,   446,     0,     0,     0,     0,     0,
+     447,   484,   455,   509,   432,   430,   499,   727,   509,   726,
+     666,   859,   719,   750,   489,   508,   446,   606,   797,   774,
+     489,   510,   937,   489,   760,   798,   510,   971,   530,   750,
+     564,   821,   880,   799,   810,   811,   471,   563,   788,   751,
+     541,   806,   744,   807,   744,   745,   484,   499,   568,   873,
+     864,   611,   547,   865,   738,   868,   617,   475,   870,   619,
+     548,   654,   618,   502,   542,   620,   503,   822,   881,   784,
+     472,   812,   813,   499,   752,   753,   754,   755,   746,   668,
+     746,   741,   461,   724,   725,   476,   759,   669,   996,   729,
+     730,   728,   547,   742,   564,   731,  1012,   759,   800,   713,
+     759,   808,   809,  1020,   714,   641,   715,   717,   871,  -767,
+     -41,   547,   732,  1012,   747,  -767,   733,   836,   716,   838,
+     747,   740,   747,   502,   638,   747,   503,   747,   639,   747,
+     747,   825,   668,   561,   747,   547,   668,   654,   462,   721,
+     625,   939,   562,   866,   533,   534,   626,   463,   654,   487,
+     535,   654,   488,   844,   845,   846,   847,   848,   849,   850,
+     851,   852,   853,   719,   633,   948,   719,   949,   719,   876,
+     634,   719,   910,   854,   797,   649,   953,   748,   651,   735,
+     954,   650,   654,   872,   652,   736,   878,   955,   464,   856,
+     465,   956,   466,   781,   520,   522,   524,   526,   528,   529,
+     532,   884,   886,   947,   499,   888,   890,   618,   887,   641,
+     467,   889,   891,   641,   893,   895,  1027,   897,   900,   903,
+     894,   896,   905,   898,   901,   904,   983,   984,   906,   989,
+     990,   991,   856,   856,   992,   887,   891,   894,   993,   994,
+     898,   477,  1023,   468,   901,   906,   797,   859,   856,   770,
+     771,   772,   773,   582,   502,   879,   469,   503,   473,   509,
+     479,   763,   764,   765,   766,   923,   924,   925,   926,   518,
+     941,   508,   519,   566,   943,   521,   567,   510,   519,   523,
+     525,   527,   519,   519,   519,   474,   986,   480,   641,   774,
+     774,   531,   959,   760,   519,   758,   511,   762,   519,   750,
+     519,   373,   374,   375,   769,   945,   946,   519,   777,   780,
+     787,   519,   519,   519,   814,   815,   719,   916,   917,   918,
+     654,   654,   654,   654,   654,   654,   654,   654,   654,   654,
+     654,   654,   654,   654,   654,   654,   501,   859,   513,   784,
+     911,   784,   856,   912,   912,   857,   913,   914,  1022,   856,
+     912,   540,   942,   972,   759,   759,   803,   804,   805,   856,
+     944,   856,   997,   919,   920,   641,   545,   759,   550,   759,
+     921,   922,   974,   927,   928,   976,   370,   559,   560,   565,
+     547,   612,   613,   614,   616,   615,   723,   951,   621,   622,
+     623,   624,   627,   628,   629,   630,   631,   632,   636,   719,
+     668,   648,   635,   637,   640,   654,   654,   739,   712,   734,
+     -40,   745,   819,   561,   979,   778,   820,   789,   654,   976,
+     654,  -651,   823,   828,   832,   833,   826,   816,   929,   837,
+     -42,   749,   829,   863,   793,   485,   936,   641,  1015,   817,
+     818,   830,   802,   500,   490,   834,   839,  1010,   -35,   840,
+     557,   446,   447,  1024,   455,   447,   432,   430,   841,   446,
+     447,   719,   455,   842,   512,   843,   885,   892,   446,   899,
+     538,   446,   874,   902,   877,   969,   446,   907,   908,   856,
+     485,   552,   952,   965,   485,   987,   977,   988,   998,   999,
+    1000,  1001,  1016,  1017,  1011,  1018,   446,   670,  1021,   931,
+     446,  1030,   930,   609,   510,   491,   492,   493,  1029,   932,
+     500,   491,   492,   493,   491,   492,   493,   933,   801,   934,
+     470,   555,   554,   973,   980,  1019,   446,  1025,   981,   556,
+     977,   558,   499,  1026,  1002,   860,   969,   551,   861,   642,
+     862,   790,   962,   958,   507,   961,   957,   967,   510,   960,
+     695,     0,     0,   968,   963,   446,     0,     0,     0,     0,
+     964,     0,     0,     0,   966,     0,   694,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,   743,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,   636,     0,     0,     0,     0,     0,     0,     0,
-       0,   446,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-     689,     0,     0,     0,   689,     0,     0,     0,     0,   688,
-       0,     0,     0,   688,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,   636,     0,     0,     0,     0,     0,
+       0,   792,     0,   642,     0,     0,     0,   642,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,   446,     0,   446,
        0,     0,     0,   446,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,   636,     0,     0,     0,     0,     0,     0,     0,
-       0,   446,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-     689,   689,     0,   689,     0,   454,     0,     0,     0,   688,
-     688,     0,   688,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,   785,   636,     0,     0,     0,     0,     0,     0,
-       0,   446,   446,     0,     0,   689,     0,     0,     0,     0,
-       0,     0,     0,     0,   688,     0,     0,     0,     0,     0,
-       0,     0,     0,   689,     0,     0,     0,     0,     0,     0,
-     689,     0,   688,     0,     0,     0,     0,     0,     0,   688,
-     689,     0,     0,     0,   689,     0,     0,     0,     0,   688,
-     689,     0,     0,   688,     0,     0,     0,   503,     0,   688,
-       1,     2,     3,     4,     5,     6,     7,     8,     9,    10,
-      11,    12,    13,    14,    15,    16,    17,    18,    19,    20,
-      21,    22,    23,    24,    25,    26,    27,    28,    29,    30,
-      31,    32,    33,    34,    35,    36,    37,    38,    39,    40,
-      41,    42,    43,    44,    45,    46,    47,    48,    49,    50,
-      51,    52,    53,    54,    55,    56,    57,    58,    59,    60,
-      61,    62,    63,    64,    65,    66,    67,    68,    69,    70,
-      71,    72,    73,    74,    75,    76,    77,    78,    79,    80,
-      81,    82,    83,    84,    85,    86,    87,    88,    89,    90,
-      91,    92,    93,    94,    95,    96,    97,    98,    99,   100,
-     101,   102,   103,   104,   105,   106,   107,   108,   109,   110,
-     111,   112,   113,   114,   115,   116,   117,   118,   119,   120,
-     121,   122,   123,   124,   125,   126,   127,   128,   129,   130,
-     131,   132,   133,   134,   135,   136,   137,   138,   139,   140,
-     141,   142,   143,   144,   145,   146,   147,   148,   149,   150,
-     151,   152,   153,   154,   155,   156,   157,   158,   159,   160,
-     161,   162,   163,   164,   165,   166,   167,   168,   169,   170,
-     171,   172,   173,   174,   175,   176,   177,   178,   179,   180,
-     181,   182,   183,   184,   185,   186,   187,   188,   189,   190,
-     191,   192,   193,   194,   195,   196,   197,   198,   199,   200,
-     201,   202,   203,   204,   205,   206,   207,   208,   209,   210,
-     211,   212,   213,   214,   215,   216,   217,   218,   219,   220,
-     221,   222,   223,   224,   225,   226,   227,   228,   229,   230,
-     231,   232,   233,   234,   235,   236,   237,   238,   239,   240,
-     241,   242,   243,   244,   245,   246,   247,   248,   249,   250,
-     251,   252,   253,   254,   255,   256,   257,   258,   259,   260,
-     261,   262,   263,   264,   265,   266,   267,   268,   269,   270,
-     271,   272,   273,   274,   275,   276,   277,   278,   279,   280,
-     281,   282,   283,   284,   285,   286,   287,   288,   289,   290,
-     291,   292,   293,   294,   295,   296,   297,   298,   299,   300,
-     301,   302,   303,   304,   305,   306,   307,   308,   309,   310,
-     311,   312,   313,   314,   315,   316,   317,   318,   319,   320,
-     321,   322,   323,   324,   325,   326,   327,   328,   329,   330,
-     331,   332,   333,   334,   335,   336,   337,   338,   339,   340,
-     341,   342,   343,   344,   345,   346,   347,   348,   349,   350,
-     351,   352,   353,   354,   355,   356,   357,   358,   359,   360,
-     361,   362,   363,   364,   365,   366,   367,   368,   369,     0,
+       0,   695,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,   447,     0,     0,     0,     0,     0,   694,     0,     0,
+       0,     0,   642,     0,     0,     0,     0,   446,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,   446,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,   370,     0,     0,     0,     0,     0,
-       0,     0,   371,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,   372,   373,   374,   375,
-     376,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,   377,   378,   379,   380,   381,   382,   383,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,   384,   385,   386,   387,   388,   389,   390,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,   391,     0,   392,   393,   394,   395,   396,
-     397,   398,   399,   400,   401,   402,   403,   404,   405,   406,
-     407,   408,   409,   410,   411,   412,   413,   414,   415,   416,
-     417,   418,   419,   420,   421,   422,   423,   424,   425,   426,
-     427,   428,   429,     1,     2,     3,     4,     5,     6,     7,
-       8,     9,    10,    11,    12,    13,    14,    15,    16,    17,
-      18,    19,    20,    21,    22,    23,    24,    25,    26,    27,
-      28,    29,    30,    31,    32,    33,    34,    35,    36,    37,
-      38,    39,    40,    41,    42,    43,    44,    45,    46,    47,
-      48,    49,    50,    51,    52,    53,    54,    55,    56,    57,
-      58,    59,    60,    61,    62,    63,    64,    65,    66,    67,
-      68,    69,    70,    71,    72,    73,    74,    75,    76,    77,
-      78,    79,    80,    81,    82,    83,    84,    85,    86,    87,
-      88,    89,    90,    91,    92,    93,    94,    95,    96,    97,
-      98,    99,   100,   101,   102,   103,   104,   105,   106,   107,
-     108,   109,   110,   111,   112,   113,   114,   115,   116,   117,
-     118,   119,   120,   121,   122,   123,   124,   125,   126,   127,
-     128,   129,   130,   131,   132,   133,   134,   135,   136,   137,
-     138,   139,   140,   141,   142,   143,   144,   145,   146,   147,
-     148,   149,   150,   151,   152,   153,   154,   155,   156,   157,
-     158,   159,   160,   161,   162,   163,   164,   165,   166,   167,
-     168,   169,   170,   171,   172,   173,   174,   175,   176,   177,
-     178,   179,   180,   181,   182,   183,   184,   185,   186,   187,
-     188,   189,   190,   191,   192,   193,   194,   195,   196,   197,
-     198,   199,   200,   201,   202,   203,   204,   205,   206,   207,
-     208,   209,   210,   211,   212,   213,   214,   215,   216,   217,
-     218,   219,   220,   221,   222,   223,   224,   225,   226,   227,
-     228,   229,   230,   231,   232,   233,   234,   235,   236,   237,
-     238,   239,   240,   241,   242,   243,   244,   245,   246,   247,
-     248,   249,   250,   251,   252,   253,   254,   255,   256,   257,
-     258,   259,   260,   261,   262,   263,   264,   265,   266,   267,
-     268,   269,   270,   271,   272,   273,   274,   275,   276,   277,
-     278,   279,   280,   281,   282,   283,   284,   285,   286,   287,
-     288,   289,   290,   291,   292,   293,   294,   295,   296,   297,
-     298,   299,   300,   301,   302,   303,   304,   305,   306,   307,
-     308,   309,   310,   311,   312,   313,   314,   315,   316,   317,
-     318,   319,   320,   321,   322,   323,   324,   325,   326,   327,
-     328,   329,   330,   331,   332,   333,   334,   335,   336,   337,
-     338,   339,   340,   341,   342,   343,   344,   345,   346,   347,
-     348,   349,   350,   351,   352,   353,   354,   355,   356,   357,
-     358,   359,   360,   361,   362,   363,   364,   365,   366,   367,
-     368,   369,     0,     0,   562,   563,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,   564,   565,     0,   370,     0,   664,
-     665,     0,     0,     0,     0,   666,   566,   567,   568,   569,
-     570,     0,     0,     0,     0,     0,     0,     0,     0,   372,
-     373,   374,   375,   376,     0,     0,     0,     0,     0,   571,
-     572,   573,   574,   575,   377,   378,   379,   380,   381,   382,
-     383,   667,   668,   669,   670,     0,   671,   672,   673,   674,
-     675,   676,   677,   678,   679,   680,   384,   385,   386,   387,
-     388,   389,   390,   576,   577,   578,   579,   580,   581,   582,
-     583,   584,   585,   586,   587,   588,   391,   681,   392,   393,
-     394,   395,   396,   397,   398,   399,   400,   401,   402,   403,
-     404,   405,   406,   407,   408,   409,   410,   411,   412,   413,
-     414,   415,   416,   417,   418,   419,   420,   421,   422,   423,
-     424,   425,   426,   427,   428,   429,     1,     2,     3,     4,
-       5,     6,     7,     8,     9,    10,    11,    12,    13,    14,
-      15,    16,    17,    18,    19,    20,    21,    22,    23,    24,
-      25,    26,    27,    28,    29,    30,    31,    32,    33,    34,
-      35,    36,    37,    38,    39,    40,    41,    42,    43,    44,
-      45,    46,    47,    48,    49,    50,    51,    52,    53,    54,
-      55,    56,    57,    58,    59,    60,    61,    62,    63,    64,
-      65,    66,    67,    68,    69,    70,    71,    72,    73,    74,
-      75,    76,    77,    78,    79,    80,    81,    82,    83,    84,
-      85,    86,    87,    88,    89,    90,    91,    92,    93,    94,
-      95,    96,    97,    98,    99,   100,   101,   102,   103,   104,
-     105,   106,   107,   108,   109,   110,   111,   112,   113,   114,
-     115,   116,   117,   118,   119,   120,   121,   122,   123,   124,
-     125,   126,   127,   128,   129,   130,   131,   132,   133,   134,
-     135,   136,   137,   138,   139,   140,   141,   142,   143,   144,
-     145,   146,   147,   148,   149,   150,   151,   152,   153,   154,
-     155,   156,   157,   158,   159,   160,   161,   162,   163,   164,
-     165,   166,   167,   168,   169,   170,   171,   172,   173,   174,
-     175,   176,   177,   178,   179,   180,   181,   182,   183,   184,
-     185,   186,   187,   188,   189,   190,   191,   192,   193,   194,
-     195,   196,   197,   198,   199,   200,   201,   202,   203,   204,
-     205,   206,   207,   208,   209,   210,   211,   212,   213,   214,
-     215,   216,   217,   218,   219,   220,   221,   222,   223,   224,
-     225,   226,   227,   228,   229,   230,   231,   232,   233,   234,
-     235,   236,   237,   238,   239,   240,   241,   242,   243,   244,
-     245,   246,   247,   248,   249,   250,   251,   252,   253,   254,
-     255,   256,   257,   258,   259,   260,   261,   262,   263,   264,
-     265,   266,   267,   268,   269,   270,   271,   272,   273,   274,
-     275,   276,   277,   278,   279,   280,   281,   282,   283,   284,
-     285,   286,   287,   288,   289,   290,   291,   292,   293,   294,
-     295,   296,   297,   298,   299,   300,   301,   302,   303,   304,
-     305,   306,   307,   308,   309,   310,   311,   312,   313,   314,
-     315,   316,   317,   318,   319,   320,   321,   322,   323,   324,
-     325,   326,   327,   328,   329,   330,   331,   332,   333,   334,
-     335,   336,   337,   338,   339,   340,   341,   342,   343,   344,
-     345,   346,   347,   348,   349,   350,   351,   352,   353,   354,
-     355,   356,   357,   358,   359,   360,   361,   362,   363,   364,
-     365,   366,   367,   368,   369,     0,     0,   562,   563,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,   642,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,   564,   565,     0,
-     370,     0,   664,   851,     0,     0,     0,     0,   666,   566,
-     567,   568,   569,   570,     0,     0,     0,     0,     0,     0,
-       0,     0,   372,   373,   374,   375,   376,     0,     0,     0,
-       0,     0,   571,   572,   573,   574,   575,   377,   378,   379,
-     380,   381,   382,   383,   667,   668,   669,   670,     0,   671,
-     672,   673,   674,   675,   676,   677,   678,   679,   680,   384,
-     385,   386,   387,   388,   389,   390,   576,   577,   578,   579,
-     580,   581,   582,   583,   584,   585,   586,   587,   588,   391,
-     681,   392,   393,   394,   395,   396,   397,   398,   399,   400,
-     401,   402,   403,   404,   405,   406,   407,   408,   409,   410,
-     411,   412,   413,   414,   415,   416,   417,   418,   419,   420,
-     421,   422,   423,   424,   425,   426,   427,   428,   429,     1,
-       2,     3,     4,     5,     6,     7,     8,     9,    10,    11,
-      12,    13,    14,    15,    16,    17,    18,    19,    20,    21,
-      22,    23,    24,    25,    26,    27,    28,    29,    30,    31,
-      32,    33,    34,    35,    36,    37,    38,    39,    40,    41,
-      42,    43,    44,    45,    46,    47,    48,    49,    50,    51,
-      52,    53,    54,    55,    56,    57,    58,    59,    60,    61,
-      62,    63,    64,    65,    66,    67,    68,    69,    70,    71,
-      72,    73,    74,    75,    76,    77,    78,    79,    80,    81,
-      82,    83,    84,    85,    86,    87,    88,    89,    90,    91,
-      92,    93,    94,    95,    96,    97,    98,    99,   100,   101,
-     102,   103,   104,   105,   106,   107,   108,   109,   110,   111,
-     112,   113,   114,   115,   116,   117,   118,   119,   120,   121,
-     122,   123,   124,   125,   126,   127,   128,   129,   130,   131,
-     132,   133,   134,   135,   136,   137,   138,   139,   140,   141,
-     142,   143,   144,   145,   146,   147,   148,   149,   150,   151,
-     152,   153,   154,   155,   156,   157,   158,   159,   160,   161,
-     162,   163,   164,   165,   166,   167,   168,   169,   170,   171,
-     172,   173,   174,   175,   176,   177,   178,   179,   180,   181,
-     182,   183,   184,   185,   186,   187,   188,   189,   190,   191,
-     192,   193,   194,   195,   196,   197,   198,   199,   200,   201,
-     202,   203,   204,   205,   206,   207,   208,   209,   210,   211,
-     212,   213,   214,   215,   216,   217,   218,   219,   220,   221,
-     222,   223,   224,   225,   226,   227,   228,   229,   230,   231,
-     232,   233,   234,   235,   236,   237,   238,   239,   240,   241,
-     242,   243,   244,   245,   246,   247,   248,   249,   250,   251,
-     252,   253,   254,   255,   256,   257,   258,   259,   260,   261,
-     262,   263,   264,   265,   266,   267,   268,   269,   270,   271,
-     272,   273,   274,   275,   276,   277,   278,   279,   280,   281,
-     282,   283,   284,   285,   286,   287,   288,   289,   290,   291,
-     292,   293,   294,   295,   296,   297,   298,   299,   300,   301,
-     302,   303,   304,   305,   306,   307,   308,   309,   310,   311,
-     312,   313,   314,   315,   316,   317,   318,   319,   320,   321,
-     322,   323,   324,   325,   326,   327,   328,   329,   330,   331,
-     332,   333,   334,   335,   336,   337,   338,   339,   340,   341,
-     342,   343,   344,   345,   346,   347,   348,   349,   350,   351,
-     352,   353,   354,   355,   356,   357,   358,   359,   360,   361,
-     362,   363,   364,   365,   366,   367,   368,   369,     0,     0,
-     562,   563,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,   446,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,   695,     0,     0,
+       0,   695,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,   694,     0,     0,     0,   694,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-     564,   565,     0,   370,     0,   664,     0,     0,     0,     0,
-       0,   666,   566,   567,   568,   569,   570,     0,     0,     0,
-       0,     0,     0,     0,     0,   372,   373,   374,   375,   376,
-       0,     0,     0,     0,     0,   571,   572,   573,   574,   575,
-     377,   378,   379,   380,   381,   382,   383,   667,   668,   669,
-     670,     0,   671,   672,   673,   674,   675,   676,   677,   678,
-     679,   680,   384,   385,   386,   387,   388,   389,   390,   576,
-     577,   578,   579,   580,   581,   582,   583,   584,   585,   586,
-     587,   588,   391,   681,   392,   393,   394,   395,   396,   397,
-     398,   399,   400,   401,   402,   403,   404,   405,   406,   407,
-     408,   409,   410,   411,   412,   413,   414,   415,   416,   417,
-     418,   419,   420,   421,   422,   423,   424,   425,   426,   427,
-     428,   429,     1,     2,     3,     4,     5,     6,     7,     8,
-       9,    10,    11,    12,    13,    14,    15,    16,    17,    18,
-      19,    20,    21,    22,    23,    24,    25,    26,    27,    28,
-      29,    30,    31,    32,    33,    34,    35,    36,    37,    38,
-      39,    40,    41,    42,    43,    44,    45,    46,    47,    48,
-      49,    50,    51,    52,    53,    54,    55,    56,    57,    58,
-      59,    60,    61,    62,    63,    64,    65,    66,    67,    68,
-      69,    70,    71,    72,    73,    74,    75,    76,    77,    78,
-      79,    80,    81,    82,    83,    84,    85,    86,    87,    88,
-      89,    90,    91,    92,    93,    94,    95,    96,    97,    98,
-      99,   100,   101,   102,   103,   104,   105,   106,   107,   108,
-     109,   110,   111,   112,   113,   114,   115,   116,   117,   118,
-     119,   120,   121,   122,   123,   124,   125,   126,   127,   128,
-     129,   130,   131,   132,   133,   134,   135,   136,   137,   138,
-     139,   140,   141,   142,   143,   144,   145,   146,   147,   148,
-     149,   150,   151,   152,   153,   154,   155,   156,   157,   158,
-     159,   160,   161,   162,   163,   164,   165,   166,   167,   168,
-     169,   170,   171,   172,   173,   174,   175,   176,   177,   178,
-     179,   180,   181,   182,   183,   184,   185,   186,   187,   188,
-     189,   190,   191,   192,   193,   194,   195,   196,   197,   198,
-     199,   200,   201,   202,   203,   204,   205,   206,   207,   208,
-     209,   210,   211,   212,   213,   214,   215,   216,   217,   218,
-     219,   220,   221,   222,   223,   224,   225,   226,   227,   228,
-     229,   230,   231,   232,   233,   234,   235,   236,   237,   238,
-     239,   240,   241,   242,   243,   244,   245,   246,   247,   248,
-     249,   250,   251,   252,   253,   254,   255,   256,   257,   258,
-     259,   260,   261,   262,   263,   264,   265,   266,   267,   268,
-     269,   270,   271,   272,   273,   274,   275,   276,   277,   278,
-     279,   280,   281,   282,   283,   284,   285,   286,   287,   288,
-     289,   290,   291,   292,   293,   294,   295,   296,   297,   298,
-     299,   300,   301,   302,   303,   304,   305,   306,   307,   308,
-     309,   310,   311,   312,   313,   314,   315,   316,   317,   318,
-     319,   320,   321,   322,   323,   324,   325,   326,   327,   328,
-     329,   330,   331,   332,   333,   334,   335,   336,   337,   338,
-     339,   340,   341,   342,   343,   344,   345,   346,   347,   348,
-     349,   350,   351,   352,   353,   354,   355,   356,   357,   358,
-     359,   360,   361,   362,   363,   364,   365,   366,   367,   368,
-     369,     0,     0,   562,   563,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,   564,   565,     0,   370,     0,   547,     0,
-       0,     0,     0,     0,   666,   566,   567,   568,   569,   570,
-       0,     0,     0,     0,     0,     0,     0,     0,   372,   373,
-     374,   375,   376,     0,     0,     0,     0,     0,   571,   572,
-     573,   574,   575,   377,   378,   379,   380,   381,   382,   383,
-     667,   668,   669,   670,     0,   671,   672,   673,   674,   675,
-     676,   677,   678,   679,   680,   384,   385,   386,   387,   388,
-     389,   390,   576,   577,   578,   579,   580,   581,   582,   583,
-     584,   585,   586,   587,   588,   391,   681,   392,   393,   394,
-     395,   396,   397,   398,   399,   400,   401,   402,   403,   404,
-     405,   406,   407,   408,   409,   410,   411,   412,   413,   414,
-     415,   416,   417,   418,   419,   420,   421,   422,   423,   424,
-     425,   426,   427,   428,   429,     1,     2,     3,     4,     5,
-       6,     7,     8,     9,    10,    11,    12,    13,    14,    15,
-      16,    17,    18,    19,    20,    21,    22,    23,    24,    25,
-      26,    27,    28,    29,    30,    31,    32,    33,    34,    35,
-      36,    37,    38,    39,    40,    41,    42,    43,    44,    45,
-      46,    47,    48,    49,    50,    51,    52,    53,    54,    55,
-      56,    57,    58,    59,    60,    61,    62,    63,    64,    65,
-      66,    67,    68,    69,    70,    71,    72,    73,    74,    75,
-      76,    77,    78,    79,    80,    81,    82,    83,    84,    85,
-      86,    87,    88,    89,    90,    91,    92,    93,    94,    95,
-      96,    97,    98,    99,   100,   101,   102,   103,   104,   105,
-     106,   107,   108,   109,   110,   111,   112,   113,   114,   115,
-     116,   117,   118,   119,   120,   121,   122,   123,   124,   125,
-     126,   127,   128,   129,   130,   131,   132,   133,   134,   135,
-     136,   137,   138,   139,   140,   141,   142,   143,   144,   145,
-     146,   147,   148,   149,   150,   151,   152,   153,   154,   155,
-     156,   157,   158,   159,   160,   161,   162,   163,   164,   165,
-     166,   167,   168,   169,   170,   171,   172,   173,   174,   175,
-     176,   177,   178,   179,   180,   181,   182,   183,   184,   185,
-     186,   187,   188,   189,   190,   191,   192,   193,   194,   195,
-     196,   197,   198,   199,   200,   201,   202,   203,   204,   205,
-     206,   207,   208,   209,   210,   211,   212,   213,   214,   215,
-     216,   217,   218,   219,   220,   221,   222,   223,   224,   225,
-     226,   227,   228,   229,   230,   231,   232,   233,   234,   235,
-     236,   237,   238,   239,   240,   241,   242,   243,   244,   245,
-     246,   247,   248,   249,   250,   251,   252,   253,   254,   255,
-     256,   257,   258,   259,   260,   261,   262,   263,   264,   265,
-     266,   267,   268,   269,   270,   271,   272,   273,   274,   275,
-     276,   277,   278,   279,   280,   281,   282,   283,   284,   285,
-     286,   287,   288,   289,   290,   291,   292,   293,   294,   295,
-     296,   297,   298,   299,   300,   301,   302,   303,   304,   305,
-     306,   307,   308,   309,   310,   311,   312,   313,   314,   315,
-     316,   317,   318,   319,   320,   321,   322,   323,   324,   325,
-     326,   327,   328,   329,   330,   331,   332,   333,   334,   335,
-     336,   337,   338,   339,   340,   341,   342,   343,   344,   345,
-     346,   347,   348,   349,   350,   351,   352,   353,   354,   355,
-     356,   357,   358,   359,   360,   361,   362,   363,   364,   365,
-     366,   367,   368,   369,     0,     0,   562,   563,     0,     0,
+       0,   642,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,   446,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,   564,   565,     0,   370,
-       0,     0,     0,     0,     0,     0,     0,   666,   566,   567,
-     568,   569,   570,     0,     0,     0,     0,     0,     0,     0,
-       0,   372,   373,   374,   375,   376,     0,     0,     0,     0,
-       0,   571,   572,   573,   574,   575,   377,   378,   379,   380,
-     381,   382,   383,   667,   668,   669,   670,     0,   671,   672,
-     673,   674,   675,   676,   677,   678,   679,   680,   384,   385,
-     386,   387,   388,   389,   390,   576,   577,   578,   579,   580,
-     581,   582,   583,   584,   585,   586,   587,   588,   391,   681,
-     392,   393,   394,   395,   396,   397,   398,   399,   400,   401,
-     402,   403,   404,   405,   406,   407,   408,   409,   410,   411,
-     412,   413,   414,   415,   416,   417,   418,   419,   420,   421,
-     422,   423,   424,   425,   426,   427,   428,   429,     1,     2,
-       3,     4,     5,     6,     7,     8,     9,    10,    11,    12,
-      13,    14,    15,    16,    17,    18,    19,    20,    21,    22,
-      23,    24,    25,    26,    27,    28,    29,    30,    31,    32,
-      33,    34,    35,    36,    37,    38,    39,    40,    41,    42,
-      43,    44,    45,    46,    47,    48,    49,    50,    51,    52,
-      53,    54,    55,    56,    57,    58,    59,    60,    61,    62,
-      63,    64,    65,    66,    67,    68,    69,    70,    71,    72,
-      73,    74,    75,    76,    77,    78,    79,    80,    81,    82,
-      83,    84,    85,    86,    87,    88,    89,    90,    91,    92,
-      93,    94,    95,    96,    97,    98,    99,   100,   101,   102,
-     103,   104,   105,   106,   107,   108,   109,   110,   111,   112,
-     113,   114,   115,   116,   117,   118,   119,   120,   121,   122,
-     123,   124,   125,   126,   127,   128,   129,   130,   131,   132,
-     133,   134,   135,   136,   137,   138,   139,   140,   141,   142,
-     143,   144,   145,   146,   147,   148,   149,   150,   151,   152,
-     153,   154,   155,   156,   157,   158,   159,   160,   161,   162,
-     163,   164,   165,   166,   167,   168,   169,   170,   171,   172,
-     173,   174,   175,   176,   177,   178,   179,   180,   181,   182,
-     183,   184,   185,   186,   187,   188,   189,   190,   191,   192,
-     193,   194,   195,   196,   197,   198,   199,   200,   201,   202,
-     203,   204,   205,   206,   207,   208,   209,   210,   211,   212,
-     213,   214,   215,   216,   217,   218,   219,   220,   221,   222,
-     223,   224,   225,   226,   227,   228,   229,   230,   231,   232,
-     233,   234,   235,   236,   237,   238,   239,   240,   241,   242,
-     243,   244,   245,   246,   247,   248,   249,   250,   251,   252,
-     253,   254,   255,   256,   257,   258,   259,   260,   261,   262,
-     263,   264,   265,   266,   267,   268,   269,   270,   271,   272,
-     273,   274,   275,   276,   277,   278,   279,   280,   281,   282,
-     283,   284,   285,   286,   287,   288,   289,   290,   291,   292,
-     293,   294,   295,   296,   297,   298,   299,   300,   301,   302,
-     303,   304,   305,   306,   307,   308,   309,   310,   311,   312,
-     313,   314,   315,   316,   317,   318,   319,   320,   321,   322,
-     323,   324,   325,   326,   327,   328,   329,   330,   331,   332,
-     333,   334,   335,   336,   337,   338,   339,   340,   341,   342,
-     343,   344,   345,   346,   347,   348,   349,   350,   351,   352,
-     353,   354,   355,   356,   357,   358,   359,   360,   361,   362,
-     363,   364,   365,   366,   367,   368,   369,     0,     0,   562,
-     563,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,   564,
-     565,     0,   370,     0,     0,     0,     0,     0,     0,     0,
-     666,   566,   567,   568,   569,   570,     0,     0,     0,     0,
-       0,     0,     0,     0,   372,   373,   374,   375,   376,     0,
-       0,     0,     0,     0,   571,   572,   573,   574,   575,   377,
-     378,   379,   380,   381,   382,   383,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,   642,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,   384,   385,   386,   387,   388,   389,   390,   576,   577,
-     578,   579,   580,   581,   582,   583,   584,   585,   586,   587,
-     588,   391,     0,   392,   393,   394,   395,   396,   397,   398,
-     399,   400,   401,   402,   403,   404,   405,   406,   407,   408,
-     409,   410,   411,   412,   413,   414,   415,   416,   417,   418,
-     419,   420,   421,   422,   423,   424,   425,   426,   427,   428,
-     429,     1,     2,     3,     4,     5,     6,     7,     8,     9,
-      10,    11,    12,    13,    14,    15,    16,    17,    18,    19,
-      20,    21,    22,    23,    24,    25,    26,    27,    28,    29,
-      30,    31,    32,    33,    34,    35,    36,    37,    38,    39,
-      40,    41,    42,    43,    44,    45,    46,    47,    48,    49,
-      50,    51,    52,    53,    54,    55,    56,    57,    58,    59,
-      60,    61,    62,    63,    64,    65,    66,    67,    68,    69,
-      70,    71,    72,    73,    74,    75,    76,    77,    78,    79,
-      80,    81,    82,    83,    84,    85,    86,    87,    88,    89,
-      90,    91,    92,    93,    94,    95,    96,    97,    98,    99,
-     100,   101,   102,   103,   104,   105,   106,   107,   108,   109,
-     110,   111,   112,   113,   114,   115,   116,   117,   118,   119,
-     120,   121,   122,   123,   124,   125,   126,   127,   128,   129,
-     130,   131,   132,   133,   134,   135,   136,   137,   138,   139,
-     140,   141,   142,   143,   144,   145,   146,   147,   148,   149,
-     150,   151,   152,   153,   154,   155,   156,   157,   158,   159,
-     160,   161,   162,   163,   164,   165,   166,   167,   168,   169,
-     170,   171,   172,   173,   174,   175,   176,   177,   178,   179,
-     180,   181,   182,   183,   184,   185,   186,   187,   188,   189,
-     190,   191,   192,   193,   194,   195,   196,   197,   198,   199,
-     200,   201,   202,   203,   204,   205,   206,   207,   208,   209,
-     210,   211,   212,   213,   214,   215,   216,   217,   218,   219,
-     220,   221,   222,   223,   224,   225,   226,   227,   228,   229,
-     230,   231,   232,   233,   234,   235,   236,   237,   238,   239,
-     240,   241,   242,   243,   244,   245,   246,   247,   248,   249,
-     250,   251,   252,   253,   254,   255,   256,   257,   258,   259,
-     260,   261,   262,   263,   264,   265,   266,   267,   268,   269,
-     270,   271,   272,   273,   274,   275,   276,   277,   278,   279,
-     280,   281,   282,   283,   284,   285,   286,   287,   288,   289,
-     290,   291,   292,   293,   294,   295,   296,   297,   298,   299,
-     300,   301,   302,   303,   304,   305,   306,   307,   308,   309,
-     310,   311,   312,   313,   314,   315,   316,   317,   318,   319,
-     320,   321,   322,   323,   324,   325,   326,   327,   328,   329,
-     330,   331,   332,   333,   334,   335,   336,   337,   338,   339,
-     340,   341,   342,   343,   344,   345,   346,   347,   348,   349,
-     350,   351,   352,   353,   354,   355,   356,     0,     0,     0,
-     360,   361,   362,   363,   364,   365,   366,   367,   368,   369,
-       0,     0,   562,   563,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,   564,   565,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,   566,   567,   568,   569,   570,     0,
-       0,     0,     0,     0,     0,     0,     0,   372,   373,   374,
-     375,     0,     0,     0,     0,     0,     0,   571,   572,   573,
-     574,   575,   377,   378,   379,   380,   381,   382,   383,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,   384,   385,   386,   387,   388,   389,
-     390,   576,   577,   578,   579,   580,   581,   582,   583,   584,
-     585,   586,   587,   588,   391,     0,   392,   393,   394,   395,
-     396,   397,   398,   399,   400,   401,   402,   403,   404,   405,
-     406,   407,   408,   409,   410,   411,   412,   413,   414,   415,
-     416,   417,   418,   419,   420,   421,   422,   423,   424,   425,
-     426,   427,   428,   429,     1,     2,     3,     4,     5,     6,
+       0,     0,     0,     0,     0,   446,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,   695,   695,     0,
+     695,     0,   455,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,   694,   694,     0,   694,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,   792,
+     642,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,   695,     0,     0,   446,   446,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,   694,     0,
+     695,     0,     0,     0,     0,     0,     0,   695,     0,     0,
+       0,     0,     0,     0,     0,     0,   694,   695,     0,     0,
+       0,   695,     0,   694,     0,     0,     0,   695,     0,     0,
+       0,     0,     0,   694,     0,     0,     0,   694,     0,     0,
+       0,   506,     0,   694,     1,     2,     3,     4,     5,     6,
        7,     8,     9,    10,    11,    12,    13,    14,    15,    16,
       17,    18,    19,    20,    21,    22,    23,    24,    25,    26,
       27,    28,    29,    30,    31,    32,    33,    34,    35,    36,
@@ -2362,16 +1959,529 @@ static const yytype_int16 yytable[] =
      324,   325,   326,   327,   328,   329,   330,   331,   332,   333,
      334,   335,   336,   337,   338,   339,   340,   341,   342,   343,
      344,   345,   346,   347,   348,   349,   350,   351,   352,   353,
+     354,   355,   356,   357,   358,   359,   360,   361,   362,   363,
+     364,   365,   366,   367,   368,   369,     0,     0,   569,   570,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,   571,   572,
+       0,   370,     0,   670,   671,     0,     0,     0,     0,   672,
+     573,   574,   575,   576,   577,     0,     0,     0,     0,     0,
+       0,     0,     0,   372,   373,   374,   375,   376,     0,     0,
+       0,     0,     0,   578,   579,   580,   581,   582,   377,   378,
+     379,   380,   381,   382,   383,   673,   674,   675,   676,     0,
+     677,   678,   679,   680,   681,   682,   683,   684,   685,   686,
+     384,   385,   386,   387,   388,   389,   390,   583,   584,   585,
+     586,   587,   588,   589,   590,   591,   592,   593,   594,   595,
+     391,   687,   392,   393,   394,   395,   396,   397,   398,   399,
+     400,   401,   402,   403,   404,   405,   406,   407,   408,   409,
+     410,   411,   412,   413,   414,   415,   416,   417,   418,   419,
+     420,   421,   422,   423,   424,   425,   426,   427,   428,   429,
+       1,     2,     3,     4,     5,     6,     7,     8,     9,    10,
+      11,    12,    13,    14,    15,    16,    17,    18,    19,    20,
+      21,    22,    23,    24,    25,    26,    27,    28,    29,    30,
+      31,    32,    33,    34,    35,    36,    37,    38,    39,    40,
+      41,    42,    43,    44,    45,    46,    47,    48,    49,    50,
+      51,    52,    53,    54,    55,    56,    57,    58,    59,    60,
+      61,    62,    63,    64,    65,    66,    67,    68,    69,    70,
+      71,    72,    73,    74,    75,    76,    77,    78,    79,    80,
+      81,    82,    83,    84,    85,    86,    87,    88,    89,    90,
+      91,    92,    93,    94,    95,    96,    97,    98,    99,   100,
+     101,   102,   103,   104,   105,   106,   107,   108,   109,   110,
+     111,   112,   113,   114,   115,   116,   117,   118,   119,   120,
+     121,   122,   123,   124,   125,   126,   127,   128,   129,   130,
+     131,   132,   133,   134,   135,   136,   137,   138,   139,   140,
+     141,   142,   143,   144,   145,   146,   147,   148,   149,   150,
+     151,   152,   153,   154,   155,   156,   157,   158,   159,   160,
+     161,   162,   163,   164,   165,   166,   167,   168,   169,   170,
+     171,   172,   173,   174,   175,   176,   177,   178,   179,   180,
+     181,   182,   183,   184,   185,   186,   187,   188,   189,   190,
+     191,   192,   193,   194,   195,   196,   197,   198,   199,   200,
+     201,   202,   203,   204,   205,   206,   207,   208,   209,   210,
+     211,   212,   213,   214,   215,   216,   217,   218,   219,   220,
+     221,   222,   223,   224,   225,   226,   227,   228,   229,   230,
+     231,   232,   233,   234,   235,   236,   237,   238,   239,   240,
+     241,   242,   243,   244,   245,   246,   247,   248,   249,   250,
+     251,   252,   253,   254,   255,   256,   257,   258,   259,   260,
+     261,   262,   263,   264,   265,   266,   267,   268,   269,   270,
+     271,   272,   273,   274,   275,   276,   277,   278,   279,   280,
+     281,   282,   283,   284,   285,   286,   287,   288,   289,   290,
+     291,   292,   293,   294,   295,   296,   297,   298,   299,   300,
+     301,   302,   303,   304,   305,   306,   307,   308,   309,   310,
+     311,   312,   313,   314,   315,   316,   317,   318,   319,   320,
+     321,   322,   323,   324,   325,   326,   327,   328,   329,   330,
+     331,   332,   333,   334,   335,   336,   337,   338,   339,   340,
+     341,   342,   343,   344,   345,   346,   347,   348,   349,   350,
+     351,   352,   353,   354,   355,   356,   357,   358,   359,   360,
+     361,   362,   363,   364,   365,   366,   367,   368,   369,     0,
+       0,   569,   570,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,   571,   572,     0,   370,     0,   670,   858,     0,     0,
+       0,     0,   672,   573,   574,   575,   576,   577,     0,     0,
+       0,     0,     0,     0,     0,     0,   372,   373,   374,   375,
+     376,     0,     0,     0,     0,     0,   578,   579,   580,   581,
+     582,   377,   378,   379,   380,   381,   382,   383,   673,   674,
+     675,   676,     0,   677,   678,   679,   680,   681,   682,   683,
+     684,   685,   686,   384,   385,   386,   387,   388,   389,   390,
+     583,   584,   585,   586,   587,   588,   589,   590,   591,   592,
+     593,   594,   595,   391,   687,   392,   393,   394,   395,   396,
+     397,   398,   399,   400,   401,   402,   403,   404,   405,   406,
+     407,   408,   409,   410,   411,   412,   413,   414,   415,   416,
+     417,   418,   419,   420,   421,   422,   423,   424,   425,   426,
+     427,   428,   429,     1,     2,     3,     4,     5,     6,     7,
+       8,     9,    10,    11,    12,    13,    14,    15,    16,    17,
+      18,    19,    20,    21,    22,    23,    24,    25,    26,    27,
+      28,    29,    30,    31,    32,    33,    34,    35,    36,    37,
+      38,    39,    40,    41,    42,    43,    44,    45,    46,    47,
+      48,    49,    50,    51,    52,    53,    54,    55,    56,    57,
+      58,    59,    60,    61,    62,    63,    64,    65,    66,    67,
+      68,    69,    70,    71,    72,    73,    74,    75,    76,    77,
+      78,    79,    80,    81,    82,    83,    84,    85,    86,    87,
+      88,    89,    90,    91,    92,    93,    94,    95,    96,    97,
+      98,    99,   100,   101,   102,   103,   104,   105,   106,   107,
+     108,   109,   110,   111,   112,   113,   114,   115,   116,   117,
+     118,   119,   120,   121,   122,   123,   124,   125,   126,   127,
+     128,   129,   130,   131,   132,   133,   134,   135,   136,   137,
+     138,   139,   140,   141,   142,   143,   144,   145,   146,   147,
+     148,   149,   150,   151,   152,   153,   154,   155,   156,   157,
+     158,   159,   160,   161,   162,   163,   164,   165,   166,   167,
+     168,   169,   170,   171,   172,   173,   174,   175,   176,   177,
+     178,   179,   180,   181,   182,   183,   184,   185,   186,   187,
+     188,   189,   190,   191,   192,   193,   194,   195,   196,   197,
+     198,   199,   200,   201,   202,   203,   204,   205,   206,   207,
+     208,   209,   210,   211,   212,   213,   214,   215,   216,   217,
+     218,   219,   220,   221,   222,   223,   224,   225,   226,   227,
+     228,   229,   230,   231,   232,   233,   234,   235,   236,   237,
+     238,   239,   240,   241,   242,   243,   244,   245,   246,   247,
+     248,   249,   250,   251,   252,   253,   254,   255,   256,   257,
+     258,   259,   260,   261,   262,   263,   264,   265,   266,   267,
+     268,   269,   270,   271,   272,   273,   274,   275,   276,   277,
+     278,   279,   280,   281,   282,   283,   284,   285,   286,   287,
+     288,   289,   290,   291,   292,   293,   294,   295,   296,   297,
+     298,   299,   300,   301,   302,   303,   304,   305,   306,   307,
+     308,   309,   310,   311,   312,   313,   314,   315,   316,   317,
+     318,   319,   320,   321,   322,   323,   324,   325,   326,   327,
+     328,   329,   330,   331,   332,   333,   334,   335,   336,   337,
+     338,   339,   340,   341,   342,   343,   344,   345,   346,   347,
+     348,   349,   350,   351,   352,   353,   354,   355,   356,   357,
+     358,   359,   360,   361,   362,   363,   364,   365,   366,   367,
+     368,   369,     0,     0,   569,   570,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,   571,   572,     0,   370,     0,   670,
+       0,     0,     0,     0,     0,   672,   573,   574,   575,   576,
+     577,     0,     0,     0,     0,     0,     0,     0,     0,   372,
+     373,   374,   375,   376,     0,     0,     0,     0,     0,   578,
+     579,   580,   581,   582,   377,   378,   379,   380,   381,   382,
+     383,   673,   674,   675,   676,     0,   677,   678,   679,   680,
+     681,   682,   683,   684,   685,   686,   384,   385,   386,   387,
+     388,   389,   390,   583,   584,   585,   586,   587,   588,   589,
+     590,   591,   592,   593,   594,   595,   391,   687,   392,   393,
+     394,   395,   396,   397,   398,   399,   400,   401,   402,   403,
+     404,   405,   406,   407,   408,   409,   410,   411,   412,   413,
+     414,   415,   416,   417,   418,   419,   420,   421,   422,   423,
+     424,   425,   426,   427,   428,   429,     1,     2,     3,     4,
+       5,     6,     7,     8,     9,    10,    11,    12,    13,    14,
+      15,    16,    17,    18,    19,    20,    21,    22,    23,    24,
+      25,    26,    27,    28,    29,    30,    31,    32,    33,    34,
+      35,    36,    37,    38,    39,    40,    41,    42,    43,    44,
+      45,    46,    47,    48,    49,    50,    51,    52,    53,    54,
+      55,    56,    57,    58,    59,    60,    61,    62,    63,    64,
+      65,    66,    67,    68,    69,    70,    71,    72,    73,    74,
+      75,    76,    77,    78,    79,    80,    81,    82,    83,    84,
+      85,    86,    87,    88,    89,    90,    91,    92,    93,    94,
+      95,    96,    97,    98,    99,   100,   101,   102,   103,   104,
+     105,   106,   107,   108,   109,   110,   111,   112,   113,   114,
+     115,   116,   117,   118,   119,   120,   121,   122,   123,   124,
+     125,   126,   127,   128,   129,   130,   131,   132,   133,   134,
+     135,   136,   137,   138,   139,   140,   141,   142,   143,   144,
+     145,   146,   147,   148,   149,   150,   151,   152,   153,   154,
+     155,   156,   157,   158,   159,   160,   161,   162,   163,   164,
+     165,   166,   167,   168,   169,   170,   171,   172,   173,   174,
+     175,   176,   177,   178,   179,   180,   181,   182,   183,   184,
+     185,   186,   187,   188,   189,   190,   191,   192,   193,   194,
+     195,   196,   197,   198,   199,   200,   201,   202,   203,   204,
+     205,   206,   207,   208,   209,   210,   211,   212,   213,   214,
+     215,   216,   217,   218,   219,   220,   221,   222,   223,   224,
+     225,   226,   227,   228,   229,   230,   231,   232,   233,   234,
+     235,   236,   237,   238,   239,   240,   241,   242,   243,   244,
+     245,   246,   247,   248,   249,   250,   251,   252,   253,   254,
+     255,   256,   257,   258,   259,   260,   261,   262,   263,   264,
+     265,   266,   267,   268,   269,   270,   271,   272,   273,   274,
+     275,   276,   277,   278,   279,   280,   281,   282,   283,   284,
+     285,   286,   287,   288,   289,   290,   291,   292,   293,   294,
+     295,   296,   297,   298,   299,   300,   301,   302,   303,   304,
+     305,   306,   307,   308,   309,   310,   311,   312,   313,   314,
+     315,   316,   317,   318,   319,   320,   321,   322,   323,   324,
+     325,   326,   327,   328,   329,   330,   331,   332,   333,   334,
+     335,   336,   337,   338,   339,   340,   341,   342,   343,   344,
+     345,   346,   347,   348,   349,   350,   351,   352,   353,   354,
+     355,   356,   357,   358,   359,   360,   361,   362,   363,   364,
+     365,   366,   367,   368,   369,     0,     0,   569,   570,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,   571,   572,     0,
+     370,     0,   550,     0,     0,     0,     0,     0,   672,   573,
+     574,   575,   576,   577,     0,     0,     0,     0,     0,     0,
+       0,     0,   372,   373,   374,   375,   376,     0,     0,     0,
+       0,     0,   578,   579,   580,   581,   582,   377,   378,   379,
+     380,   381,   382,   383,   673,   674,   675,   676,     0,   677,
+     678,   679,   680,   681,   682,   683,   684,   685,   686,   384,
+     385,   386,   387,   388,   389,   390,   583,   584,   585,   586,
+     587,   588,   589,   590,   591,   592,   593,   594,   595,   391,
+     687,   392,   393,   394,   395,   396,   397,   398,   399,   400,
+     401,   402,   403,   404,   405,   406,   407,   408,   409,   410,
+     411,   412,   413,   414,   415,   416,   417,   418,   419,   420,
+     421,   422,   423,   424,   425,   426,   427,   428,   429,     1,
+       2,     3,     4,     5,     6,     7,     8,     9,    10,    11,
+      12,    13,    14,    15,    16,    17,    18,    19,    20,    21,
+      22,    23,    24,    25,    26,    27,    28,    29,    30,    31,
+      32,    33,    34,    35,    36,    37,    38,    39,    40,    41,
+      42,    43,    44,    45,    46,    47,    48,    49,    50,    51,
+      52,    53,    54,    55,    56,    57,    58,    59,    60,    61,
+      62,    63,    64,    65,    66,    67,    68,    69,    70,    71,
+      72,    73,    74,    75,    76,    77,    78,    79,    80,    81,
+      82,    83,    84,    85,    86,    87,    88,    89,    90,    91,
+      92,    93,    94,    95,    96,    97,    98,    99,   100,   101,
+     102,   103,   104,   105,   106,   107,   108,   109,   110,   111,
+     112,   113,   114,   115,   116,   117,   118,   119,   120,   121,
+     122,   123,   124,   125,   126,   127,   128,   129,   130,   131,
+     132,   133,   134,   135,   136,   137,   138,   139,   140,   141,
+     142,   143,   144,   145,   146,   147,   148,   149,   150,   151,
+     152,   153,   154,   155,   156,   157,   158,   159,   160,   161,
+     162,   163,   164,   165,   166,   167,   168,   169,   170,   171,
+     172,   173,   174,   175,   176,   177,   178,   179,   180,   181,
+     182,   183,   184,   185,   186,   187,   188,   189,   190,   191,
+     192,   193,   194,   195,   196,   197,   198,   199,   200,   201,
+     202,   203,   204,   205,   206,   207,   208,   209,   210,   211,
+     212,   213,   214,   215,   216,   217,   218,   219,   220,   221,
+     222,   223,   224,   225,   226,   227,   228,   229,   230,   231,
+     232,   233,   234,   235,   236,   237,   238,   239,   240,   241,
+     242,   243,   244,   245,   246,   247,   248,   249,   250,   251,
+     252,   253,   254,   255,   256,   257,   258,   259,   260,   261,
+     262,   263,   264,   265,   266,   267,   268,   269,   270,   271,
+     272,   273,   274,   275,   276,   277,   278,   279,   280,   281,
+     282,   283,   284,   285,   286,   287,   288,   289,   290,   291,
+     292,   293,   294,   295,   296,   297,   298,   299,   300,   301,
+     302,   303,   304,   305,   306,   307,   308,   309,   310,   311,
+     312,   313,   314,   315,   316,   317,   318,   319,   320,   321,
+     322,   323,   324,   325,   326,   327,   328,   329,   330,   331,
+     332,   333,   334,   335,   336,   337,   338,   339,   340,   341,
+     342,   343,   344,   345,   346,   347,   348,   349,   350,   351,
+     352,   353,   354,   355,   356,   357,   358,   359,   360,   361,
+     362,   363,   364,   365,   366,   367,   368,   369,     0,     0,
+     569,   570,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+     571,   572,     0,   370,     0,     0,     0,     0,     0,     0,
+       0,   672,   573,   574,   575,   576,   577,     0,     0,     0,
+       0,     0,     0,     0,     0,   372,   373,   374,   375,   376,
+       0,     0,     0,     0,     0,   578,   579,   580,   581,   582,
+     377,   378,   379,   380,   381,   382,   383,   673,   674,   675,
+     676,     0,   677,   678,   679,   680,   681,   682,   683,   684,
+     685,   686,   384,   385,   386,   387,   388,   389,   390,   583,
+     584,   585,   586,   587,   588,   589,   590,   591,   592,   593,
+     594,   595,   391,   687,   392,   393,   394,   395,   396,   397,
+     398,   399,   400,   401,   402,   403,   404,   405,   406,   407,
+     408,   409,   410,   411,   412,   413,   414,   415,   416,   417,
+     418,   419,   420,   421,   422,   423,   424,   425,   426,   427,
+     428,   429,     1,     2,     3,     4,     5,     6,     7,     8,
+       9,    10,    11,    12,    13,    14,    15,    16,    17,    18,
+      19,    20,    21,    22,    23,    24,    25,    26,    27,    28,
+      29,    30,    31,    32,    33,    34,    35,    36,    37,    38,
+      39,    40,    41,    42,    43,    44,    45,    46,    47,    48,
+      49,    50,    51,    52,    53,    54,    55,    56,    57,    58,
+      59,    60,    61,    62,    63,    64,    65,    66,    67,    68,
+      69,    70,    71,    72,    73,    74,    75,    76,    77,    78,
+      79,    80,    81,    82,    83,    84,    85,    86,    87,    88,
+      89,    90,    91,    92,    93,    94,    95,    96,    97,    98,
+      99,   100,   101,   102,   103,   104,   105,   106,   107,   108,
+     109,   110,   111,   112,   113,   114,   115,   116,   117,   118,
+     119,   120,   121,   122,   123,   124,   125,   126,   127,   128,
+     129,   130,   131,   132,   133,   134,   135,   136,   137,   138,
+     139,   140,   141,   142,   143,   144,   145,   146,   147,   148,
+     149,   150,   151,   152,   153,   154,   155,   156,   157,   158,
+     159,   160,   161,   162,   163,   164,   165,   166,   167,   168,
+     169,   170,   171,   172,   173,   174,   175,   176,   177,   178,
+     179,   180,   181,   182,   183,   184,   185,   186,   187,   188,
+     189,   190,   191,   192,   193,   194,   195,   196,   197,   198,
+     199,   200,   201,   202,   203,   204,   205,   206,   207,   208,
+     209,   210,   211,   212,   213,   214,   215,   216,   217,   218,
+     219,   220,   221,   222,   223,   224,   225,   226,   227,   228,
+     229,   230,   231,   232,   233,   234,   235,   236,   237,   238,
+     239,   240,   241,   242,   243,   244,   245,   246,   247,   248,
+     249,   250,   251,   252,   253,   254,   255,   256,   257,   258,
+     259,   260,   261,   262,   263,   264,   265,   266,   267,   268,
+     269,   270,   271,   272,   273,   274,   275,   276,   277,   278,
+     279,   280,   281,   282,   283,   284,   285,   286,   287,   288,
+     289,   290,   291,   292,   293,   294,   295,   296,   297,   298,
+     299,   300,   301,   302,   303,   304,   305,   306,   307,   308,
+     309,   310,   311,   312,   313,   314,   315,   316,   317,   318,
+     319,   320,   321,   322,   323,   324,   325,   326,   327,   328,
+     329,   330,   331,   332,   333,   334,   335,   336,   337,   338,
+     339,   340,   341,   342,   343,   344,   345,   346,   347,   348,
+     349,   350,   351,   352,   353,   354,   355,   356,   357,   358,
+     359,   360,   361,   362,   363,   364,   365,   366,   367,   368,
+     369,     0,     0,   569,   570,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,   571,   572,     0,   370,     0,     0,     0,
+       0,     0,     0,     0,   672,   573,   574,   575,   576,   577,
+       0,     0,     0,     0,     0,     0,     0,     0,   372,   373,
+     374,   375,   376,     0,     0,     0,     0,     0,   578,   579,
+     580,   581,   582,   377,   378,   379,   380,   381,   382,   383,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,   384,   385,   386,   387,   388,
+     389,   390,   583,   584,   585,   586,   587,   588,   589,   590,
+     591,   592,   593,   594,   595,   391,     0,   392,   393,   394,
+     395,   396,   397,   398,   399,   400,   401,   402,   403,   404,
+     405,   406,   407,   408,   409,   410,   411,   412,   413,   414,
+     415,   416,   417,   418,   419,   420,   421,   422,   423,   424,
+     425,   426,   427,   428,   429,     1,     2,     3,     4,     5,
+       6,     7,     8,     9,    10,    11,    12,    13,    14,    15,
+      16,    17,    18,    19,    20,    21,    22,    23,    24,    25,
+      26,    27,    28,    29,    30,    31,    32,    33,    34,    35,
+      36,    37,    38,    39,    40,    41,    42,    43,    44,    45,
+      46,    47,    48,    49,    50,    51,    52,    53,    54,    55,
+      56,    57,    58,    59,    60,    61,    62,    63,    64,    65,
+      66,    67,    68,    69,    70,    71,    72,    73,    74,    75,
+      76,    77,    78,    79,    80,    81,    82,    83,    84,    85,
+      86,    87,    88,    89,    90,    91,    92,    93,    94,    95,
+      96,    97,    98,    99,   100,   101,   102,   103,   104,   105,
+     106,   107,   108,   109,   110,   111,   112,   113,   114,   115,
+     116,   117,   118,   119,   120,   121,   122,   123,   124,   125,
+     126,   127,   128,   129,   130,   131,   132,   133,   134,   135,
+     136,   137,   138,   139,   140,   141,   142,   143,   144,   145,
+     146,   147,   148,   149,   150,   151,   152,   153,   154,   155,
+     156,   157,   158,   159,   160,   161,   162,   163,   164,   165,
+     166,   167,   168,   169,   170,   171,   172,   173,   174,   175,
+     176,   177,   178,   179,   180,   181,   182,   183,   184,   185,
+     186,   187,   188,   189,   190,   191,   192,   193,   194,   195,
+     196,   197,   198,   199,   200,   201,   202,   203,   204,   205,
+     206,   207,   208,   209,   210,   211,   212,   213,   214,   215,
+     216,   217,   218,   219,   220,   221,   222,   223,   224,   225,
+     226,   227,   228,   229,   230,   231,   232,   233,   234,   235,
+     236,   237,   238,   239,   240,   241,   242,   243,   244,   245,
+     246,   247,   248,   249,   250,   251,   252,   253,   254,   255,
+     256,   257,   258,   259,   260,   261,   262,   263,   264,   265,
+     266,   267,   268,   269,   270,   271,   272,   273,   274,   275,
+     276,   277,   278,   279,   280,   281,   282,   283,   284,   285,
+     286,   287,   288,   289,   290,   291,   292,   293,   294,   295,
+     296,   297,   298,   299,   300,   301,   302,   303,   304,   305,
+     306,   307,   308,   309,   310,   311,   312,   313,   314,   315,
+     316,   317,   318,   319,   320,   321,   322,   323,   324,   325,
+     326,   327,   328,   329,   330,   331,   332,   333,   334,   335,
+     336,   337,   338,   339,   340,   341,   342,   343,   344,   345,
+     346,   347,   348,   349,   350,   351,   352,   353,   354,   355,
+     356,     0,     0,     0,   360,   361,   362,   363,   364,   365,
+     366,   367,   368,   369,     0,     0,   569,   570,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,   571,   572,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,   573,   574,
+     575,   576,   577,     0,     0,     0,     0,     0,     0,     0,
+       0,   372,   373,   374,   375,     0,     0,     0,     0,     0,
+       0,   578,   579,   580,   581,   582,   377,   378,   379,   380,
+     381,   382,   383,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,   384,   385,
+     386,   387,   388,   389,   390,   583,   584,   585,   586,   587,
+     588,   589,   590,   591,   592,   593,   594,   595,   391,     0,
+     392,   393,   394,   395,   396,   397,   398,   399,   400,   401,
+     402,   403,   404,   405,   406,   407,   408,   409,   410,   411,
+     412,   413,   414,   415,   416,   417,   418,   419,   420,   421,
+     422,   423,   424,   425,   426,   427,   428,   429,     1,     2,
+       3,     4,     5,     6,     7,     8,     9,    10,    11,    12,
+      13,    14,    15,    16,    17,    18,    19,    20,    21,    22,
+      23,    24,    25,    26,    27,    28,    29,    30,    31,    32,
+      33,    34,    35,    36,    37,    38,    39,    40,    41,    42,
+      43,    44,    45,    46,    47,    48,    49,    50,    51,    52,
+      53,    54,    55,    56,    57,    58,    59,    60,    61,    62,
+      63,    64,    65,    66,    67,    68,    69,    70,    71,    72,
+      73,    74,    75,    76,    77,    78,    79,    80,    81,    82,
+      83,    84,    85,    86,    87,    88,    89,    90,    91,    92,
+      93,    94,    95,    96,    97,    98,    99,   100,   101,   102,
+     103,   104,   105,   106,   107,   108,   109,   110,   111,   112,
+     113,   114,   115,   116,   117,   118,   119,   120,   121,   122,
+     123,   124,   125,   126,   127,   128,   129,   130,   131,   132,
+     133,   134,   135,   136,   137,   138,   139,   140,   141,   142,
+     143,   144,   145,   146,   147,   148,   149,   150,   151,   152,
+     153,   154,   155,   156,   157,   158,   159,   160,   161,   162,
+     163,   164,   165,   166,   167,   168,   169,   170,   171,   172,
+     173,   174,   175,   176,   177,   178,   179,   180,   181,   182,
+     183,   184,   185,   186,   187,   188,   189,   190,   191,   192,
+     193,   194,   195,   196,   197,   198,   199,   200,   201,   202,
+     203,   204,   205,   206,   207,   208,   209,   210,   211,   212,
+     213,   214,   215,   216,   217,   218,   219,   220,   221,   222,
+     223,   224,   225,   226,   227,   228,   229,   230,   231,   232,
+     233,   234,   235,   236,   237,   238,   239,   240,   241,   242,
+     243,   244,   245,   246,   247,   248,   249,   250,   251,   252,
+     253,   254,   255,   256,   257,   258,   259,   260,   261,   262,
+     263,   264,   265,   266,   267,   268,   269,   270,   271,   272,
+     273,   274,   275,   276,   277,   278,   279,   280,   281,   282,
+     283,   284,   285,   286,   287,   288,   289,   290,   291,   292,
+     293,   294,   295,   296,   297,   298,   299,   300,   301,   302,
+     303,   304,   305,   306,   307,   308,   309,   310,   311,   312,
+     313,   314,   315,   316,   317,   318,   319,   320,   321,   322,
+     323,   324,   325,   326,   327,   328,   329,   330,   331,   332,
+     333,   334,   335,   336,   337,   338,   339,   340,   341,   342,
+     343,   344,   345,   346,   347,   348,   349,   350,   351,   352,
+     353,   354,   355,   356,   357,   358,   359,   360,   361,   362,
+     363,   364,   365,   366,   367,   368,   369,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,   370,     0,     0,     0,     0,     0,     0,     0,
+     371,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,   372,   373,   374,   375,   376,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,   377,
+     378,   379,   380,   381,   382,   383,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,   384,   385,   386,   387,   388,   389,   390,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,   391,     0,   392,   393,   394,   395,   396,   397,   398,
+     399,   400,   401,   402,   403,   404,   405,   406,   407,   408,
+     409,   410,   411,   412,   413,   414,   415,   416,   417,   418,
+     419,   420,   421,   422,   423,   424,   425,   426,   427,   428,
+     429,     1,     2,     3,     4,     5,     6,     7,     8,     9,
+      10,    11,    12,    13,    14,    15,    16,    17,    18,    19,
+      20,    21,    22,    23,    24,    25,    26,    27,    28,    29,
+      30,    31,    32,    33,    34,    35,    36,    37,    38,    39,
+      40,    41,    42,    43,    44,    45,    46,    47,    48,    49,
+      50,    51,    52,    53,    54,    55,    56,    57,    58,    59,
+      60,    61,    62,    63,    64,    65,    66,    67,    68,    69,
+      70,    71,    72,    73,    74,    75,    76,    77,    78,    79,
+      80,    81,    82,    83,    84,    85,    86,    87,    88,    89,
+      90,    91,    92,    93,    94,    95,    96,    97,    98,    99,
+     100,   101,   102,   103,   104,   105,   106,   107,   108,   109,
+     110,   111,   112,   113,   114,   115,   116,   117,   118,   119,
+     120,   121,   122,   123,   124,   125,   126,   127,   128,   129,
+     130,   131,   132,   133,   134,   135,   136,   137,   138,   139,
+     140,   141,   142,   143,   144,   145,   146,   147,   148,   149,
+     150,   151,   152,   153,   154,   155,   156,   157,   158,   159,
+     160,   161,   162,   163,   164,   165,   166,   167,   168,   169,
+     170,   171,   172,   173,   174,   175,   176,   177,   178,   179,
+     180,   181,   182,   183,   184,   185,   186,   187,   188,   189,
+     190,   191,   192,   193,   194,   195,   196,   197,   198,   199,
+     200,   201,   202,   203,   204,   205,   206,   207,   208,   209,
+     210,   211,   212,   213,   214,   215,   216,   217,   218,   219,
+     220,   221,   222,   223,   224,   225,   226,   227,   228,   229,
+     230,   231,   232,   233,   234,   235,   236,   237,   238,   239,
+     240,   241,   242,   243,   244,   245,   246,   247,   248,   249,
+     250,   251,   252,   253,   254,   255,   256,   257,   258,   259,
+     260,   261,   262,   263,   264,   265,   266,   267,   268,   269,
+     270,   271,   272,   273,   274,   275,   276,   277,   278,   279,
+     280,   281,   282,   283,   284,   285,   286,   287,   288,   289,
+     290,   291,   292,   293,   294,   295,   296,   297,   298,   299,
+     300,   301,   302,   303,   304,   305,   306,   307,   308,   309,
+     310,   311,   312,   313,   314,   315,   316,   317,   318,   319,
+     320,   321,   322,   323,   324,   325,   326,   327,   328,   329,
+     330,   331,   332,   333,   334,   335,   336,   337,   338,   339,
+     340,   341,   342,   343,   344,   345,   346,   347,   348,   349,
+     350,   351,   352,   353,   354,   355,   356,     0,     0,     0,
+     360,   361,   362,   363,   364,   365,   366,   367,   368,   369,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,   372,   373,   374,
+     375,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,   377,   378,   379,   380,   381,   382,   383,   673,
+       0,     0,   676,     0,   677,   678,     0,     0,   681,     0,
+       0,     0,     0,     0,   384,   385,   386,   387,   388,   389,
+     390,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,   391,     0,   392,   393,   394,   395,
+     396,   397,   398,   399,   400,   401,   402,   403,   404,   405,
+     406,   407,   408,   409,   410,   411,   412,   413,   414,   415,
+     416,   417,   418,   419,   420,   421,   422,   423,   424,   425,
+     426,   427,   428,   429,     1,     2,     3,     4,     5,     6,
+       7,     8,     9,    10,    11,    12,    13,    14,    15,    16,
+      17,    18,    19,    20,    21,    22,    23,    24,    25,    26,
+      27,    28,    29,    30,    31,    32,    33,    34,    35,    36,
+      37,    38,    39,    40,    41,    42,    43,    44,    45,    46,
+      47,    48,    49,    50,    51,    52,    53,    54,    55,    56,
+      57,    58,    59,    60,    61,    62,    63,    64,    65,    66,
+      67,    68,    69,    70,    71,    72,    73,    74,    75,    76,
+      77,    78,    79,    80,    81,    82,    83,    84,    85,    86,
+      87,    88,    89,    90,    91,    92,    93,    94,    95,    96,
+      97,    98,    99,   100,   101,   102,   103,   104,   105,   106,
+     107,   108,   109,   110,   111,   112,   113,   114,   115,   116,
+     117,   118,   119,   120,   121,   122,   123,   124,   125,   126,
+     127,   128,   129,   130,   131,   132,   133,   134,   135,   136,
+     137,   138,   139,   140,   141,   142,   143,   144,   145,   146,
+     147,   148,   149,   150,   151,   152,   153,   154,   155,   156,
+     157,   158,   159,   160,   161,   162,   163,   164,   165,   166,
+     167,   168,   169,   170,   171,   172,   173,   174,   175,   176,
+     177,   178,   179,   180,   181,   182,   183,   184,   185,   186,
+     187,   188,   189,   190,   191,   192,   193,   194,   195,   196,
+     197,   198,   199,   200,   201,   202,   203,   204,   205,   206,
+     207,   208,   209,   210,   211,   212,   213,   214,   215,   216,
+     217,   218,   219,   220,   221,   222,   223,   224,   225,   226,
+     227,   228,   229,   230,   231,   232,   233,   234,   235,   236,
+     237,   238,   239,   240,   241,   242,   243,   244,   245,   246,
+     247,   248,   249,   250,   251,   252,   253,   254,   255,   256,
+     257,   258,   259,   260,   261,   262,   263,   264,   265,   266,
+     267,   268,   269,   270,   271,   272,   273,   274,   275,   276,
+     277,   278,   279,   280,   281,   282,   283,   284,   285,   286,
+     287,   288,   289,   290,   291,   292,   293,   294,   295,   296,
+     297,   298,   299,   300,   301,   302,   303,   304,   305,   306,
+     307,   308,   309,   310,   311,   312,   313,   314,   315,   316,
+     317,   318,   319,   320,   321,   322,   323,   324,   325,   326,
+     327,   328,   329,   330,   331,   332,   333,   334,   335,   336,
+     337,   338,   339,   340,   341,   342,   343,   344,   345,   346,
+     347,   348,   349,   350,   351,   352,   353,   354,   355,   356,
+       0,     0,     0,   360,   361,   362,   363,   364,   365,   366,
+     367,   368,   369,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,   496,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+     372,   373,   374,   375,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,   497,   377,   378,   379,   380,   381,
+     382,   383,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,   384,   385,   386,
+     387,   388,   389,   390,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,   391,     0,   392,
+     393,   394,   395,   396,   397,   398,   399,   400,   401,   402,
+     403,   404,   405,   406,   407,   408,   409,   410,   411,   412,
+     413,   414,   415,   416,   417,   418,   419,   420,   421,   422,
+     423,   424,   425,   426,   427,   428,   429,     1,     2,     3,
+       4,     5,     6,     7,     8,     9,    10,    11,    12,    13,
+      14,    15,    16,    17,    18,    19,    20,    21,    22,    23,
+      24,    25,    26,    27,    28,    29,    30,    31,    32,    33,
+      34,    35,    36,    37,    38,    39,    40,    41,    42,    43,
+      44,    45,    46,    47,    48,    49,    50,    51,    52,    53,
+      54,    55,    56,    57,    58,    59,    60,    61,    62,    63,
+      64,    65,    66,    67,    68,    69,    70,    71,    72,    73,
+      74,    75,    76,    77,    78,    79,    80,    81,    82,    83,
+      84,    85,    86,    87,    88,    89,    90,    91,    92,    93,
+      94,    95,    96,    97,    98,    99,   100,   101,   102,   103,
+     104,   105,   106,   107,   108,   109,   110,   111,   112,   113,
+     114,   115,   116,   117,   118,   119,   120,   121,   122,   123,
+     124,   125,   126,   127,   128,   129,   130,   131,   132,   133,
+     134,   135,   136,   137,   138,   139,   140,   141,   142,   143,
+     144,   145,   146,   147,   148,   149,   150,   151,   152,   153,
+     154,   155,   156,   157,   158,   159,   160,   161,   162,   163,
+     164,   165,   166,   167,   168,   169,   170,   171,   172,   173,
+     174,   175,   176,   177,   178,   179,   180,   181,   182,   183,
+     184,   185,   186,   187,   188,   189,   190,   191,   192,   193,
+     194,   195,   196,   197,   198,   199,   200,   201,   202,   203,
+     204,   205,   206,   207,   208,   209,   210,   211,   212,   213,
+     214,   215,   216,   217,   218,   219,   220,   221,   222,   223,
+     224,   225,   226,   227,   228,   229,   230,   231,   232,   233,
+     234,   235,   236,   237,   238,   239,   240,   241,   242,   243,
+     244,   245,   246,   247,   248,   249,   250,   251,   252,   253,
+     254,   255,   256,   257,   258,   259,   260,   261,   262,   263,
+     264,   265,   266,   267,   268,   269,   270,   271,   272,   273,
+     274,   275,   276,   277,   278,   279,   280,   281,   282,   283,
+     284,   285,   286,   287,   288,   289,   290,   291,   292,   293,
+     294,   295,   296,   297,   298,   299,   300,   301,   302,   303,
+     304,   305,   306,   307,   308,   309,   310,   311,   312,   313,
+     314,   315,   316,   317,   318,   319,   320,   321,   322,   323,
+     324,   325,   326,   327,   328,   329,   330,   331,   332,   333,
+     334,   335,   336,   337,   338,   339,   340,   341,   342,   343,
+     344,   345,   346,   347,   348,   349,   350,   351,   352,   353,
      354,   355,   356,     0,     0,     0,   360,   361,   362,   363,
      364,   365,   366,   367,   368,   369,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,   370,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,   372,   373,   374,   375,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,   377,   378,
-     379,   380,   381,   382,   383,   667,     0,     0,   670,     0,
-     671,   672,     0,     0,   675,     0,     0,     0,     0,     0,
+     379,   380,   381,   382,   383,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
      384,   385,   386,   387,   388,   389,   390,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
      391,     0,   392,   393,   394,   395,   396,   397,   398,   399,
@@ -2417,11 +2527,11 @@ static const yytype_int16 yytable[] =
      361,   362,   363,   364,   365,   366,   367,   368,   369,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,   553,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,   488,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,   372,   373,   374,   375,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-     489,   377,   378,   379,   380,   381,   382,   383,     0,     0,
+       0,   377,   378,   379,   380,   381,   382,   383,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,   384,   385,   386,   387,   388,   389,   390,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
@@ -2468,7 +2578,7 @@ static const yytype_int16 yytable[] =
        0,     0,   360,   361,   362,   363,   364,   365,   366,   367,
      368,   369,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,   370,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,   791,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,   372,
      373,   374,   375,     0,     0,     0,     0,     0,     0,     0,
@@ -2520,7 +2630,7 @@ static const yytype_int16 yytable[] =
      365,   366,   367,   368,   369,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,   550,     0,     0,     0,     0,     0,
+       0,     0,     0,   796,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,   372,   373,   374,   375,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,   377,   378,   379,
@@ -2571,7 +2681,7 @@ static const yytype_int16 yytable[] =
      362,   363,   364,   365,   366,   367,   368,   369,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,   784,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,   915,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,   372,   373,   374,   375,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
@@ -2622,7 +2732,7 @@ static const yytype_int16 yytable[] =
        0,   360,   361,   362,   363,   364,   365,   366,   367,   368,
      369,     0,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,   789,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,   950,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,   372,   373,
      374,   375,     0,     0,     0,     0,     0,     0,     0,     0,
@@ -2674,7 +2784,7 @@ static const yytype_int16 yytable[] =
      366,   367,   368,   369,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,   908,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,   995,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
        0,   372,   373,   374,   375,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,   377,   378,   379,   380,
@@ -2725,7 +2835,7 @@ static const yytype_int16 yytable[] =
      363,   364,   365,   366,   367,   368,   369,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,   943,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,   372,   373,   374,   375,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,   377,
@@ -2737,256 +2847,7 @@ static const yytype_int16 yytable[] =
      399,   400,   401,   402,   403,   404,   405,   406,   407,   408,
      409,   410,   411,   412,   413,   414,   415,   416,   417,   418,
      419,   420,   421,   422,   423,   424,   425,   426,   427,   428,
-     429,     1,     2,     3,     4,     5,     6,     7,     8,     9,
-      10,    11,    12,    13,    14,    15,    16,    17,    18,    19,
-      20,    21,    22,    23,    24,    25,    26,    27,    28,    29,
-      30,    31,    32,    33,    34,    35,    36,    37,    38,    39,
-      40,    41,    42,    43,    44,    45,    46,    47,    48,    49,
-      50,    51,    52,    53,    54,    55,    56,    57,    58,    59,
-      60,    61,    62,    63,    64,    65,    66,    67,    68,    69,
-      70,    71,    72,    73,    74,    75,    76,    77,    78,    79,
-      80,    81,    82,    83,    84,    85,    86,    87,    88,    89,
-      90,    91,    92,    93,    94,    95,    96,    97,    98,    99,
-     100,   101,   102,   103,   104,   105,   106,   107,   108,   109,
-     110,   111,   112,   113,   114,   115,   116,   117,   118,   119,
-     120,   121,   122,   123,   124,   125,   126,   127,   128,   129,
-     130,   131,   132,   133,   134,   135,   136,   137,   138,   139,
-     140,   141,   142,   143,   144,   145,   146,   147,   148,   149,
-     150,   151,   152,   153,   154,   155,   156,   157,   158,   159,
-     160,   161,   162,   163,   164,   165,   166,   167,   168,   169,
-     170,   171,   172,   173,   174,   175,   176,   177,   178,   179,
-     180,   181,   182,   183,   184,   185,   186,   187,   188,   189,
-     190,   191,   192,   193,   194,   195,   196,   197,   198,   199,
-     200,   201,   202,   203,   204,   205,   206,   207,   208,   209,
-     210,   211,   212,   213,   214,   215,   216,   217,   218,   219,
-     220,   221,   222,   223,   224,   225,   226,   227,   228,   229,
-     230,   231,   232,   233,   234,   235,   236,   237,   238,   239,
-     240,   241,   242,   243,   244,   245,   246,   247,   248,   249,
-     250,   251,   252,   253,   254,   255,   256,   257,   258,   259,
-     260,   261,   262,   263,   264,   265,   266,   267,   268,   269,
-     270,   271,   272,   273,   274,   275,   276,   277,   278,   279,
-     280,   281,   282,   283,   284,   285,   286,   287,   288,   289,
-     290,   291,   292,   293,   294,   295,   296,   297,   298,   299,
-     300,   301,   302,   303,   304,   305,   306,   307,   308,   309,
-     310,   311,   312,   313,   314,   315,   316,   317,   318,   319,
-     320,   321,   322,   323,   324,   325,   326,   327,   328,   329,
-     330,   331,   332,   333,   334,   335,   336,   337,   338,   339,
-     340,   341,   342,   343,   344,   345,   346,   347,   348,   349,
-     350,   351,   352,   353,   354,   355,   356,     0,     0,     0,
-     360,   361,   362,   363,   364,   365,   366,   367,   368,   369,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,   988,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,   372,   373,   374,
-     375,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,   377,   378,   379,   380,   381,   382,   383,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,   384,   385,   386,   387,   388,   389,
-     390,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,   391,     0,   392,   393,   394,   395,
-     396,   397,   398,   399,   400,   401,   402,   403,   404,   405,
-     406,   407,   408,   409,   410,   411,   412,   413,   414,   415,
-     416,   417,   418,   419,   420,   421,   422,   423,   424,   425,
-     426,   427,   428,   429,     1,     2,     3,     4,     5,     6,
-       7,     8,     9,    10,    11,    12,    13,    14,    15,    16,
-      17,    18,    19,    20,    21,    22,    23,    24,    25,    26,
-      27,    28,    29,    30,    31,    32,    33,    34,    35,    36,
-      37,    38,    39,    40,    41,    42,    43,    44,    45,    46,
-      47,    48,    49,    50,    51,    52,    53,    54,    55,    56,
-      57,    58,    59,    60,    61,    62,    63,    64,    65,    66,
-      67,    68,    69,    70,    71,    72,    73,    74,    75,    76,
-      77,    78,    79,    80,    81,    82,    83,    84,    85,    86,
-      87,    88,    89,    90,    91,    92,    93,    94,    95,    96,
-      97,    98,    99,   100,   101,   102,   103,   104,   105,   106,
-     107,   108,   109,   110,   111,   112,   113,   114,   115,   116,
-     117,   118,   119,   120,   121,   122,   123,   124,   125,   126,
-     127,   128,   129,   130,   131,   132,   133,   134,   135,   136,
-     137,   138,   139,   140,   141,   142,   143,   144,   145,   146,
-     147,   148,   149,   150,   151,   152,   153,   154,   155,   156,
-     157,   158,   159,   160,   161,   162,   163,   164,   165,   166,
-     167,   168,   169,   170,   171,   172,   173,   174,   175,   176,
-     177,   178,   179,   180,   181,   182,   183,   184,   185,   186,
-     187,   188,   189,   190,   191,   192,   193,   194,   195,   196,
-     197,   198,   199,   200,   201,   202,   203,   204,   205,   206,
-     207,   208,   209,   210,   211,   212,   213,   214,   215,   216,
-     217,   218,   219,   220,   221,   222,   223,   224,   225,   226,
-     227,   228,   229,   230,   231,   232,   233,   234,   235,   236,
-     237,   238,   239,   240,   241,   242,   243,   244,   245,   246,
-     247,   248,   249,   250,   251,   252,   253,   254,   255,   256,
-     257,   258,   259,   260,   261,   262,   263,   264,   265,   266,
-     267,   268,   269,   270,   271,   272,   273,   274,   275,   276,
-     277,   278,   279,   280,   281,   282,   283,   284,   285,   286,
-     287,   288,   289,   290,   291,   292,   293,   294,   295,   296,
-     297,   298,   299,   300,   301,   302,   303,   304,   305,   306,
-     307,   308,   309,   310,   311,   312,   313,   314,   315,   316,
-     317,   318,   319,   320,   321,   322,   323,   324,   325,   326,
-     327,   328,   329,   330,   331,   332,   333,   334,   335,   336,
-     337,   338,   339,   340,   341,   342,   343,   344,   345,   346,
-     347,   348,   349,   350,   351,   352,   353,   354,   355,   356,
-       0,     0,     0,   360,   361,   362,   363,   364,   365,   366,
-     367,   368,   369,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-     372,   373,   374,   375,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,   377,   378,   379,   380,   381,
-     382,   383,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,   384,   385,   386,
-     387,   388,   389,   390,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,   391,     0,   392,
-     393,   394,   395,   396,   397,   398,   399,   400,   401,   402,
-     403,   404,   405,   406,   407,   408,   409,   410,   411,   412,
-     413,   414,   415,   416,   417,   418,   419,   420,   421,   422,
-     423,   424,   425,   426,   427,   428,   429,     2,     3,     4,
-       5,     6,     7,     8,     9,    10,    11,    12,    13,    14,
-      15,    16,    17,    18,    19,    20,    21,    22,    23,    24,
-      25,    26,    27,    28,    29,    30,    31,    32,    33,    34,
-      35,    36,    37,    38,    39,    40,    41,    42,    43,    44,
-      45,    46,    47,    48,    49,    50,    51,    52,    53,    54,
-      55,    56,    57,    58,     0,     0,    61,    62,    63,    64,
-      65,    66,    67,    68,    69,    70,    71,    72,    73,    74,
-      75,    76,    77,    78,    79,    80,    81,    82,    83,    84,
-      85,    86,    87,    88,    89,    90,    91,    92,    93,    94,
-      95,    96,    97,    98,    99,   100,   101,   102,   103,   104,
-     105,   106,   107,   108,   109,   110,   111,   112,   113,   114,
-     115,   116,   117,   118,   119,   120,   121,   122,   123,   124,
-     125,   126,   127,   128,   129,   130,   131,   132,   133,   134,
-     135,   136,   137,   138,   139,   140,   141,   142,   143,   144,
-     145,   146,   147,   148,   149,   150,   151,   152,   153,   154,
-     155,   156,   157,   158,   159,   160,   161,   162,   163,   164,
-     165,   166,   167,   168,   169,   170,   171,   172,   173,   174,
-     175,   176,   177,   178,   179,   180,   181,   182,   183,   184,
-     185,   186,   187,   188,   189,   190,   191,   192,   193,   194,
-     195,   196,   197,   198,   199,     0,   201,     0,   203,   204,
-     205,   206,   207,   208,   209,   210,   211,   212,   213,   214,
-     215,   216,   217,   218,   219,   220,   221,   222,   223,   224,
-     225,   226,   227,   228,   229,   230,   231,   232,   233,   234,
-     235,   236,   237,   238,   239,   240,   241,   242,   243,   244,
-     245,   246,   247,   248,   249,   250,   251,   252,   253,   254,
-     255,   256,   257,   258,   259,   260,   261,   262,   263,   264,
-     265,   266,   267,   268,   269,   270,   271,   272,   273,   274,
-     275,   276,   277,   278,   279,   280,   281,   282,   283,   284,
-     285,   286,   287,   288,   289,   290,   291,   292,   293,   294,
-     295,   296,   297,   298,   299,   300,   301,   302,   303,   304,
-     305,   306,   307,   308,   309,   310,   311,   312,   313,   314,
-     315,   316,   317,   318,   319,   320,   321,   322,   323,   324,
-     325,   326,   327,   328,   329,   330,   331,   332,   333,   334,
-     335,   336,   337,   338,   339,   340,   341,   342,   343,   344,
-     345,   346,   347,   348,   349,   350,   351,   352,   353,   354,
-     355,   356,     0,     0,     0,     0,     0,     0,   363,     0,
-       0,     0,   367,   368,   369,     0,     0,   562,   563,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,   564,   565,     0,
-       0,     0,   711,   860,     0,     0,     0,     0,     0,   566,
-     567,   568,   569,   570,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,   571,   572,   573,   574,   575,   377,     0,     0,
-       0,     0,   382,   383,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,   576,   577,   578,   579,
-     580,   581,   582,   583,   584,   585,   586,   587,   588,     0,
-       0,   392,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,   405,     2,     3,     4,     5,     6,
-       7,     8,     9,    10,    11,    12,    13,    14,    15,    16,
-      17,    18,    19,    20,    21,    22,    23,    24,    25,    26,
-      27,    28,    29,    30,    31,    32,    33,    34,    35,    36,
-      37,    38,    39,    40,    41,    42,    43,    44,    45,    46,
-      47,    48,    49,    50,    51,    52,    53,    54,    55,    56,
-      57,    58,     0,     0,    61,    62,    63,    64,    65,    66,
-      67,    68,    69,    70,    71,    72,    73,    74,    75,    76,
-      77,    78,    79,    80,    81,    82,    83,    84,    85,    86,
-      87,    88,    89,    90,    91,    92,    93,    94,    95,    96,
-      97,    98,    99,   100,   101,   102,   103,   104,   105,   106,
-     107,   108,   109,   110,   111,   112,   113,   114,   115,   116,
-     117,   118,   119,   120,   121,   122,   123,   124,   125,   126,
-     127,   128,   129,   130,   131,   132,   133,   134,   135,   136,
-     137,   138,   139,   140,   141,   142,   143,   144,   145,   146,
-     147,   148,   149,   150,   151,   152,   153,   154,   155,   156,
-     157,   158,   159,   160,   161,   162,   163,   164,   165,   166,
-     167,   168,   169,   170,   171,   172,   173,   174,   175,   176,
-     177,   178,   179,   180,   181,   182,   183,   184,   185,   186,
-     187,   188,   189,   190,   191,   192,   193,   194,   195,   196,
-     197,   198,   199,     0,   201,     0,   203,   204,   205,   206,
-     207,   208,   209,   210,   211,   212,   213,   214,   215,   216,
-     217,   218,   219,   220,   221,   222,   223,   224,   225,   226,
-     227,   228,   229,   230,   231,   232,   233,   234,   235,   236,
-     237,   238,   239,   240,   241,   242,   243,   244,   245,   246,
-     247,   248,   249,   250,   251,   252,   253,   254,   255,   256,
-     257,   258,   259,   260,   261,   262,   263,   264,   265,   266,
-     267,   268,   269,   270,   271,   272,   273,   274,   275,   276,
-     277,   278,   279,   280,   281,   282,   283,   284,   285,   286,
-     287,   288,   289,   290,   291,   292,   293,   294,   295,   296,
-     297,   298,   299,   300,   301,   302,   303,   304,   305,   306,
-     307,   308,   309,   310,   311,   312,   313,   314,   315,   316,
-     317,   318,   319,   320,   321,   322,   323,   324,   325,   326,
-     327,   328,   329,   330,   331,   332,   333,   334,   335,   336,
-     337,   338,   339,   340,   341,   342,   343,   344,   345,   346,
-     347,   348,   349,   350,   351,   352,   353,   354,   355,   356,
-       0,     0,     0,     0,     0,     0,   363,     0,     0,     0,
-     367,   368,   369,     0,     0,   562,   563,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,   564,   565,     0,     0,     0,
-     711,   978,     0,     0,     0,     0,     0,   566,   567,   568,
-     569,   570,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-     571,   572,   573,   574,   575,   377,     0,     0,     0,     0,
-     382,   383,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,   576,   577,   578,   579,   580,   581,
-     582,   583,   584,   585,   586,   587,   588,     0,     0,   392,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,   405,     2,     3,     4,     5,     6,     7,     8,
-       9,    10,    11,    12,    13,    14,    15,    16,    17,    18,
-      19,    20,    21,    22,    23,    24,    25,    26,    27,    28,
-      29,    30,    31,    32,    33,    34,    35,    36,    37,    38,
-      39,    40,    41,    42,    43,    44,    45,    46,    47,    48,
-      49,    50,    51,    52,    53,    54,    55,    56,    57,    58,
-       0,     0,    61,    62,    63,    64,    65,    66,    67,    68,
-      69,    70,    71,    72,    73,    74,    75,    76,    77,    78,
-      79,    80,    81,    82,    83,    84,    85,    86,    87,    88,
-      89,    90,    91,    92,    93,    94,    95,    96,    97,    98,
-      99,   100,   101,   102,   103,   104,   105,   106,   107,   108,
-     109,   110,   111,   112,   113,   114,   115,   116,   117,   118,
-     119,   120,   121,   122,   123,   124,   125,   126,   127,   128,
-     129,   130,   131,   132,   133,   134,   135,   136,   137,   138,
-     139,   140,   141,   142,   143,   144,   145,   146,   147,   148,
-     149,   150,   151,   152,   153,   154,   155,   156,   157,   158,
-     159,   160,   161,   162,   163,   164,   165,   166,   167,   168,
-     169,   170,   171,   172,   173,   174,   175,   176,   177,   178,
-     179,   180,   181,   182,   183,   184,   185,   186,   187,   188,
-     189,   190,   191,   192,   193,   194,   195,   196,   197,   198,
-     199,     0,   201,     0,   203,   204,   205,   206,   207,   208,
-     209,   210,   211,   212,   213,   214,   215,   216,   217,   218,
-     219,   220,   221,   222,   223,   224,   225,   226,   227,   228,
-     229,   230,   231,   232,   233,   234,   235,   236,   237,   238,
-     239,   240,   241,   242,   243,   244,   245,   246,   247,   248,
-     249,   250,   251,   252,   253,   254,   255,   256,   257,   258,
-     259,   260,   261,   262,   263,   264,   265,   266,   267,   268,
-     269,   270,   271,   272,   273,   274,   275,   276,   277,   278,
-     279,   280,   281,   282,   283,   284,   285,   286,   287,   288,
-     289,   290,   291,   292,   293,   294,   295,   296,   297,   298,
-     299,   300,   301,   302,   303,   304,   305,   306,   307,   308,
-     309,   310,   311,   312,   313,   314,   315,   316,   317,   318,
-     319,   320,   321,   322,   323,   324,   325,   326,   327,   328,
-     329,   330,   331,   332,   333,   334,   335,   336,   337,   338,
-     339,   340,   341,   342,   343,   344,   345,   346,   347,   348,
-     349,   350,   351,   352,   353,   354,   355,   356,     0,     0,
-       0,     0,     0,     0,   363,     0,     0,     0,   367,   368,
-     369,     0,     0,   562,   563,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,   564,   565,     0,     0,   647,     0,     0,
-       0,     0,     0,     0,     0,   566,   567,   568,   569,   570,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,   571,   572,
-     573,   574,   575,   377,     0,     0,     0,     0,   382,   383,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,   576,   577,   578,   579,   580,   581,   582,   583,
-     584,   585,   586,   587,   588,     0,     0,   392,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-     405,     2,     3,     4,     5,     6,     7,     8,     9,    10,
+     429,     2,     3,     4,     5,     6,     7,     8,     9,    10,
       11,    12,    13,    14,    15,    16,    17,    18,    19,    20,
       21,    22,    23,    24,    25,    26,    27,    28,    29,    30,
       31,    32,    33,    34,    35,    36,    37,    38,    39,    40,
@@ -3023,17 +2884,17 @@ static const yytype_int16 yytable[] =
      341,   342,   343,   344,   345,   346,   347,   348,   349,   350,
      351,   352,   353,   354,   355,   356,     0,     0,     0,     0,
        0,     0,   363,     0,     0,     0,   367,   368,   369,     0,
-       0,   562,   563,     0,     0,     0,     0,     0,     0,     0,
+       0,   569,   570,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,   564,   565,     0,     0,     0,   711,     0,     0,     0,
-       0,     0,     0,   566,   567,   568,   569,   570,     0,     0,
+       0,   571,   572,     0,     0,     0,   718,   867,     0,     0,
+       0,     0,     0,   573,   574,   575,   576,   577,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,   571,   572,   573,   574,
-     575,   377,     0,     0,     0,     0,   382,   383,     0,     0,
+       0,     0,     0,     0,     0,     0,   578,   579,   580,   581,
+     582,   377,     0,     0,     0,     0,   382,   383,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-     576,   577,   578,   579,   580,   581,   582,   583,   584,   585,
-     586,   587,   588,     0,     0,   392,     0,     0,     0,     0,
+     583,   584,   585,   586,   587,   588,   589,   590,   591,   592,
+     593,   594,   595,     0,     0,   392,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,   405,     2,
        3,     4,     5,     6,     7,     8,     9,    10,    11,    12,
       13,    14,    15,    16,    17,    18,    19,    20,    21,    22,
@@ -3071,18 +2932,18 @@ static const yytype_int16 yytable[] =
      333,   334,   335,   336,   337,   338,   339,   340,   341,   342,
      343,   344,   345,   346,   347,   348,   349,   350,   351,   352,
      353,   354,   355,   356,     0,     0,     0,     0,     0,     0,
-     363,     0,     0,     0,   367,   368,   369,     0,     0,   562,
-     563,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,   564,
-     565,     0,     0,   817,     0,     0,     0,     0,     0,     0,
-       0,   566,   567,   568,   569,   570,     0,     0,     0,     0,
+     363,     0,     0,     0,   367,   368,   369,     0,     0,   569,
+     570,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,   571,
+     572,     0,     0,     0,   718,   985,     0,     0,     0,     0,
+       0,   573,   574,   575,   576,   577,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,   571,   572,   573,   574,   575,   377,
+       0,     0,     0,     0,   578,   579,   580,   581,   582,   377,
        0,     0,     0,     0,   382,   383,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,   576,   577,
-     578,   579,   580,   581,   582,   583,   584,   585,   586,   587,
-     588,     0,     0,   392,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,   583,   584,
+     585,   586,   587,   588,   589,   590,   591,   592,   593,   594,
+     595,     0,     0,   392,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,   405,     2,     3,     4,
        5,     6,     7,     8,     9,    10,    11,    12,    13,    14,
       15,    16,    17,    18,    19,    20,    21,    22,    23,    24,
@@ -3120,17 +2981,17 @@ static const yytype_int16 yytable[] =
      335,   336,   337,   338,   339,   340,   341,   342,   343,   344,
      345,   346,   347,   348,   349,   350,   351,   352,   353,   354,
      355,   356,     0,     0,     0,     0,     0,     0,   363,     0,
-       0,     0,   367,   368,   369,     0,     0,   562,   563,     0,
+       0,     0,   367,   368,   369,     0,     0,   569,   570,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,   564,   565,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,   828,   566,
-     567,   568,   569,   570,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,   571,   572,     0,
+       0,   653,     0,     0,     0,     0,     0,     0,     0,   573,
+     574,   575,   576,   577,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,   571,   572,   573,   574,   575,   377,     0,     0,
+       0,     0,   578,   579,   580,   581,   582,   377,     0,     0,
        0,     0,   382,   383,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,   576,   577,   578,   579,
-     580,   581,   582,   583,   584,   585,   586,   587,   588,     0,
+       0,     0,     0,     0,     0,     0,   583,   584,   585,   586,
+     587,   588,   589,   590,   591,   592,   593,   594,   595,     0,
        0,   392,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,   405,     2,     3,     4,     5,     6,
        7,     8,     9,    10,    11,    12,    13,    14,    15,    16,
@@ -3169,17 +3030,17 @@ static const yytype_int16 yytable[] =
      337,   338,   339,   340,   341,   342,   343,   344,   345,   346,
      347,   348,   349,   350,   351,   352,   353,   354,   355,   356,
        0,     0,     0,     0,     0,     0,   363,     0,     0,     0,
-     367,   368,   369,     0,     0,   562,   563,     0,     0,     0,
+     367,   368,   369,     0,     0,   569,   570,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,   564,   565,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,   566,   567,   568,
-     569,   570,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,   571,   572,     0,     0,     0,
+     718,     0,     0,     0,     0,     0,     0,   573,   574,   575,
+     576,   577,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-     571,   572,   573,   574,   575,   377,     0,     0,     0,     0,
+     578,   579,   580,   581,   582,   377,     0,     0,     0,     0,
      382,   383,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,   576,   577,   578,   579,   580,   581,
-     582,   583,   584,   585,   586,   587,   588,     0,     0,   392,
+       0,     0,     0,     0,   583,   584,   585,   586,   587,   588,
+     589,   590,   591,   592,   593,   594,   595,     0,     0,   392,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,   405,     2,     3,     4,     5,     6,     7,     8,
        9,    10,    11,    12,    13,    14,    15,    16,    17,    18,
@@ -3218,17 +3079,17 @@ static const yytype_int16 yytable[] =
      339,   340,   341,   342,   343,   344,   345,   346,   347,   348,
      349,   350,   351,   352,   353,   354,   355,   356,     0,     0,
        0,     0,     0,     0,   363,     0,     0,     0,   367,   368,
-     369,     0,     0,   562,   563,     0,     0,     0,     0,     0,
+     369,     0,     0,   569,   570,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,   564,   565,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,   566,   567,   568,   569,   570,
+       0,     0,     0,   571,   572,     0,     0,   824,     0,     0,
+       0,     0,     0,     0,     0,   573,   574,   575,   576,   577,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,   571,   572,
-     573,   574,   575,   377,     0,     0,     0,     0,   382,   730,
+       0,     0,     0,     0,     0,     0,     0,     0,   578,   579,
+     580,   581,   582,   377,     0,     0,     0,     0,   382,   383,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,   576,   577,   578,   579,   580,   581,   582,   583,
-     584,   585,   586,   587,   588,     0,     0,   392,     0,     0,
+       0,     0,   583,   584,   585,   586,   587,   588,   589,   590,
+     591,   592,   593,   594,   595,     0,     0,   392,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
      405,     2,     3,     4,     5,     6,     7,     8,     9,    10,
       11,    12,    13,    14,    15,    16,    17,    18,    19,    20,
@@ -3267,17 +3128,17 @@ static const yytype_int16 yytable[] =
      341,   342,   343,   344,   345,   346,   347,   348,   349,   350,
      351,   352,   353,   354,   355,   356,     0,     0,     0,     0,
        0,     0,   363,     0,     0,     0,   367,   368,   369,     0,
-       0,   562,   563,     0,     0,     0,     0,     0,     0,     0,
+       0,   569,   570,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,   564,   565,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,   566,   567,   568,   569,   570,     0,     0,
+       0,   571,   572,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,   835,   573,   574,   575,   576,   577,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,   571,   572,   573,   574,
-     775,   377,     0,     0,     0,     0,   382,   383,     0,     0,
+       0,     0,     0,     0,     0,     0,   578,   579,   580,   581,
+     582,   377,     0,     0,     0,     0,   382,   383,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-     576,   577,   578,   579,   580,   581,   582,   583,   584,   585,
-     586,   587,   588,     0,     0,   392,     0,     0,     0,     0,
+     583,   584,   585,   586,   587,   588,   589,   590,   591,   592,
+     593,   594,   595,     0,     0,   392,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,   405,     2,
        3,     4,     5,     6,     7,     8,     9,    10,    11,    12,
       13,    14,    15,    16,    17,    18,    19,    20,    21,    22,
@@ -3315,439 +3176,25 @@ static const yytype_int16 yytable[] =
      333,   334,   335,   336,   337,   338,   339,   340,   341,   342,
      343,   344,   345,   346,   347,   348,   349,   350,   351,   352,
      353,   354,   355,   356,     0,     0,     0,     0,     0,     0,
-     363,     0,     0,     0,   367,   368,   369,     0,     0,     0,
+     363,     0,     0,     0,   367,   368,   369,     0,     0,   569,
+     570,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,   571,
+     572,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,   573,   574,   575,   576,   577,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,   377,
+       0,     0,     0,     0,   578,   579,   580,   581,   582,   377,
        0,     0,     0,     0,   382,   383,     0,     0,     0,     0,
        0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
-       0,     0,     0,   392
-};
-
-static const yytype_int16 yycheck[] =
-{
-       0,   454,     0,   435,   443,     0,   459,   565,   557,     0,
-       3,     0,   495,     3,   454,   544,   612,     3,   695,   617,
-     637,     3,   454,   820,   466,   622,   639,   459,   565,   641,
-     902,   394,   628,   631,   397,   707,   394,   709,   487,   711,
-     376,   377,   714,   395,   483,   382,   394,   479,   597,   394,
-     399,   433,   501,   397,   395,   405,   397,   397,   396,   993,
-     404,   544,   397,   404,   402,   405,  1000,   430,   507,   404,
-     628,   429,   430,   431,   432,   457,  1010,   413,   414,   562,
-     563,   418,   430,   433,   433,   430,   402,   570,   617,   374,
-     375,   963,   397,   642,   397,   380,   372,   373,   414,   628,
-     405,   404,   631,   715,   536,   554,   555,   397,   402,   396,
-     395,   405,   397,   395,   404,   402,   401,   600,   384,   385,
-     386,   387,   388,   389,   390,   391,   392,   393,   398,   427,
-     428,   395,   402,   662,   617,   433,   396,   674,   404,   676,
-     396,   430,   402,   395,   433,   628,   402,   824,   631,   461,
-     462,   463,   464,   465,   466,   467,   430,   396,   707,   433,
-     709,   396,   711,   402,   396,   714,   397,   402,   610,   398,
-     402,   396,   785,   402,   398,   792,   396,   402,   402,   662,
-     729,   395,   402,   396,   626,   396,   610,   859,   725,   402,
-     430,   402,   616,   433,   618,   395,   635,   621,   396,   623,
-     430,   625,   626,   433,   402,   637,   630,   396,   396,   641,
-     396,   396,   396,   402,   402,   396,   402,  1014,   402,   396,
-     396,   402,   396,   396,   396,   402,   402,   396,   402,   402,
-     402,   396,   396,   402,   396,   396,   430,   402,   402,   433,
-     402,   402,   429,   430,   431,   432,   433,   864,   378,   379,
-     395,   734,   705,   930,   429,   430,   431,   432,   803,   804,
-     805,   806,   395,   430,   402,   705,   433,   405,   402,   403,
-     942,   430,   430,   705,   433,   433,   430,   430,   430,   433,
-     433,   433,   430,   715,   395,   433,   884,   885,   402,   826,
-     407,   405,   409,   830,   891,   892,   420,   421,   422,   848,
-     849,   897,   402,   402,   402,   405,   405,   405,   402,   395,
-     859,   405,   405,   796,   797,   798,   799,   800,   801,   802,
-     803,   804,   805,   806,   807,   808,   809,   810,   811,   812,
-     813,   814,  1004,   410,   411,   412,   400,   786,   402,   897,
-     402,   899,   433,  1020,   402,   403,   405,   799,   800,   433,
-     801,   802,   807,   808,   399,   884,   885,   433,   399,   397,
-     792,   433,   433,   399,   397,   396,   433,   404,   897,   404,
-     899,   405,   402,   402,   402,   402,   402,   402,   402,   402,
-     402,   402,   396,   866,   402,   395,   405,   404,   401,   433,
-     396,   928,   395,   942,   931,   397,   395,   398,   395,   415,
-     394,   884,   885,   396,   381,   397,   417,   416,   383,   402,
-     396,   398,   400,   433,   897,   395,   899,   410,   433,   395,
-     413,   433,   405,   395,   410,   395,   405,   413,   410,   403,
-     394,   413,   864,   395,   405,   435,   405,   405,   975,   405,
-     405,   990,   401,   443,   435,   396,   404,   402,   433,   433,
-     402,   451,   443,   451,   454,  1004,   451,   994,   402,   459,
-     451,   459,   451,   454,   459,   396,   396,   402,   459,   469,
-     902,   398,  1009,   398,   441,   394,   430,   400,   931,   479,
-     478,   396,   395,   483,   433,   399,   404,   396,   479,   405,
-     400,   399,   483,   399,   405,   495,   809,   445,   812,   931,
-     810,   494,   495,   496,   494,   495,   496,   507,   494,   495,
-     496,   811,   494,   495,   496,   814,   507,   813,   479,   644,
-     483,   499,   975,   962,   376,   905,   483,   933,   999,  1010,
-     477,   963,  1011,   933,   705,   705,   536,   975,   633,   705,
-     882,   880,   885,   975,   451,   536,   892,   547,   895,    -1,
-      -1,    -1,    -1,    -1,   887,   889,   547,    -1,    -1,   891,
-      -1,    -1,    -1,    -1,    -1,    -1,   897,    -1,    -1,   899,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   606,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,   635,    -1,   637,    -1,    -1,
-      -1,   641,    -1,    -1,   635,    -1,   637,    -1,    -1,    -1,
-     641,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,   695,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,   695,   705,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,   705,   715,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,   715,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,   792,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,   792,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-     820,    -1,    -1,    -1,   824,    -1,    -1,    -1,    -1,   820,
-      -1,    -1,    -1,   824,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,   864,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,   864,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,   902,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,   902,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-     930,   931,    -1,   933,    -1,   933,    -1,    -1,    -1,   930,
-     931,    -1,   933,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,   962,   963,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,   962,   963,    -1,    -1,   975,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,   975,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,   993,    -1,    -1,    -1,    -1,    -1,    -1,
-    1000,    -1,   993,    -1,    -1,    -1,    -1,    -1,    -1,  1000,
-    1010,    -1,    -1,    -1,  1014,    -1,    -1,    -1,    -1,  1010,
-    1020,    -1,    -1,  1014,    -1,    -1,    -1,     0,    -1,  1020,
-       3,     4,     5,     6,     7,     8,     9,    10,    11,    12,
-      13,    14,    15,    16,    17,    18,    19,    20,    21,    22,
-      23,    24,    25,    26,    27,    28,    29,    30,    31,    32,
-      33,    34,    35,    36,    37,    38,    39,    40,    41,    42,
-      43,    44,    45,    46,    47,    48,    49,    50,    51,    52,
-      53,    54,    55,    56,    57,    58,    59,    60,    61,    62,
-      63,    64,    65,    66,    67,    68,    69,    70,    71,    72,
-      73,    74,    75,    76,    77,    78,    79,    80,    81,    82,
-      83,    84,    85,    86,    87,    88,    89,    90,    91,    92,
-      93,    94,    95,    96,    97,    98,    99,   100,   101,   102,
-     103,   104,   105,   106,   107,   108,   109,   110,   111,   112,
-     113,   114,   115,   116,   117,   118,   119,   120,   121,   122,
-     123,   124,   125,   126,   127,   128,   129,   130,   131,   132,
-     133,   134,   135,   136,   137,   138,   139,   140,   141,   142,
-     143,   144,   145,   146,   147,   148,   149,   150,   151,   152,
-     153,   154,   155,   156,   157,   158,   159,   160,   161,   162,
-     163,   164,   165,   166,   167,   168,   169,   170,   171,   172,
-     173,   174,   175,   176,   177,   178,   179,   180,   181,   182,
-     183,   184,   185,   186,   187,   188,   189,   190,   191,   192,
-     193,   194,   195,   196,   197,   198,   199,   200,   201,   202,
-     203,   204,   205,   206,   207,   208,   209,   210,   211,   212,
-     213,   214,   215,   216,   217,   218,   219,   220,   221,   222,
-     223,   224,   225,   226,   227,   228,   229,   230,   231,   232,
-     233,   234,   235,   236,   237,   238,   239,   240,   241,   242,
-     243,   244,   245,   246,   247,   248,   249,   250,   251,   252,
-     253,   254,   255,   256,   257,   258,   259,   260,   261,   262,
-     263,   264,   265,   266,   267,   268,   269,   270,   271,   272,
-     273,   274,   275,   276,   277,   278,   279,   280,   281,   282,
-     283,   284,   285,   286,   287,   288,   289,   290,   291,   292,
-     293,   294,   295,   296,   297,   298,   299,   300,   301,   302,
-     303,   304,   305,   306,   307,   308,   309,   310,   311,   312,
-     313,   314,   315,   316,   317,   318,   319,   320,   321,   322,
-     323,   324,   325,   326,   327,   328,   329,   330,   331,   332,
-     333,   334,   335,   336,   337,   338,   339,   340,   341,   342,
-     343,   344,   345,   346,   347,   348,   349,   350,   351,   352,
-     353,   354,   355,   356,   357,   358,   359,   360,   361,   362,
-     363,   364,   365,   366,   367,   368,   369,   370,   371,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,   397,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,   405,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,   419,   420,   421,   422,
-     423,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,   434,   435,   436,   437,   438,   439,   440,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,   456,   457,   458,   459,   460,   461,   462,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,   476,    -1,   478,   479,   480,   481,   482,
-     483,   484,   485,   486,   487,   488,   489,   490,   491,   492,
-     493,   494,   495,   496,   497,   498,   499,   500,   501,   502,
-     503,   504,   505,   506,   507,   508,   509,   510,   511,   512,
-     513,   514,   515,     3,     4,     5,     6,     7,     8,     9,
-      10,    11,    12,    13,    14,    15,    16,    17,    18,    19,
-      20,    21,    22,    23,    24,    25,    26,    27,    28,    29,
-      30,    31,    32,    33,    34,    35,    36,    37,    38,    39,
-      40,    41,    42,    43,    44,    45,    46,    47,    48,    49,
-      50,    51,    52,    53,    54,    55,    56,    57,    58,    59,
-      60,    61,    62,    63,    64,    65,    66,    67,    68,    69,
-      70,    71,    72,    73,    74,    75,    76,    77,    78,    79,
-      80,    81,    82,    83,    84,    85,    86,    87,    88,    89,
-      90,    91,    92,    93,    94,    95,    96,    97,    98,    99,
-     100,   101,   102,   103,   104,   105,   106,   107,   108,   109,
-     110,   111,   112,   113,   114,   115,   116,   117,   118,   119,
-     120,   121,   122,   123,   124,   125,   126,   127,   128,   129,
-     130,   131,   132,   133,   134,   135,   136,   137,   138,   139,
-     140,   141,   142,   143,   144,   145,   146,   147,   148,   149,
-     150,   151,   152,   153,   154,   155,   156,   157,   158,   159,
-     160,   161,   162,   163,   164,   165,   166,   167,   168,   169,
-     170,   171,   172,   173,   174,   175,   176,   177,   178,   179,
-     180,   181,   182,   183,   184,   185,   186,   187,   188,   189,
-     190,   191,   192,   193,   194,   195,   196,   197,   198,   199,
-     200,   201,   202,   203,   204,   205,   206,   207,   208,   209,
-     210,   211,   212,   213,   214,   215,   216,   217,   218,   219,
-     220,   221,   222,   223,   224,   225,   226,   227,   228,   229,
-     230,   231,   232,   233,   234,   235,   236,   237,   238,   239,
-     240,   241,   242,   243,   244,   245,   246,   247,   248,   249,
-     250,   251,   252,   253,   254,   255,   256,   257,   258,   259,
-     260,   261,   262,   263,   264,   265,   266,   267,   268,   269,
-     270,   271,   272,   273,   274,   275,   276,   277,   278,   279,
-     280,   281,   282,   283,   284,   285,   286,   287,   288,   289,
-     290,   291,   292,   293,   294,   295,   296,   297,   298,   299,
-     300,   301,   302,   303,   304,   305,   306,   307,   308,   309,
-     310,   311,   312,   313,   314,   315,   316,   317,   318,   319,
-     320,   321,   322,   323,   324,   325,   326,   327,   328,   329,
-     330,   331,   332,   333,   334,   335,   336,   337,   338,   339,
-     340,   341,   342,   343,   344,   345,   346,   347,   348,   349,
-     350,   351,   352,   353,   354,   355,   356,   357,   358,   359,
-     360,   361,   362,   363,   364,   365,   366,   367,   368,   369,
-     370,   371,    -1,    -1,   374,   375,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,   394,   395,    -1,   397,    -1,   399,
-     400,    -1,    -1,    -1,    -1,   405,   406,   407,   408,   409,
-     410,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   419,
-     420,   421,   422,   423,    -1,    -1,    -1,    -1,    -1,   429,
-     430,   431,   432,   433,   434,   435,   436,   437,   438,   439,
-     440,   441,   442,   443,   444,    -1,   446,   447,   448,   449,
-     450,   451,   452,   453,   454,   455,   456,   457,   458,   459,
-     460,   461,   462,   463,   464,   465,   466,   467,   468,   469,
-     470,   471,   472,   473,   474,   475,   476,   477,   478,   479,
-     480,   481,   482,   483,   484,   485,   486,   487,   488,   489,
-     490,   491,   492,   493,   494,   495,   496,   497,   498,   499,
-     500,   501,   502,   503,   504,   505,   506,   507,   508,   509,
-     510,   511,   512,   513,   514,   515,     3,     4,     5,     6,
-       7,     8,     9,    10,    11,    12,    13,    14,    15,    16,
-      17,    18,    19,    20,    21,    22,    23,    24,    25,    26,
-      27,    28,    29,    30,    31,    32,    33,    34,    35,    36,
-      37,    38,    39,    40,    41,    42,    43,    44,    45,    46,
-      47,    48,    49,    50,    51,    52,    53,    54,    55,    56,
-      57,    58,    59,    60,    61,    62,    63,    64,    65,    66,
-      67,    68,    69,    70,    71,    72,    73,    74,    75,    76,
-      77,    78,    79,    80,    81,    82,    83,    84,    85,    86,
-      87,    88,    89,    90,    91,    92,    93,    94,    95,    96,
-      97,    98,    99,   100,   101,   102,   103,   104,   105,   106,
-     107,   108,   109,   110,   111,   112,   113,   114,   115,   116,
-     117,   118,   119,   120,   121,   122,   123,   124,   125,   126,
-     127,   128,   129,   130,   131,   132,   133,   134,   135,   136,
-     137,   138,   139,   140,   141,   142,   143,   144,   145,   146,
-     147,   148,   149,   150,   151,   152,   153,   154,   155,   156,
-     157,   158,   159,   160,   161,   162,   163,   164,   165,   166,
-     167,   168,   169,   170,   171,   172,   173,   174,   175,   176,
-     177,   178,   179,   180,   181,   182,   183,   184,   185,   186,
-     187,   188,   189,   190,   191,   192,   193,   194,   195,   196,
-     197,   198,   199,   200,   201,   202,   203,   204,   205,   206,
-     207,   208,   209,   210,   211,   212,   213,   214,   215,   216,
-     217,   218,   219,   220,   221,   222,   223,   224,   225,   226,
-     227,   228,   229,   230,   231,   232,   233,   234,   235,   236,
-     237,   238,   239,   240,   241,   242,   243,   244,   245,   246,
-     247,   248,   249,   250,   251,   252,   253,   254,   255,   256,
-     257,   258,   259,   260,   261,   262,   263,   264,   265,   266,
-     267,   268,   269,   270,   271,   272,   273,   274,   275,   276,
-     277,   278,   279,   280,   281,   282,   283,   284,   285,   286,
-     287,   288,   289,   290,   291,   292,   293,   294,   295,   296,
-     297,   298,   299,   300,   301,   302,   303,   304,   305,   306,
-     307,   308,   309,   310,   311,   312,   313,   314,   315,   316,
-     317,   318,   319,   320,   321,   322,   323,   324,   325,   326,
-     327,   328,   329,   330,   331,   332,   333,   334,   335,   336,
-     337,   338,   339,   340,   341,   342,   343,   344,   345,   346,
-     347,   348,   349,   350,   351,   352,   353,   354,   355,   356,
-     357,   358,   359,   360,   361,   362,   363,   364,   365,   366,
-     367,   368,   369,   370,   371,    -1,    -1,   374,   375,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,   394,   395,    -1,
-     397,    -1,   399,   400,    -1,    -1,    -1,    -1,   405,   406,
-     407,   408,   409,   410,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,   419,   420,   421,   422,   423,    -1,    -1,    -1,
-      -1,    -1,   429,   430,   431,   432,   433,   434,   435,   436,
-     437,   438,   439,   440,   441,   442,   443,   444,    -1,   446,
-     447,   448,   449,   450,   451,   452,   453,   454,   455,   456,
-     457,   458,   459,   460,   461,   462,   463,   464,   465,   466,
-     467,   468,   469,   470,   471,   472,   473,   474,   475,   476,
-     477,   478,   479,   480,   481,   482,   483,   484,   485,   486,
-     487,   488,   489,   490,   491,   492,   493,   494,   495,   496,
-     497,   498,   499,   500,   501,   502,   503,   504,   505,   506,
-     507,   508,   509,   510,   511,   512,   513,   514,   515,     3,
-       4,     5,     6,     7,     8,     9,    10,    11,    12,    13,
-      14,    15,    16,    17,    18,    19,    20,    21,    22,    23,
-      24,    25,    26,    27,    28,    29,    30,    31,    32,    33,
-      34,    35,    36,    37,    38,    39,    40,    41,    42,    43,
-      44,    45,    46,    47,    48,    49,    50,    51,    52,    53,
-      54,    55,    56,    57,    58,    59,    60,    61,    62,    63,
-      64,    65,    66,    67,    68,    69,    70,    71,    72,    73,
-      74,    75,    76,    77,    78,    79,    80,    81,    82,    83,
-      84,    85,    86,    87,    88,    89,    90,    91,    92,    93,
-      94,    95,    96,    97,    98,    99,   100,   101,   102,   103,
-     104,   105,   106,   107,   108,   109,   110,   111,   112,   113,
-     114,   115,   116,   117,   118,   119,   120,   121,   122,   123,
-     124,   125,   126,   127,   128,   129,   130,   131,   132,   133,
-     134,   135,   136,   137,   138,   139,   140,   141,   142,   143,
-     144,   145,   146,   147,   148,   149,   150,   151,   152,   153,
-     154,   155,   156,   157,   158,   159,   160,   161,   162,   163,
-     164,   165,   166,   167,   168,   169,   170,   171,   172,   173,
-     174,   175,   176,   177,   178,   179,   180,   181,   182,   183,
-     184,   185,   186,   187,   188,   189,   190,   191,   192,   193,
-     194,   195,   196,   197,   198,   199,   200,   201,   202,   203,
-     204,   205,   206,   207,   208,   209,   210,   211,   212,   213,
-     214,   215,   216,   217,   218,   219,   220,   221,   222,   223,
-     224,   225,   226,   227,   228,   229,   230,   231,   232,   233,
-     234,   235,   236,   237,   238,   239,   240,   241,   242,   243,
-     244,   245,   246,   247,   248,   249,   250,   251,   252,   253,
-     254,   255,   256,   257,   258,   259,   260,   261,   262,   263,
-     264,   265,   266,   267,   268,   269,   270,   271,   272,   273,
-     274,   275,   276,   277,   278,   279,   280,   281,   282,   283,
-     284,   285,   286,   287,   288,   289,   290,   291,   292,   293,
-     294,   295,   296,   297,   298,   299,   300,   301,   302,   303,
-     304,   305,   306,   307,   308,   309,   310,   311,   312,   313,
-     314,   315,   316,   317,   318,   319,   320,   321,   322,   323,
-     324,   325,   326,   327,   328,   329,   330,   331,   332,   333,
-     334,   335,   336,   337,   338,   339,   340,   341,   342,   343,
-     344,   345,   346,   347,   348,   349,   350,   351,   352,   353,
-     354,   355,   356,   357,   358,   359,   360,   361,   362,   363,
-     364,   365,   366,   367,   368,   369,   370,   371,    -1,    -1,
-     374,   375,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-     394,   395,    -1,   397,    -1,   399,    -1,    -1,    -1,    -1,
-      -1,   405,   406,   407,   408,   409,   410,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,   419,   420,   421,   422,   423,
-      -1,    -1,    -1,    -1,    -1,   429,   430,   431,   432,   433,
-     434,   435,   436,   437,   438,   439,   440,   441,   442,   443,
-     444,    -1,   446,   447,   448,   449,   450,   451,   452,   453,
-     454,   455,   456,   457,   458,   459,   460,   461,   462,   463,
-     464,   465,   466,   467,   468,   469,   470,   471,   472,   473,
-     474,   475,   476,   477,   478,   479,   480,   481,   482,   483,
-     484,   485,   486,   487,   488,   489,   490,   491,   492,   493,
-     494,   495,   496,   497,   498,   499,   500,   501,   502,   503,
-     504,   505,   506,   507,   508,   509,   510,   511,   512,   513,
-     514,   515,     3,     4,     5,     6,     7,     8,     9,    10,
-      11,    12,    13,    14,    15,    16,    17,    18,    19,    20,
-      21,    22,    23,    24,    25,    26,    27,    28,    29,    30,
-      31,    32,    33,    34,    35,    36,    37,    38,    39,    40,
-      41,    42,    43,    44,    45,    46,    47,    48,    49,    50,
-      51,    52,    53,    54,    55,    56,    57,    58,    59,    60,
-      61,    62,    63,    64,    65,    66,    67,    68,    69,    70,
-      71,    72,    73,    74,    75,    76,    77,    78,    79,    80,
-      81,    82,    83,    84,    85,    86,    87,    88,    89,    90,
-      91,    92,    93,    94,    95,    96,    97,    98,    99,   100,
-     101,   102,   103,   104,   105,   106,   107,   108,   109,   110,
-     111,   112,   113,   114,   115,   116,   117,   118,   119,   120,
-     121,   122,   123,   124,   125,   126,   127,   128,   129,   130,
-     131,   132,   133,   134,   135,   136,   137,   138,   139,   140,
-     141,   142,   143,   144,   145,   146,   147,   148,   149,   150,
-     151,   152,   153,   154,   155,   156,   157,   158,   159,   160,
-     161,   162,   163,   164,   165,   166,   167,   168,   169,   170,
-     171,   172,   173,   174,   175,   176,   177,   178,   179,   180,
-     181,   182,   183,   184,   185,   186,   187,   188,   189,   190,
-     191,   192,   193,   194,   195,   196,   197,   198,   199,   200,
-     201,   202,   203,   204,   205,   206,   207,   208,   209,   210,
-     211,   212,   213,   214,   215,   216,   217,   218,   219,   220,
-     221,   222,   223,   224,   225,   226,   227,   228,   229,   230,
-     231,   232,   233,   234,   235,   236,   237,   238,   239,   240,
-     241,   242,   243,   244,   245,   246,   247,   248,   249,   250,
-     251,   252,   253,   254,   255,   256,   257,   258,   259,   260,
-     261,   262,   263,   264,   265,   266,   267,   268,   269,   270,
-     271,   272,   273,   274,   275,   276,   277,   278,   279,   280,
-     281,   282,   283,   284,   285,   286,   287,   288,   289,   290,
-     291,   292,   293,   294,   295,   296,   297,   298,   299,   300,
-     301,   302,   303,   304,   305,   306,   307,   308,   309,   310,
-     311,   312,   313,   314,   315,   316,   317,   318,   319,   320,
-     321,   322,   323,   324,   325,   326,   327,   328,   329,   330,
-     331,   332,   333,   334,   335,   336,   337,   338,   339,   340,
-     341,   342,   343,   344,   345,   346,   347,   348,   349,   350,
-     351,   352,   353,   354,   355,   356,   357,   358,   359,   360,
-     361,   362,   363,   364,   365,   366,   367,   368,   369,   370,
-     371,    -1,    -1,   374,   375,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,   394,   395,    -1,   397,    -1,   399,    -1,
-      -1,    -1,    -1,    -1,   405,   406,   407,   408,   409,   410,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   419,   420,
-     421,   422,   423,    -1,    -1,    -1,    -1,    -1,   429,   430,
-     431,   432,   433,   434,   435,   436,   437,   438,   439,   440,
-     441,   442,   443,   444,    -1,   446,   447,   448,   449,   450,
-     451,   452,   453,   454,   455,   456,   457,   458,   459,   460,
-     461,   462,   463,   464,   465,   466,   467,   468,   469,   470,
-     471,   472,   473,   474,   475,   476,   477,   478,   479,   480,
-     481,   482,   483,   484,   485,   486,   487,   488,   489,   490,
-     491,   492,   493,   494,   495,   496,   497,   498,   499,   500,
-     501,   502,   503,   504,   505,   506,   507,   508,   509,   510,
-     511,   512,   513,   514,   515,     3,     4,     5,     6,     7,
-       8,     9,    10,    11,    12,    13,    14,    15,    16,    17,
-      18,    19,    20,    21,    22,    23,    24,    25,    26,    27,
-      28,    29,    30,    31,    32,    33,    34,    35,    36,    37,
-      38,    39,    40,    41,    42,    43,    44,    45,    46,    47,
-      48,    49,    50,    51,    52,    53,    54,    55,    56,    57,
-      58,    59,    60,    61,    62,    63,    64,    65,    66,    67,
-      68,    69,    70,    71,    72,    73,    74,    75,    76,    77,
-      78,    79,    80,    81,    82,    83,    84,    85,    86,    87,
-      88,    89,    90,    91,    92,    93,    94,    95,    96,    97,
-      98,    99,   100,   101,   102,   103,   104,   105,   106,   107,
-     108,   109,   110,   111,   112,   113,   114,   115,   116,   117,
-     118,   119,   120,   121,   122,   123,   124,   125,   126,   127,
-     128,   129,   130,   131,   132,   133,   134,   135,   136,   137,
-     138,   139,   140,   141,   142,   143,   144,   145,   146,   147,
-     148,   149,   150,   151,   152,   153,   154,   155,   156,   157,
-     158,   159,   160,   161,   162,   163,   164,   165,   166,   167,
-     168,   169,   170,   171,   172,   173,   174,   175,   176,   177,
-     178,   179,   180,   181,   182,   183,   184,   185,   186,   187,
-     188,   189,   190,   191,   192,   193,   194,   195,   196,   197,
-     198,   199,   200,   201,   202,   203,   204,   205,   206,   207,
-     208,   209,   210,   211,   212,   213,   214,   215,   216,   217,
-     218,   219,   220,   221,   222,   223,   224,   225,   226,   227,
-     228,   229,   230,   231,   232,   233,   234,   235,   236,   237,
-     238,   239,   240,   241,   242,   243,   244,   245,   246,   247,
-     248,   249,   250,   251,   252,   253,   254,   255,   256,   257,
-     258,   259,   260,   261,   262,   263,   264,   265,   266,   267,
-     268,   269,   270,   271,   272,   273,   274,   275,   276,   277,
-     278,   279,   280,   281,   282,   283,   284,   285,   286,   287,
-     288,   289,   290,   291,   292,   293,   294,   295,   296,   297,
-     298,   299,   300,   301,   302,   303,   304,   305,   306,   307,
-     308,   309,   310,   311,   312,   313,   314,   315,   316,   317,
-     318,   319,   320,   321,   322,   323,   324,   325,   326,   327,
-     328,   329,   330,   331,   332,   333,   334,   335,   336,   337,
-     338,   339,   340,   341,   342,   343,   344,   345,   346,   347,
-     348,   349,   350,   351,   352,   353,   354,   355,   356,   357,
-     358,   359,   360,   361,   362,   363,   364,   365,   366,   367,
-     368,   369,   370,   371,    -1,    -1,   374,   375,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,   394,   395,    -1,   397,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,   405,   406,   407,
-     408,   409,   410,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,   419,   420,   421,   422,   423,    -1,    -1,    -1,    -1,
-      -1,   429,   430,   431,   432,   433,   434,   435,   436,   437,
-     438,   439,   440,   441,   442,   443,   444,    -1,   446,   447,
-     448,   449,   450,   451,   452,   453,   454,   455,   456,   457,
-     458,   459,   460,   461,   462,   463,   464,   465,   466,   467,
-     468,   469,   470,   471,   472,   473,   474,   475,   476,   477,
-     478,   479,   480,   481,   482,   483,   484,   485,   486,   487,
-     488,   489,   490,   491,   492,   493,   494,   495,   496,   497,
-     498,   499,   500,   501,   502,   503,   504,   505,   506,   507,
-     508,   509,   510,   511,   512,   513,   514,   515,     3,     4,
+       0,     0,     0,     0,     0,     0,     0,     0,   583,   584,
+     585,   586,   587,   588,   589,   590,   591,   592,   593,   594,
+     595,     0,     0,   392,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,   405,     2,     3,     4,
        5,     6,     7,     8,     9,    10,    11,    12,    13,    14,
       15,    16,    17,    18,    19,    20,    21,    22,    23,    24,
       25,    26,    27,    28,    29,    30,    31,    32,    33,    34,
       35,    36,    37,    38,    39,    40,    41,    42,    43,    44,
       45,    46,    47,    48,    49,    50,    51,    52,    53,    54,
-      55,    56,    57,    58,    59,    60,    61,    62,    63,    64,
+      55,    56,    57,    58,     0,     0,    61,    62,    63,    64,
       65,    66,    67,    68,    69,    70,    71,    72,    73,    74,
       75,    76,    77,    78,    79,    80,    81,    82,    83,    84,
       85,    86,    87,    88,    89,    90,    91,    92,    93,    94,
@@ -3761,7 +3208,7 @@ static const yytype_int16 yycheck[] =
      165,   166,   167,   168,   169,   170,   171,   172,   173,   174,
      175,   176,   177,   178,   179,   180,   181,   182,   183,   184,
      185,   186,   187,   188,   189,   190,   191,   192,   193,   194,
-     195,   196,   197,   198,   199,   200,   201,   202,   203,   204,
+     195,   196,   197,   198,   199,     0,   201,     0,   203,   204,
      205,   206,   207,   208,   209,   210,   211,   212,   213,   214,
      215,   216,   217,   218,   219,   220,   221,   222,   223,   224,
      225,   226,   227,   228,   229,   230,   231,   232,   233,   234,
@@ -3777,74 +3224,225 @@ static const yytype_int16 yycheck[] =
      325,   326,   327,   328,   329,   330,   331,   332,   333,   334,
      335,   336,   337,   338,   339,   340,   341,   342,   343,   344,
      345,   346,   347,   348,   349,   350,   351,   352,   353,   354,
-     355,   356,   357,   358,   359,   360,   361,   362,   363,   364,
-     365,   366,   367,   368,   369,   370,   371,    -1,    -1,   374,
-     375,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   394,
-     395,    -1,   397,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-     405,   406,   407,   408,   409,   410,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,   419,   420,   421,   422,   423,    -1,
-      -1,    -1,    -1,    -1,   429,   430,   431,   432,   433,   434,
-     435,   436,   437,   438,   439,   440,    -1,    -1,    -1,    -1,
+     355,   356,     0,     0,     0,     0,     0,     0,   363,     0,
+       0,     0,   367,   368,   369,     0,     0,   569,   570,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,   571,   572,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,   573,
+     574,   575,   576,   577,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,   578,   579,   580,   581,   582,   377,     0,     0,
+       0,     0,   382,   737,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,   583,   584,   585,   586,
+     587,   588,   589,   590,   591,   592,   593,   594,   595,     0,
+       0,   392,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,   405,     2,     3,     4,     5,     6,
+       7,     8,     9,    10,    11,    12,    13,    14,    15,    16,
+      17,    18,    19,    20,    21,    22,    23,    24,    25,    26,
+      27,    28,    29,    30,    31,    32,    33,    34,    35,    36,
+      37,    38,    39,    40,    41,    42,    43,    44,    45,    46,
+      47,    48,    49,    50,    51,    52,    53,    54,    55,    56,
+      57,    58,     0,     0,    61,    62,    63,    64,    65,    66,
+      67,    68,    69,    70,    71,    72,    73,    74,    75,    76,
+      77,    78,    79,    80,    81,    82,    83,    84,    85,    86,
+      87,    88,    89,    90,    91,    92,    93,    94,    95,    96,
+      97,    98,    99,   100,   101,   102,   103,   104,   105,   106,
+     107,   108,   109,   110,   111,   112,   113,   114,   115,   116,
+     117,   118,   119,   120,   121,   122,   123,   124,   125,   126,
+     127,   128,   129,   130,   131,   132,   133,   134,   135,   136,
+     137,   138,   139,   140,   141,   142,   143,   144,   145,   146,
+     147,   148,   149,   150,   151,   152,   153,   154,   155,   156,
+     157,   158,   159,   160,   161,   162,   163,   164,   165,   166,
+     167,   168,   169,   170,   171,   172,   173,   174,   175,   176,
+     177,   178,   179,   180,   181,   182,   183,   184,   185,   186,
+     187,   188,   189,   190,   191,   192,   193,   194,   195,   196,
+     197,   198,   199,     0,   201,     0,   203,   204,   205,   206,
+     207,   208,   209,   210,   211,   212,   213,   214,   215,   216,
+     217,   218,   219,   220,   221,   222,   223,   224,   225,   226,
+     227,   228,   229,   230,   231,   232,   233,   234,   235,   236,
+     237,   238,   239,   240,   241,   242,   243,   244,   245,   246,
+     247,   248,   249,   250,   251,   252,   253,   254,   255,   256,
+     257,   258,   259,   260,   261,   262,   263,   264,   265,   266,
+     267,   268,   269,   270,   271,   272,   273,   274,   275,   276,
+     277,   278,   279,   280,   281,   282,   283,   284,   285,   286,
+     287,   288,   289,   290,   291,   292,   293,   294,   295,   296,
+     297,   298,   299,   300,   301,   302,   303,   304,   305,   306,
+     307,   308,   309,   310,   311,   312,   313,   314,   315,   316,
+     317,   318,   319,   320,   321,   322,   323,   324,   325,   326,
+     327,   328,   329,   330,   331,   332,   333,   334,   335,   336,
+     337,   338,   339,   340,   341,   342,   343,   344,   345,   346,
+     347,   348,   349,   350,   351,   352,   353,   354,   355,   356,
+       0,     0,     0,     0,     0,     0,   363,     0,     0,     0,
+     367,   368,   369,     0,     0,   569,   570,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,   571,   572,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,   573,   574,   575,
+     576,   577,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+     578,   579,   580,   581,   782,   377,     0,     0,     0,     0,
+     382,   383,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,   583,   584,   585,   586,   587,   588,
+     589,   590,   591,   592,   593,   594,   595,     0,     0,   392,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,   405,     2,     3,     4,     5,     6,     7,     8,
+       9,    10,    11,    12,    13,    14,    15,    16,    17,    18,
+      19,    20,    21,    22,    23,    24,    25,    26,    27,    28,
+      29,    30,    31,    32,    33,    34,    35,    36,    37,    38,
+      39,    40,    41,    42,    43,    44,    45,    46,    47,    48,
+      49,    50,    51,    52,    53,    54,    55,    56,    57,    58,
+       0,     0,    61,    62,    63,    64,    65,    66,    67,    68,
+      69,    70,    71,    72,    73,    74,    75,    76,    77,    78,
+      79,    80,    81,    82,    83,    84,    85,    86,    87,    88,
+      89,    90,    91,    92,    93,    94,    95,    96,    97,    98,
+      99,   100,   101,   102,   103,   104,   105,   106,   107,   108,
+     109,   110,   111,   112,   113,   114,   115,   116,   117,   118,
+     119,   120,   121,   122,   123,   124,   125,   126,   127,   128,
+     129,   130,   131,   132,   133,   134,   135,   136,   137,   138,
+     139,   140,   141,   142,   143,   144,   145,   146,   147,   148,
+     149,   150,   151,   152,   153,   154,   155,   156,   157,   158,
+     159,   160,   161,   162,   163,   164,   165,   166,   167,   168,
+     169,   170,   171,   172,   173,   174,   175,   176,   177,   178,
+     179,   180,   181,   182,   183,   184,   185,   186,   187,   188,
+     189,   190,   191,   192,   193,   194,   195,   196,   197,   198,
+     199,     0,   201,     0,   203,   204,   205,   206,   207,   208,
+     209,   210,   211,   212,   213,   214,   215,   216,   217,   218,
+     219,   220,   221,   222,   223,   224,   225,   226,   227,   228,
+     229,   230,   231,   232,   233,   234,   235,   236,   237,   238,
+     239,   240,   241,   242,   243,   244,   245,   246,   247,   248,
+     249,   250,   251,   252,   253,   254,   255,   256,   257,   258,
+     259,   260,   261,   262,   263,   264,   265,   266,   267,   268,
+     269,   270,   271,   272,   273,   274,   275,   276,   277,   278,
+     279,   280,   281,   282,   283,   284,   285,   286,   287,   288,
+     289,   290,   291,   292,   293,   294,   295,   296,   297,   298,
+     299,   300,   301,   302,   303,   304,   305,   306,   307,   308,
+     309,   310,   311,   312,   313,   314,   315,   316,   317,   318,
+     319,   320,   321,   322,   323,   324,   325,   326,   327,   328,
+     329,   330,   331,   332,   333,   334,   335,   336,   337,   338,
+     339,   340,   341,   342,   343,   344,   345,   346,   347,   348,
+     349,   350,   351,   352,   353,   354,   355,   356,     0,     0,
+       0,     0,     0,     0,   363,     0,     0,     0,   367,   368,
+     369,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,   377,     0,     0,     0,     0,   382,   383,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,     0,     0,     0,
+       0,     0,     0,     0,     0,     0,     0,   392
+};
+
+static const yytype_int16 yycheck[] =
+{
+       0,   435,     0,   455,     0,     0,   443,   572,   460,   572,
+     547,   701,   562,   618,     3,   455,     0,   503,   643,   628,
+       3,   455,   827,     3,   623,   645,   460,   909,   467,   634,
+     494,   382,   394,   647,   376,   377,   399,   490,   637,   394,
+     433,   407,   394,   409,   394,   397,   480,   484,   501,   396,
+     713,   504,   397,   716,   604,   718,   396,   405,   721,   396,
+     405,   547,   402,   410,   457,   402,   413,   418,   430,   634,
+     433,   413,   414,   510,   429,   430,   431,   432,   430,   397,
+     430,   402,   395,   569,   570,   433,   623,   405,   970,   374,
+     375,   577,   397,   414,   558,   380,  1000,   634,   648,   404,
+     637,   372,   373,  1007,   557,   539,   559,   560,   722,   396,
+     395,   397,   397,  1017,   616,   402,   401,   680,   404,   682,
+     622,   607,   624,   410,   398,   627,   413,   629,   402,   631,
+     632,   668,   397,   395,   636,   397,   397,   623,   395,   404,
+     396,   831,   404,   404,   427,   428,   402,   395,   634,   402,
+     433,   637,   405,   384,   385,   386,   387,   388,   389,   390,
+     391,   392,   393,   713,   396,   400,   716,   402,   718,   732,
+     402,   721,   792,   404,   799,   396,   398,   616,   396,   396,
+     402,   402,   668,   396,   402,   402,   736,   398,   395,   402,
+     395,   402,   395,   632,   462,   463,   464,   465,   466,   467,
+     468,   396,   396,   866,   641,   396,   396,   402,   402,   643,
+     395,   402,   402,   647,   396,   396,  1021,   396,   396,   396,
+     402,   402,   396,   402,   402,   402,   396,   396,   402,   396,
+     396,   396,   402,   402,   396,   402,   402,   402,   396,   396,
+     402,   405,   396,   395,   402,   402,   871,   937,   402,   429,
+     430,   431,   432,   433,   410,   741,   397,   413,   395,   711,
+     396,   429,   430,   431,   432,   810,   811,   812,   813,   430,
+     833,   711,   433,   402,   837,   430,   405,   711,   433,   430,
+     430,   430,   433,   433,   433,   395,   949,   402,   722,   898,
+     899,   430,   891,   892,   433,   430,   405,   430,   433,   904,
+     433,   420,   421,   422,   430,   855,   856,   433,   430,   430,
+     430,   433,   433,   433,   378,   379,   866,   803,   804,   805,
+     806,   807,   808,   809,   810,   811,   812,   813,   814,   815,
+     816,   817,   818,   819,   820,   821,   433,  1027,   433,   904,
+     793,   906,   402,   402,   402,   405,   405,   405,  1011,   402,
+     402,   399,   405,   405,   891,   892,   410,   411,   412,   402,
+     403,   402,   403,   806,   807,   799,   433,   904,   399,   906,
+     808,   809,   935,   814,   815,   938,   397,   433,   433,   399,
+     397,   396,   433,   405,   402,   404,   433,   873,   404,   402,
+     402,   402,   402,   402,   402,   402,   402,   402,   402,   949,
+     397,   404,   396,   395,   405,   891,   892,   395,   401,   396,
+     395,   397,   381,   395,   441,   394,   383,   398,   904,   982,
+     906,   399,   398,   395,   395,   395,   400,   417,   816,   395,
+     395,   433,   405,   401,   433,   435,   398,   871,  1001,   416,
+     415,   405,   433,   443,   433,   405,   403,   997,   396,   405,
+     433,   435,   452,  1016,   452,   455,   452,   452,   405,   443,
+     460,  1011,   460,   405,   460,   405,   404,   402,   452,   402,
+     470,   455,   433,   402,   433,   909,   460,   396,   396,   402,
+     480,   479,   398,   394,   484,   394,   938,   430,   400,   433,
+     396,   395,   405,   396,   404,   445,   480,   399,   399,   818,
+     484,   400,   817,   503,   938,   494,   495,   496,   405,   819,
+     510,   494,   495,   496,   494,   495,   496,   820,   650,   821,
+     376,   484,   480,   912,   940,  1006,   510,  1017,   940,   484,
+     982,   485,   969,  1018,   982,   711,   970,   478,   711,   539,
+     711,   639,   896,   889,   452,   894,   887,   904,   982,   892,
+     550,    -1,    -1,   906,   898,   539,    -1,    -1,    -1,    -1,
+     899,    -1,    -1,    -1,   902,    -1,   550,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,   456,   457,   458,   459,   460,   461,   462,   463,   464,
-     465,   466,   467,   468,   469,   470,   471,   472,   473,   474,
-     475,   476,    -1,   478,   479,   480,   481,   482,   483,   484,
-     485,   486,   487,   488,   489,   490,   491,   492,   493,   494,
-     495,   496,   497,   498,   499,   500,   501,   502,   503,   504,
-     505,   506,   507,   508,   509,   510,   511,   512,   513,   514,
-     515,     3,     4,     5,     6,     7,     8,     9,    10,    11,
-      12,    13,    14,    15,    16,    17,    18,    19,    20,    21,
-      22,    23,    24,    25,    26,    27,    28,    29,    30,    31,
-      32,    33,    34,    35,    36,    37,    38,    39,    40,    41,
-      42,    43,    44,    45,    46,    47,    48,    49,    50,    51,
-      52,    53,    54,    55,    56,    57,    58,    59,    60,    61,
-      62,    63,    64,    65,    66,    67,    68,    69,    70,    71,
-      72,    73,    74,    75,    76,    77,    78,    79,    80,    81,
-      82,    83,    84,    85,    86,    87,    88,    89,    90,    91,
-      92,    93,    94,    95,    96,    97,    98,    99,   100,   101,
-     102,   103,   104,   105,   106,   107,   108,   109,   110,   111,
-     112,   113,   114,   115,   116,   117,   118,   119,   120,   121,
-     122,   123,   124,   125,   126,   127,   128,   129,   130,   131,
-     132,   133,   134,   135,   136,   137,   138,   139,   140,   141,
-     142,   143,   144,   145,   146,   147,   148,   149,   150,   151,
-     152,   153,   154,   155,   156,   157,   158,   159,   160,   161,
-     162,   163,   164,   165,   166,   167,   168,   169,   170,   171,
-     172,   173,   174,   175,   176,   177,   178,   179,   180,   181,
-     182,   183,   184,   185,   186,   187,   188,   189,   190,   191,
-     192,   193,   194,   195,   196,   197,   198,   199,   200,   201,
-     202,   203,   204,   205,   206,   207,   208,   209,   210,   211,
-     212,   213,   214,   215,   216,   217,   218,   219,   220,   221,
-     222,   223,   224,   225,   226,   227,   228,   229,   230,   231,
-     232,   233,   234,   235,   236,   237,   238,   239,   240,   241,
-     242,   243,   244,   245,   246,   247,   248,   249,   250,   251,
-     252,   253,   254,   255,   256,   257,   258,   259,   260,   261,
-     262,   263,   264,   265,   266,   267,   268,   269,   270,   271,
-     272,   273,   274,   275,   276,   277,   278,   279,   280,   281,
-     282,   283,   284,   285,   286,   287,   288,   289,   290,   291,
-     292,   293,   294,   295,   296,   297,   298,   299,   300,   301,
-     302,   303,   304,   305,   306,   307,   308,   309,   310,   311,
-     312,   313,   314,   315,   316,   317,   318,   319,   320,   321,
-     322,   323,   324,   325,   326,   327,   328,   329,   330,   331,
-     332,   333,   334,   335,   336,   337,   338,   339,   340,   341,
-     342,   343,   344,   345,   346,   347,   348,   349,   350,   351,
-     352,   353,   354,   355,   356,   357,   358,    -1,    -1,    -1,
-     362,   363,   364,   365,   366,   367,   368,   369,   370,   371,
-      -1,    -1,   374,   375,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,   394,   395,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,   406,   407,   408,   409,   410,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,   419,   420,   421,
-     422,    -1,    -1,    -1,    -1,    -1,    -1,   429,   430,   431,
-     432,   433,   434,   435,   436,   437,   438,   439,   440,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,   456,   457,   458,   459,   460,   461,
-     462,   463,   464,   465,   466,   467,   468,   469,   470,   471,
-     472,   473,   474,   475,   476,    -1,   478,   479,   480,   481,
-     482,   483,   484,   485,   486,   487,   488,   489,   490,   491,
-     492,   493,   494,   495,   496,   497,   498,   499,   500,   501,
-     502,   503,   504,   505,   506,   507,   508,   509,   510,   511,
-     512,   513,   514,   515,     3,     4,     5,     6,     7,     8,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,   612,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,   641,    -1,   643,    -1,    -1,    -1,   647,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,   641,    -1,   643,
+      -1,    -1,    -1,   647,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,   701,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,   711,    -1,    -1,    -1,    -1,    -1,   701,    -1,    -1,
+      -1,    -1,   722,    -1,    -1,    -1,    -1,   711,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   722,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   799,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,   799,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,   827,    -1,    -1,
+      -1,   831,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,   827,    -1,    -1,    -1,   831,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,   871,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,   871,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   909,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,   909,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,   937,   938,    -1,
+     940,    -1,   940,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,   937,   938,    -1,   940,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   969,
+     970,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,   982,    -1,    -1,   969,   970,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   982,    -1,
+    1000,    -1,    -1,    -1,    -1,    -1,    -1,  1007,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,  1000,  1017,    -1,    -1,
+      -1,  1021,    -1,  1007,    -1,    -1,    -1,  1027,    -1,    -1,
+      -1,    -1,    -1,  1017,    -1,    -1,    -1,  1021,    -1,    -1,
+      -1,     0,    -1,  1027,     3,     4,     5,     6,     7,     8,
        9,    10,    11,    12,    13,    14,    15,    16,    17,    18,
       19,    20,    21,    22,    23,    24,    25,    26,    27,    28,
       29,    30,    31,    32,    33,    34,    35,    36,    37,    38,
@@ -3931,16 +3529,529 @@ static const yytype_int16 yycheck[] =
      326,   327,   328,   329,   330,   331,   332,   333,   334,   335,
      336,   337,   338,   339,   340,   341,   342,   343,   344,   345,
      346,   347,   348,   349,   350,   351,   352,   353,   354,   355,
+     356,   357,   358,   359,   360,   361,   362,   363,   364,   365,
+     366,   367,   368,   369,   370,   371,    -1,    -1,   374,   375,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   394,   395,
+      -1,   397,    -1,   399,   400,    -1,    -1,    -1,    -1,   405,
+     406,   407,   408,   409,   410,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,   419,   420,   421,   422,   423,    -1,    -1,
+      -1,    -1,    -1,   429,   430,   431,   432,   433,   434,   435,
+     436,   437,   438,   439,   440,   441,   442,   443,   444,    -1,
+     446,   447,   448,   449,   450,   451,   452,   453,   454,   455,
+     456,   457,   458,   459,   460,   461,   462,   463,   464,   465,
+     466,   467,   468,   469,   470,   471,   472,   473,   474,   475,
+     476,   477,   478,   479,   480,   481,   482,   483,   484,   485,
+     486,   487,   488,   489,   490,   491,   492,   493,   494,   495,
+     496,   497,   498,   499,   500,   501,   502,   503,   504,   505,
+     506,   507,   508,   509,   510,   511,   512,   513,   514,   515,
+       3,     4,     5,     6,     7,     8,     9,    10,    11,    12,
+      13,    14,    15,    16,    17,    18,    19,    20,    21,    22,
+      23,    24,    25,    26,    27,    28,    29,    30,    31,    32,
+      33,    34,    35,    36,    37,    38,    39,    40,    41,    42,
+      43,    44,    45,    46,    47,    48,    49,    50,    51,    52,
+      53,    54,    55,    56,    57,    58,    59,    60,    61,    62,
+      63,    64,    65,    66,    67,    68,    69,    70,    71,    72,
+      73,    74,    75,    76,    77,    78,    79,    80,    81,    82,
+      83,    84,    85,    86,    87,    88,    89,    90,    91,    92,
+      93,    94,    95,    96,    97,    98,    99,   100,   101,   102,
+     103,   104,   105,   106,   107,   108,   109,   110,   111,   112,
+     113,   114,   115,   116,   117,   118,   119,   120,   121,   122,
+     123,   124,   125,   126,   127,   128,   129,   130,   131,   132,
+     133,   134,   135,   136,   137,   138,   139,   140,   141,   142,
+     143,   144,   145,   146,   147,   148,   149,   150,   151,   152,
+     153,   154,   155,   156,   157,   158,   159,   160,   161,   162,
+     163,   164,   165,   166,   167,   168,   169,   170,   171,   172,
+     173,   174,   175,   176,   177,   178,   179,   180,   181,   182,
+     183,   184,   185,   186,   187,   188,   189,   190,   191,   192,
+     193,   194,   195,   196,   197,   198,   199,   200,   201,   202,
+     203,   204,   205,   206,   207,   208,   209,   210,   211,   212,
+     213,   214,   215,   216,   217,   218,   219,   220,   221,   222,
+     223,   224,   225,   226,   227,   228,   229,   230,   231,   232,
+     233,   234,   235,   236,   237,   238,   239,   240,   241,   242,
+     243,   244,   245,   246,   247,   248,   249,   250,   251,   252,
+     253,   254,   255,   256,   257,   258,   259,   260,   261,   262,
+     263,   264,   265,   266,   267,   268,   269,   270,   271,   272,
+     273,   274,   275,   276,   277,   278,   279,   280,   281,   282,
+     283,   284,   285,   286,   287,   288,   289,   290,   291,   292,
+     293,   294,   295,   296,   297,   298,   299,   300,   301,   302,
+     303,   304,   305,   306,   307,   308,   309,   310,   311,   312,
+     313,   314,   315,   316,   317,   318,   319,   320,   321,   322,
+     323,   324,   325,   326,   327,   328,   329,   330,   331,   332,
+     333,   334,   335,   336,   337,   338,   339,   340,   341,   342,
+     343,   344,   345,   346,   347,   348,   349,   350,   351,   352,
+     353,   354,   355,   356,   357,   358,   359,   360,   361,   362,
+     363,   364,   365,   366,   367,   368,   369,   370,   371,    -1,
+      -1,   374,   375,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,   394,   395,    -1,   397,    -1,   399,   400,    -1,    -1,
+      -1,    -1,   405,   406,   407,   408,   409,   410,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,   419,   420,   421,   422,
+     423,    -1,    -1,    -1,    -1,    -1,   429,   430,   431,   432,
+     433,   434,   435,   436,   437,   438,   439,   440,   441,   442,
+     443,   444,    -1,   446,   447,   448,   449,   450,   451,   452,
+     453,   454,   455,   456,   457,   458,   459,   460,   461,   462,
+     463,   464,   465,   466,   467,   468,   469,   470,   471,   472,
+     473,   474,   475,   476,   477,   478,   479,   480,   481,   482,
+     483,   484,   485,   486,   487,   488,   489,   490,   491,   492,
+     493,   494,   495,   496,   497,   498,   499,   500,   501,   502,
+     503,   504,   505,   506,   507,   508,   509,   510,   511,   512,
+     513,   514,   515,     3,     4,     5,     6,     7,     8,     9,
+      10,    11,    12,    13,    14,    15,    16,    17,    18,    19,
+      20,    21,    22,    23,    24,    25,    26,    27,    28,    29,
+      30,    31,    32,    33,    34,    35,    36,    37,    38,    39,
+      40,    41,    42,    43,    44,    45,    46,    47,    48,    49,
+      50,    51,    52,    53,    54,    55,    56,    57,    58,    59,
+      60,    61,    62,    63,    64,    65,    66,    67,    68,    69,
+      70,    71,    72,    73,    74,    75,    76,    77,    78,    79,
+      80,    81,    82,    83,    84,    85,    86,    87,    88,    89,
+      90,    91,    92,    93,    94,    95,    96,    97,    98,    99,
+     100,   101,   102,   103,   104,   105,   106,   107,   108,   109,
+     110,   111,   112,   113,   114,   115,   116,   117,   118,   119,
+     120,   121,   122,   123,   124,   125,   126,   127,   128,   129,
+     130,   131,   132,   133,   134,   135,   136,   137,   138,   139,
+     140,   141,   142,   143,   144,   145,   146,   147,   148,   149,
+     150,   151,   152,   153,   154,   155,   156,   157,   158,   159,
+     160,   161,   162,   163,   164,   165,   166,   167,   168,   169,
+     170,   171,   172,   173,   174,   175,   176,   177,   178,   179,
+     180,   181,   182,   183,   184,   185,   186,   187,   188,   189,
+     190,   191,   192,   193,   194,   195,   196,   197,   198,   199,
+     200,   201,   202,   203,   204,   205,   206,   207,   208,   209,
+     210,   211,   212,   213,   214,   215,   216,   217,   218,   219,
+     220,   221,   222,   223,   224,   225,   226,   227,   228,   229,
+     230,   231,   232,   233,   234,   235,   236,   237,   238,   239,
+     240,   241,   242,   243,   244,   245,   246,   247,   248,   249,
+     250,   251,   252,   253,   254,   255,   256,   257,   258,   259,
+     260,   261,   262,   263,   264,   265,   266,   267,   268,   269,
+     270,   271,   272,   273,   274,   275,   276,   277,   278,   279,
+     280,   281,   282,   283,   284,   285,   286,   287,   288,   289,
+     290,   291,   292,   293,   294,   295,   296,   297,   298,   299,
+     300,   301,   302,   303,   304,   305,   306,   307,   308,   309,
+     310,   311,   312,   313,   314,   315,   316,   317,   318,   319,
+     320,   321,   322,   323,   324,   325,   326,   327,   328,   329,
+     330,   331,   332,   333,   334,   335,   336,   337,   338,   339,
+     340,   341,   342,   343,   344,   345,   346,   347,   348,   349,
+     350,   351,   352,   353,   354,   355,   356,   357,   358,   359,
+     360,   361,   362,   363,   364,   365,   366,   367,   368,   369,
+     370,   371,    -1,    -1,   374,   375,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,   394,   395,    -1,   397,    -1,   399,
+      -1,    -1,    -1,    -1,    -1,   405,   406,   407,   408,   409,
+     410,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   419,
+     420,   421,   422,   423,    -1,    -1,    -1,    -1,    -1,   429,
+     430,   431,   432,   433,   434,   435,   436,   437,   438,   439,
+     440,   441,   442,   443,   444,    -1,   446,   447,   448,   449,
+     450,   451,   452,   453,   454,   455,   456,   457,   458,   459,
+     460,   461,   462,   463,   464,   465,   466,   467,   468,   469,
+     470,   471,   472,   473,   474,   475,   476,   477,   478,   479,
+     480,   481,   482,   483,   484,   485,   486,   487,   488,   489,
+     490,   491,   492,   493,   494,   495,   496,   497,   498,   499,
+     500,   501,   502,   503,   504,   505,   506,   507,   508,   509,
+     510,   511,   512,   513,   514,   515,     3,     4,     5,     6,
+       7,     8,     9,    10,    11,    12,    13,    14,    15,    16,
+      17,    18,    19,    20,    21,    22,    23,    24,    25,    26,
+      27,    28,    29,    30,    31,    32,    33,    34,    35,    36,
+      37,    38,    39,    40,    41,    42,    43,    44,    45,    46,
+      47,    48,    49,    50,    51,    52,    53,    54,    55,    56,
+      57,    58,    59,    60,    61,    62,    63,    64,    65,    66,
+      67,    68,    69,    70,    71,    72,    73,    74,    75,    76,
+      77,    78,    79,    80,    81,    82,    83,    84,    85,    86,
+      87,    88,    89,    90,    91,    92,    93,    94,    95,    96,
+      97,    98,    99,   100,   101,   102,   103,   104,   105,   106,
+     107,   108,   109,   110,   111,   112,   113,   114,   115,   116,
+     117,   118,   119,   120,   121,   122,   123,   124,   125,   126,
+     127,   128,   129,   130,   131,   132,   133,   134,   135,   136,
+     137,   138,   139,   140,   141,   142,   143,   144,   145,   146,
+     147,   148,   149,   150,   151,   152,   153,   154,   155,   156,
+     157,   158,   159,   160,   161,   162,   163,   164,   165,   166,
+     167,   168,   169,   170,   171,   172,   173,   174,   175,   176,
+     177,   178,   179,   180,   181,   182,   183,   184,   185,   186,
+     187,   188,   189,   190,   191,   192,   193,   194,   195,   196,
+     197,   198,   199,   200,   201,   202,   203,   204,   205,   206,
+     207,   208,   209,   210,   211,   212,   213,   214,   215,   216,
+     217,   218,   219,   220,   221,   222,   223,   224,   225,   226,
+     227,   228,   229,   230,   231,   232,   233,   234,   235,   236,
+     237,   238,   239,   240,   241,   242,   243,   244,   245,   246,
+     247,   248,   249,   250,   251,   252,   253,   254,   255,   256,
+     257,   258,   259,   260,   261,   262,   263,   264,   265,   266,
+     267,   268,   269,   270,   271,   272,   273,   274,   275,   276,
+     277,   278,   279,   280,   281,   282,   283,   284,   285,   286,
+     287,   288,   289,   290,   291,   292,   293,   294,   295,   296,
+     297,   298,   299,   300,   301,   302,   303,   304,   305,   306,
+     307,   308,   309,   310,   311,   312,   313,   314,   315,   316,
+     317,   318,   319,   320,   321,   322,   323,   324,   325,   326,
+     327,   328,   329,   330,   331,   332,   333,   334,   335,   336,
+     337,   338,   339,   340,   341,   342,   343,   344,   345,   346,
+     347,   348,   349,   350,   351,   352,   353,   354,   355,   356,
+     357,   358,   359,   360,   361,   362,   363,   364,   365,   366,
+     367,   368,   369,   370,   371,    -1,    -1,   374,   375,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,   394,   395,    -1,
+     397,    -1,   399,    -1,    -1,    -1,    -1,    -1,   405,   406,
+     407,   408,   409,   410,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,   419,   420,   421,   422,   423,    -1,    -1,    -1,
+      -1,    -1,   429,   430,   431,   432,   433,   434,   435,   436,
+     437,   438,   439,   440,   441,   442,   443,   444,    -1,   446,
+     447,   448,   449,   450,   451,   452,   453,   454,   455,   456,
+     457,   458,   459,   460,   461,   462,   463,   464,   465,   466,
+     467,   468,   469,   470,   471,   472,   473,   474,   475,   476,
+     477,   478,   479,   480,   481,   482,   483,   484,   485,   486,
+     487,   488,   489,   490,   491,   492,   493,   494,   495,   496,
+     497,   498,   499,   500,   501,   502,   503,   504,   505,   506,
+     507,   508,   509,   510,   511,   512,   513,   514,   515,     3,
+       4,     5,     6,     7,     8,     9,    10,    11,    12,    13,
+      14,    15,    16,    17,    18,    19,    20,    21,    22,    23,
+      24,    25,    26,    27,    28,    29,    30,    31,    32,    33,
+      34,    35,    36,    37,    38,    39,    40,    41,    42,    43,
+      44,    45,    46,    47,    48,    49,    50,    51,    52,    53,
+      54,    55,    56,    57,    58,    59,    60,    61,    62,    63,
+      64,    65,    66,    67,    68,    69,    70,    71,    72,    73,
+      74,    75,    76,    77,    78,    79,    80,    81,    82,    83,
+      84,    85,    86,    87,    88,    89,    90,    91,    92,    93,
+      94,    95,    96,    97,    98,    99,   100,   101,   102,   103,
+     104,   105,   106,   107,   108,   109,   110,   111,   112,   113,
+     114,   115,   116,   117,   118,   119,   120,   121,   122,   123,
+     124,   125,   126,   127,   128,   129,   130,   131,   132,   133,
+     134,   135,   136,   137,   138,   139,   140,   141,   142,   143,
+     144,   145,   146,   147,   148,   149,   150,   151,   152,   153,
+     154,   155,   156,   157,   158,   159,   160,   161,   162,   163,
+     164,   165,   166,   167,   168,   169,   170,   171,   172,   173,
+     174,   175,   176,   177,   178,   179,   180,   181,   182,   183,
+     184,   185,   186,   187,   188,   189,   190,   191,   192,   193,
+     194,   195,   196,   197,   198,   199,   200,   201,   202,   203,
+     204,   205,   206,   207,   208,   209,   210,   211,   212,   213,
+     214,   215,   216,   217,   218,   219,   220,   221,   222,   223,
+     224,   225,   226,   227,   228,   229,   230,   231,   232,   233,
+     234,   235,   236,   237,   238,   239,   240,   241,   242,   243,
+     244,   245,   246,   247,   248,   249,   250,   251,   252,   253,
+     254,   255,   256,   257,   258,   259,   260,   261,   262,   263,
+     264,   265,   266,   267,   268,   269,   270,   271,   272,   273,
+     274,   275,   276,   277,   278,   279,   280,   281,   282,   283,
+     284,   285,   286,   287,   288,   289,   290,   291,   292,   293,
+     294,   295,   296,   297,   298,   299,   300,   301,   302,   303,
+     304,   305,   306,   307,   308,   309,   310,   311,   312,   313,
+     314,   315,   316,   317,   318,   319,   320,   321,   322,   323,
+     324,   325,   326,   327,   328,   329,   330,   331,   332,   333,
+     334,   335,   336,   337,   338,   339,   340,   341,   342,   343,
+     344,   345,   346,   347,   348,   349,   350,   351,   352,   353,
+     354,   355,   356,   357,   358,   359,   360,   361,   362,   363,
+     364,   365,   366,   367,   368,   369,   370,   371,    -1,    -1,
+     374,   375,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+     394,   395,    -1,   397,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,   405,   406,   407,   408,   409,   410,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,   419,   420,   421,   422,   423,
+      -1,    -1,    -1,    -1,    -1,   429,   430,   431,   432,   433,
+     434,   435,   436,   437,   438,   439,   440,   441,   442,   443,
+     444,    -1,   446,   447,   448,   449,   450,   451,   452,   453,
+     454,   455,   456,   457,   458,   459,   460,   461,   462,   463,
+     464,   465,   466,   467,   468,   469,   470,   471,   472,   473,
+     474,   475,   476,   477,   478,   479,   480,   481,   482,   483,
+     484,   485,   486,   487,   488,   489,   490,   491,   492,   493,
+     494,   495,   496,   497,   498,   499,   500,   501,   502,   503,
+     504,   505,   506,   507,   508,   509,   510,   511,   512,   513,
+     514,   515,     3,     4,     5,     6,     7,     8,     9,    10,
+      11,    12,    13,    14,    15,    16,    17,    18,    19,    20,
+      21,    22,    23,    24,    25,    26,    27,    28,    29,    30,
+      31,    32,    33,    34,    35,    36,    37,    38,    39,    40,
+      41,    42,    43,    44,    45,    46,    47,    48,    49,    50,
+      51,    52,    53,    54,    55,    56,    57,    58,    59,    60,
+      61,    62,    63,    64,    65,    66,    67,    68,    69,    70,
+      71,    72,    73,    74,    75,    76,    77,    78,    79,    80,
+      81,    82,    83,    84,    85,    86,    87,    88,    89,    90,
+      91,    92,    93,    94,    95,    96,    97,    98,    99,   100,
+     101,   102,   103,   104,   105,   106,   107,   108,   109,   110,
+     111,   112,   113,   114,   115,   116,   117,   118,   119,   120,
+     121,   122,   123,   124,   125,   126,   127,   128,   129,   130,
+     131,   132,   133,   134,   135,   136,   137,   138,   139,   140,
+     141,   142,   143,   144,   145,   146,   147,   148,   149,   150,
+     151,   152,   153,   154,   155,   156,   157,   158,   159,   160,
+     161,   162,   163,   164,   165,   166,   167,   168,   169,   170,
+     171,   172,   173,   174,   175,   176,   177,   178,   179,   180,
+     181,   182,   183,   184,   185,   186,   187,   188,   189,   190,
+     191,   192,   193,   194,   195,   196,   197,   198,   199,   200,
+     201,   202,   203,   204,   205,   206,   207,   208,   209,   210,
+     211,   212,   213,   214,   215,   216,   217,   218,   219,   220,
+     221,   222,   223,   224,   225,   226,   227,   228,   229,   230,
+     231,   232,   233,   234,   235,   236,   237,   238,   239,   240,
+     241,   242,   243,   244,   245,   246,   247,   248,   249,   250,
+     251,   252,   253,   254,   255,   256,   257,   258,   259,   260,
+     261,   262,   263,   264,   265,   266,   267,   268,   269,   270,
+     271,   272,   273,   274,   275,   276,   277,   278,   279,   280,
+     281,   282,   283,   284,   285,   286,   287,   288,   289,   290,
+     291,   292,   293,   294,   295,   296,   297,   298,   299,   300,
+     301,   302,   303,   304,   305,   306,   307,   308,   309,   310,
+     311,   312,   313,   314,   315,   316,   317,   318,   319,   320,
+     321,   322,   323,   324,   325,   326,   327,   328,   329,   330,
+     331,   332,   333,   334,   335,   336,   337,   338,   339,   340,
+     341,   342,   343,   344,   345,   346,   347,   348,   349,   350,
+     351,   352,   353,   354,   355,   356,   357,   358,   359,   360,
+     361,   362,   363,   364,   365,   366,   367,   368,   369,   370,
+     371,    -1,    -1,   374,   375,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,   394,   395,    -1,   397,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,   405,   406,   407,   408,   409,   410,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   419,   420,
+     421,   422,   423,    -1,    -1,    -1,    -1,    -1,   429,   430,
+     431,   432,   433,   434,   435,   436,   437,   438,   439,   440,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,   456,   457,   458,   459,   460,
+     461,   462,   463,   464,   465,   466,   467,   468,   469,   470,
+     471,   472,   473,   474,   475,   476,    -1,   478,   479,   480,
+     481,   482,   483,   484,   485,   486,   487,   488,   489,   490,
+     491,   492,   493,   494,   495,   496,   497,   498,   499,   500,
+     501,   502,   503,   504,   505,   506,   507,   508,   509,   510,
+     511,   512,   513,   514,   515,     3,     4,     5,     6,     7,
+       8,     9,    10,    11,    12,    13,    14,    15,    16,    17,
+      18,    19,    20,    21,    22,    23,    24,    25,    26,    27,
+      28,    29,    30,    31,    32,    33,    34,    35,    36,    37,
+      38,    39,    40,    41,    42,    43,    44,    45,    46,    47,
+      48,    49,    50,    51,    52,    53,    54,    55,    56,    57,
+      58,    59,    60,    61,    62,    63,    64,    65,    66,    67,
+      68,    69,    70,    71,    72,    73,    74,    75,    76,    77,
+      78,    79,    80,    81,    82,    83,    84,    85,    86,    87,
+      88,    89,    90,    91,    92,    93,    94,    95,    96,    97,
+      98,    99,   100,   101,   102,   103,   104,   105,   106,   107,
+     108,   109,   110,   111,   112,   113,   114,   115,   116,   117,
+     118,   119,   120,   121,   122,   123,   124,   125,   126,   127,
+     128,   129,   130,   131,   132,   133,   134,   135,   136,   137,
+     138,   139,   140,   141,   142,   143,   144,   145,   146,   147,
+     148,   149,   150,   151,   152,   153,   154,   155,   156,   157,
+     158,   159,   160,   161,   162,   163,   164,   165,   166,   167,
+     168,   169,   170,   171,   172,   173,   174,   175,   176,   177,
+     178,   179,   180,   181,   182,   183,   184,   185,   186,   187,
+     188,   189,   190,   191,   192,   193,   194,   195,   196,   197,
+     198,   199,   200,   201,   202,   203,   204,   205,   206,   207,
+     208,   209,   210,   211,   212,   213,   214,   215,   216,   217,
+     218,   219,   220,   221,   222,   223,   224,   225,   226,   227,
+     228,   229,   230,   231,   232,   233,   234,   235,   236,   237,
+     238,   239,   240,   241,   242,   243,   244,   245,   246,   247,
+     248,   249,   250,   251,   252,   253,   254,   255,   256,   257,
+     258,   259,   260,   261,   262,   263,   264,   265,   266,   267,
+     268,   269,   270,   271,   272,   273,   274,   275,   276,   277,
+     278,   279,   280,   281,   282,   283,   284,   285,   286,   287,
+     288,   289,   290,   291,   292,   293,   294,   295,   296,   297,
+     298,   299,   300,   301,   302,   303,   304,   305,   306,   307,
+     308,   309,   310,   311,   312,   313,   314,   315,   316,   317,
+     318,   319,   320,   321,   322,   323,   324,   325,   326,   327,
+     328,   329,   330,   331,   332,   333,   334,   335,   336,   337,
+     338,   339,   340,   341,   342,   343,   344,   345,   346,   347,
+     348,   349,   350,   351,   352,   353,   354,   355,   356,   357,
+     358,    -1,    -1,    -1,   362,   363,   364,   365,   366,   367,
+     368,   369,   370,   371,    -1,    -1,   374,   375,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,   394,   395,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   406,   407,
+     408,   409,   410,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,   419,   420,   421,   422,    -1,    -1,    -1,    -1,    -1,
+      -1,   429,   430,   431,   432,   433,   434,   435,   436,   437,
+     438,   439,   440,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   456,   457,
+     458,   459,   460,   461,   462,   463,   464,   465,   466,   467,
+     468,   469,   470,   471,   472,   473,   474,   475,   476,    -1,
+     478,   479,   480,   481,   482,   483,   484,   485,   486,   487,
+     488,   489,   490,   491,   492,   493,   494,   495,   496,   497,
+     498,   499,   500,   501,   502,   503,   504,   505,   506,   507,
+     508,   509,   510,   511,   512,   513,   514,   515,     3,     4,
+       5,     6,     7,     8,     9,    10,    11,    12,    13,    14,
+      15,    16,    17,    18,    19,    20,    21,    22,    23,    24,
+      25,    26,    27,    28,    29,    30,    31,    32,    33,    34,
+      35,    36,    37,    38,    39,    40,    41,    42,    43,    44,
+      45,    46,    47,    48,    49,    50,    51,    52,    53,    54,
+      55,    56,    57,    58,    59,    60,    61,    62,    63,    64,
+      65,    66,    67,    68,    69,    70,    71,    72,    73,    74,
+      75,    76,    77,    78,    79,    80,    81,    82,    83,    84,
+      85,    86,    87,    88,    89,    90,    91,    92,    93,    94,
+      95,    96,    97,    98,    99,   100,   101,   102,   103,   104,
+     105,   106,   107,   108,   109,   110,   111,   112,   113,   114,
+     115,   116,   117,   118,   119,   120,   121,   122,   123,   124,
+     125,   126,   127,   128,   129,   130,   131,   132,   133,   134,
+     135,   136,   137,   138,   139,   140,   141,   142,   143,   144,
+     145,   146,   147,   148,   149,   150,   151,   152,   153,   154,
+     155,   156,   157,   158,   159,   160,   161,   162,   163,   164,
+     165,   166,   167,   168,   169,   170,   171,   172,   173,   174,
+     175,   176,   177,   178,   179,   180,   181,   182,   183,   184,
+     185,   186,   187,   188,   189,   190,   191,   192,   193,   194,
+     195,   196,   197,   198,   199,   200,   201,   202,   203,   204,
+     205,   206,   207,   208,   209,   210,   211,   212,   213,   214,
+     215,   216,   217,   218,   219,   220,   221,   222,   223,   224,
+     225,   226,   227,   228,   229,   230,   231,   232,   233,   234,
+     235,   236,   237,   238,   239,   240,   241,   242,   243,   244,
+     245,   246,   247,   248,   249,   250,   251,   252,   253,   254,
+     255,   256,   257,   258,   259,   260,   261,   262,   263,   264,
+     265,   266,   267,   268,   269,   270,   271,   272,   273,   274,
+     275,   276,   277,   278,   279,   280,   281,   282,   283,   284,
+     285,   286,   287,   288,   289,   290,   291,   292,   293,   294,
+     295,   296,   297,   298,   299,   300,   301,   302,   303,   304,
+     305,   306,   307,   308,   309,   310,   311,   312,   313,   314,
+     315,   316,   317,   318,   319,   320,   321,   322,   323,   324,
+     325,   326,   327,   328,   329,   330,   331,   332,   333,   334,
+     335,   336,   337,   338,   339,   340,   341,   342,   343,   344,
+     345,   346,   347,   348,   349,   350,   351,   352,   353,   354,
+     355,   356,   357,   358,   359,   360,   361,   362,   363,   364,
+     365,   366,   367,   368,   369,   370,   371,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,   397,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+     405,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,   419,   420,   421,   422,   423,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   434,
+     435,   436,   437,   438,   439,   440,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,   456,   457,   458,   459,   460,   461,   462,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,   476,    -1,   478,   479,   480,   481,   482,   483,   484,
+     485,   486,   487,   488,   489,   490,   491,   492,   493,   494,
+     495,   496,   497,   498,   499,   500,   501,   502,   503,   504,
+     505,   506,   507,   508,   509,   510,   511,   512,   513,   514,
+     515,     3,     4,     5,     6,     7,     8,     9,    10,    11,
+      12,    13,    14,    15,    16,    17,    18,    19,    20,    21,
+      22,    23,    24,    25,    26,    27,    28,    29,    30,    31,
+      32,    33,    34,    35,    36,    37,    38,    39,    40,    41,
+      42,    43,    44,    45,    46,    47,    48,    49,    50,    51,
+      52,    53,    54,    55,    56,    57,    58,    59,    60,    61,
+      62,    63,    64,    65,    66,    67,    68,    69,    70,    71,
+      72,    73,    74,    75,    76,    77,    78,    79,    80,    81,
+      82,    83,    84,    85,    86,    87,    88,    89,    90,    91,
+      92,    93,    94,    95,    96,    97,    98,    99,   100,   101,
+     102,   103,   104,   105,   106,   107,   108,   109,   110,   111,
+     112,   113,   114,   115,   116,   117,   118,   119,   120,   121,
+     122,   123,   124,   125,   126,   127,   128,   129,   130,   131,
+     132,   133,   134,   135,   136,   137,   138,   139,   140,   141,
+     142,   143,   144,   145,   146,   147,   148,   149,   150,   151,
+     152,   153,   154,   155,   156,   157,   158,   159,   160,   161,
+     162,   163,   164,   165,   166,   167,   168,   169,   170,   171,
+     172,   173,   174,   175,   176,   177,   178,   179,   180,   181,
+     182,   183,   184,   185,   186,   187,   188,   189,   190,   191,
+     192,   193,   194,   195,   196,   197,   198,   199,   200,   201,
+     202,   203,   204,   205,   206,   207,   208,   209,   210,   211,
+     212,   213,   214,   215,   216,   217,   218,   219,   220,   221,
+     222,   223,   224,   225,   226,   227,   228,   229,   230,   231,
+     232,   233,   234,   235,   236,   237,   238,   239,   240,   241,
+     242,   243,   244,   245,   246,   247,   248,   249,   250,   251,
+     252,   253,   254,   255,   256,   257,   258,   259,   260,   261,
+     262,   263,   264,   265,   266,   267,   268,   269,   270,   271,
+     272,   273,   274,   275,   276,   277,   278,   279,   280,   281,
+     282,   283,   284,   285,   286,   287,   288,   289,   290,   291,
+     292,   293,   294,   295,   296,   297,   298,   299,   300,   301,
+     302,   303,   304,   305,   306,   307,   308,   309,   310,   311,
+     312,   313,   314,   315,   316,   317,   318,   319,   320,   321,
+     322,   323,   324,   325,   326,   327,   328,   329,   330,   331,
+     332,   333,   334,   335,   336,   337,   338,   339,   340,   341,
+     342,   343,   344,   345,   346,   347,   348,   349,   350,   351,
+     352,   353,   354,   355,   356,   357,   358,    -1,    -1,    -1,
+     362,   363,   364,   365,   366,   367,   368,   369,   370,   371,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,   419,   420,   421,
+     422,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,   434,   435,   436,   437,   438,   439,   440,   441,
+      -1,    -1,   444,    -1,   446,   447,    -1,    -1,   450,    -1,
+      -1,    -1,    -1,    -1,   456,   457,   458,   459,   460,   461,
+     462,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,   476,    -1,   478,   479,   480,   481,
+     482,   483,   484,   485,   486,   487,   488,   489,   490,   491,
+     492,   493,   494,   495,   496,   497,   498,   499,   500,   501,
+     502,   503,   504,   505,   506,   507,   508,   509,   510,   511,
+     512,   513,   514,   515,     3,     4,     5,     6,     7,     8,
+       9,    10,    11,    12,    13,    14,    15,    16,    17,    18,
+      19,    20,    21,    22,    23,    24,    25,    26,    27,    28,
+      29,    30,    31,    32,    33,    34,    35,    36,    37,    38,
+      39,    40,    41,    42,    43,    44,    45,    46,    47,    48,
+      49,    50,    51,    52,    53,    54,    55,    56,    57,    58,
+      59,    60,    61,    62,    63,    64,    65,    66,    67,    68,
+      69,    70,    71,    72,    73,    74,    75,    76,    77,    78,
+      79,    80,    81,    82,    83,    84,    85,    86,    87,    88,
+      89,    90,    91,    92,    93,    94,    95,    96,    97,    98,
+      99,   100,   101,   102,   103,   104,   105,   106,   107,   108,
+     109,   110,   111,   112,   113,   114,   115,   116,   117,   118,
+     119,   120,   121,   122,   123,   124,   125,   126,   127,   128,
+     129,   130,   131,   132,   133,   134,   135,   136,   137,   138,
+     139,   140,   141,   142,   143,   144,   145,   146,   147,   148,
+     149,   150,   151,   152,   153,   154,   155,   156,   157,   158,
+     159,   160,   161,   162,   163,   164,   165,   166,   167,   168,
+     169,   170,   171,   172,   173,   174,   175,   176,   177,   178,
+     179,   180,   181,   182,   183,   184,   185,   186,   187,   188,
+     189,   190,   191,   192,   193,   194,   195,   196,   197,   198,
+     199,   200,   201,   202,   203,   204,   205,   206,   207,   208,
+     209,   210,   211,   212,   213,   214,   215,   216,   217,   218,
+     219,   220,   221,   222,   223,   224,   225,   226,   227,   228,
+     229,   230,   231,   232,   233,   234,   235,   236,   237,   238,
+     239,   240,   241,   242,   243,   244,   245,   246,   247,   248,
+     249,   250,   251,   252,   253,   254,   255,   256,   257,   258,
+     259,   260,   261,   262,   263,   264,   265,   266,   267,   268,
+     269,   270,   271,   272,   273,   274,   275,   276,   277,   278,
+     279,   280,   281,   282,   283,   284,   285,   286,   287,   288,
+     289,   290,   291,   292,   293,   294,   295,   296,   297,   298,
+     299,   300,   301,   302,   303,   304,   305,   306,   307,   308,
+     309,   310,   311,   312,   313,   314,   315,   316,   317,   318,
+     319,   320,   321,   322,   323,   324,   325,   326,   327,   328,
+     329,   330,   331,   332,   333,   334,   335,   336,   337,   338,
+     339,   340,   341,   342,   343,   344,   345,   346,   347,   348,
+     349,   350,   351,   352,   353,   354,   355,   356,   357,   358,
+      -1,    -1,    -1,   362,   363,   364,   365,   366,   367,   368,
+     369,   370,   371,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,   405,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+     419,   420,   421,   422,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,   433,   434,   435,   436,   437,   438,
+     439,   440,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,   456,   457,   458,
+     459,   460,   461,   462,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,   476,    -1,   478,
+     479,   480,   481,   482,   483,   484,   485,   486,   487,   488,
+     489,   490,   491,   492,   493,   494,   495,   496,   497,   498,
+     499,   500,   501,   502,   503,   504,   505,   506,   507,   508,
+     509,   510,   511,   512,   513,   514,   515,     3,     4,     5,
+       6,     7,     8,     9,    10,    11,    12,    13,    14,    15,
+      16,    17,    18,    19,    20,    21,    22,    23,    24,    25,
+      26,    27,    28,    29,    30,    31,    32,    33,    34,    35,
+      36,    37,    38,    39,    40,    41,    42,    43,    44,    45,
+      46,    47,    48,    49,    50,    51,    52,    53,    54,    55,
+      56,    57,    58,    59,    60,    61,    62,    63,    64,    65,
+      66,    67,    68,    69,    70,    71,    72,    73,    74,    75,
+      76,    77,    78,    79,    80,    81,    82,    83,    84,    85,
+      86,    87,    88,    89,    90,    91,    92,    93,    94,    95,
+      96,    97,    98,    99,   100,   101,   102,   103,   104,   105,
+     106,   107,   108,   109,   110,   111,   112,   113,   114,   115,
+     116,   117,   118,   119,   120,   121,   122,   123,   124,   125,
+     126,   127,   128,   129,   130,   131,   132,   133,   134,   135,
+     136,   137,   138,   139,   140,   141,   142,   143,   144,   145,
+     146,   147,   148,   149,   150,   151,   152,   153,   154,   155,
+     156,   157,   158,   159,   160,   161,   162,   163,   164,   165,
+     166,   167,   168,   169,   170,   171,   172,   173,   174,   175,
+     176,   177,   178,   179,   180,   181,   182,   183,   184,   185,
+     186,   187,   188,   189,   190,   191,   192,   193,   194,   195,
+     196,   197,   198,   199,   200,   201,   202,   203,   204,   205,
+     206,   207,   208,   209,   210,   211,   212,   213,   214,   215,
+     216,   217,   218,   219,   220,   221,   222,   223,   224,   225,
+     226,   227,   228,   229,   230,   231,   232,   233,   234,   235,
+     236,   237,   238,   239,   240,   241,   242,   243,   244,   245,
+     246,   247,   248,   249,   250,   251,   252,   253,   254,   255,
+     256,   257,   258,   259,   260,   261,   262,   263,   264,   265,
+     266,   267,   268,   269,   270,   271,   272,   273,   274,   275,
+     276,   277,   278,   279,   280,   281,   282,   283,   284,   285,
+     286,   287,   288,   289,   290,   291,   292,   293,   294,   295,
+     296,   297,   298,   299,   300,   301,   302,   303,   304,   305,
+     306,   307,   308,   309,   310,   311,   312,   313,   314,   315,
+     316,   317,   318,   319,   320,   321,   322,   323,   324,   325,
+     326,   327,   328,   329,   330,   331,   332,   333,   334,   335,
+     336,   337,   338,   339,   340,   341,   342,   343,   344,   345,
+     346,   347,   348,   349,   350,   351,   352,   353,   354,   355,
      356,   357,   358,    -1,    -1,    -1,   362,   363,   364,   365,
      366,   367,   368,   369,   370,   371,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,   397,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,   419,   420,   421,   422,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   434,   435,
-     436,   437,   438,   439,   440,   441,    -1,    -1,   444,    -1,
-     446,   447,    -1,    -1,   450,    -1,    -1,    -1,    -1,    -1,
+     436,   437,   438,   439,   440,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
      456,   457,   458,   459,   460,   461,   462,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
      476,    -1,   478,   479,   480,   481,   482,   483,   484,   485,
@@ -3986,11 +4097,11 @@ static const yytype_int16 yycheck[] =
      363,   364,   365,   366,   367,   368,   369,   370,   371,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   401,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,   405,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,   419,   420,   421,   422,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-     433,   434,   435,   436,   437,   438,   439,   440,    -1,    -1,
+      -1,   434,   435,   436,   437,   438,   439,   440,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,   456,   457,   458,   459,   460,   461,   462,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
@@ -4037,7 +4148,7 @@ static const yytype_int16 yycheck[] =
       -1,    -1,   362,   363,   364,   365,   366,   367,   368,   369,
      370,   371,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,   397,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   399,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   419,
      420,   421,   422,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
@@ -4089,7 +4200,7 @@ static const yytype_int16 yycheck[] =
      367,   368,   369,   370,   371,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,   401,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,   400,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,   419,   420,   421,   422,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,   434,   435,   436,
@@ -4140,7 +4251,7 @@ static const yytype_int16 yycheck[] =
      364,   365,   366,   367,   368,   369,   370,   371,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,   399,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,   400,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,   419,   420,   421,   422,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
@@ -4294,7 +4405,7 @@ static const yytype_int16 yycheck[] =
      365,   366,   367,   368,   369,   370,   371,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,   400,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,   419,   420,   421,   422,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   434,
@@ -4306,109 +4417,104 @@ static const yytype_int16 yycheck[] =
      485,   486,   487,   488,   489,   490,   491,   492,   493,   494,
      495,   496,   497,   498,   499,   500,   501,   502,   503,   504,
      505,   506,   507,   508,   509,   510,   511,   512,   513,   514,
-     515,     3,     4,     5,     6,     7,     8,     9,    10,    11,
-      12,    13,    14,    15,    16,    17,    18,    19,    20,    21,
-      22,    23,    24,    25,    26,    27,    28,    29,    30,    31,
-      32,    33,    34,    35,    36,    37,    38,    39,    40,    41,
-      42,    43,    44,    45,    46,    47,    48,    49,    50,    51,
-      52,    53,    54,    55,    56,    57,    58,    59,    60,    61,
-      62,    63,    64,    65,    66,    67,    68,    69,    70,    71,
-      72,    73,    74,    75,    76,    77,    78,    79,    80,    81,
-      82,    83,    84,    85,    86,    87,    88,    89,    90,    91,
-      92,    93,    94,    95,    96,    97,    98,    99,   100,   101,
-     102,   103,   104,   105,   106,   107,   108,   109,   110,   111,
-     112,   113,   114,   115,   116,   117,   118,   119,   120,   121,
-     122,   123,   124,   125,   126,   127,   128,   129,   130,   131,
-     132,   133,   134,   135,   136,   137,   138,   139,   140,   141,
-     142,   143,   144,   145,   146,   147,   148,   149,   150,   151,
-     152,   153,   154,   155,   156,   157,   158,   159,   160,   161,
-     162,   163,   164,   165,   166,   167,   168,   169,   170,   171,
-     172,   173,   174,   175,   176,   177,   178,   179,   180,   181,
-     182,   183,   184,   185,   186,   187,   188,   189,   190,   191,
-     192,   193,   194,   195,   196,   197,   198,   199,   200,   201,
-     202,   203,   204,   205,   206,   207,   208,   209,   210,   211,
-     212,   213,   214,   215,   216,   217,   218,   219,   220,   221,
-     222,   223,   224,   225,   226,   227,   228,   229,   230,   231,
-     232,   233,   234,   235,   236,   237,   238,   239,   240,   241,
-     242,   243,   244,   245,   246,   247,   248,   249,   250,   251,
-     252,   253,   254,   255,   256,   257,   258,   259,   260,   261,
-     262,   263,   264,   265,   266,   267,   268,   269,   270,   271,
-     272,   273,   274,   275,   276,   277,   278,   279,   280,   281,
-     282,   283,   284,   285,   286,   287,   288,   289,   290,   291,
-     292,   293,   294,   295,   296,   297,   298,   299,   300,   301,
-     302,   303,   304,   305,   306,   307,   308,   309,   310,   311,
-     312,   313,   314,   315,   316,   317,   318,   319,   320,   321,
-     322,   323,   324,   325,   326,   327,   328,   329,   330,   331,
-     332,   333,   334,   335,   336,   337,   338,   339,   340,   341,
-     342,   343,   344,   345,   346,   347,   348,   349,   350,   351,
-     352,   353,   354,   355,   356,   357,   358,    -1,    -1,    -1,
-     362,   363,   364,   365,   366,   367,   368,   369,   370,   371,
+     515,     4,     5,     6,     7,     8,     9,    10,    11,    12,
+      13,    14,    15,    16,    17,    18,    19,    20,    21,    22,
+      23,    24,    25,    26,    27,    28,    29,    30,    31,    32,
+      33,    34,    35,    36,    37,    38,    39,    40,    41,    42,
+      43,    44,    45,    46,    47,    48,    49,    50,    51,    52,
+      53,    54,    55,    56,    57,    58,    59,    60,    -1,    -1,
+      63,    64,    65,    66,    67,    68,    69,    70,    71,    72,
+      73,    74,    75,    76,    77,    78,    79,    80,    81,    82,
+      83,    84,    85,    86,    87,    88,    89,    90,    91,    92,
+      93,    94,    95,    96,    97,    98,    99,   100,   101,   102,
+     103,   104,   105,   106,   107,   108,   109,   110,   111,   112,
+     113,   114,   115,   116,   117,   118,   119,   120,   121,   122,
+     123,   124,   125,   126,   127,   128,   129,   130,   131,   132,
+     133,   134,   135,   136,   137,   138,   139,   140,   141,   142,
+     143,   144,   145,   146,   147,   148,   149,   150,   151,   152,
+     153,   154,   155,   156,   157,   158,   159,   160,   161,   162,
+     163,   164,   165,   166,   167,   168,   169,   170,   171,   172,
+     173,   174,   175,   176,   177,   178,   179,   180,   181,   182,
+     183,   184,   185,   186,   187,   188,   189,   190,   191,   192,
+     193,   194,   195,   196,   197,   198,   199,   200,   201,    -1,
+     203,    -1,   205,   206,   207,   208,   209,   210,   211,   212,
+     213,   214,   215,   216,   217,   218,   219,   220,   221,   222,
+     223,   224,   225,   226,   227,   228,   229,   230,   231,   232,
+     233,   234,   235,   236,   237,   238,   239,   240,   241,   242,
+     243,   244,   245,   246,   247,   248,   249,   250,   251,   252,
+     253,   254,   255,   256,   257,   258,   259,   260,   261,   262,
+     263,   264,   265,   266,   267,   268,   269,   270,   271,   272,
+     273,   274,   275,   276,   277,   278,   279,   280,   281,   282,
+     283,   284,   285,   286,   287,   288,   289,   290,   291,   292,
+     293,   294,   295,   296,   297,   298,   299,   300,   301,   302,
+     303,   304,   305,   306,   307,   308,   309,   310,   311,   312,
+     313,   314,   315,   316,   317,   318,   319,   320,   321,   322,
+     323,   324,   325,   326,   327,   328,   329,   330,   331,   332,
+     333,   334,   335,   336,   337,   338,   339,   340,   341,   342,
+     343,   344,   345,   346,   347,   348,   349,   350,   351,   352,
+     353,   354,   355,   356,   357,   358,    -1,    -1,    -1,    -1,
+      -1,    -1,   365,    -1,    -1,    -1,   369,   370,   371,    -1,
+      -1,   374,   375,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,   394,   395,    -1,    -1,    -1,   399,   400,    -1,    -1,
+      -1,    -1,    -1,   406,   407,   408,   409,   410,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,   429,   430,   431,   432,
+     433,   434,    -1,    -1,    -1,    -1,   439,   440,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   400,    -1,
+     463,   464,   465,   466,   467,   468,   469,   470,   471,   472,
+     473,   474,   475,    -1,    -1,   478,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   491,     4,
+       5,     6,     7,     8,     9,    10,    11,    12,    13,    14,
+      15,    16,    17,    18,    19,    20,    21,    22,    23,    24,
+      25,    26,    27,    28,    29,    30,    31,    32,    33,    34,
+      35,    36,    37,    38,    39,    40,    41,    42,    43,    44,
+      45,    46,    47,    48,    49,    50,    51,    52,    53,    54,
+      55,    56,    57,    58,    59,    60,    -1,    -1,    63,    64,
+      65,    66,    67,    68,    69,    70,    71,    72,    73,    74,
+      75,    76,    77,    78,    79,    80,    81,    82,    83,    84,
+      85,    86,    87,    88,    89,    90,    91,    92,    93,    94,
+      95,    96,    97,    98,    99,   100,   101,   102,   103,   104,
+     105,   106,   107,   108,   109,   110,   111,   112,   113,   114,
+     115,   116,   117,   118,   119,   120,   121,   122,   123,   124,
+     125,   126,   127,   128,   129,   130,   131,   132,   133,   134,
+     135,   136,   137,   138,   139,   140,   141,   142,   143,   144,
+     145,   146,   147,   148,   149,   150,   151,   152,   153,   154,
+     155,   156,   157,   158,   159,   160,   161,   162,   163,   164,
+     165,   166,   167,   168,   169,   170,   171,   172,   173,   174,
+     175,   176,   177,   178,   179,   180,   181,   182,   183,   184,
+     185,   186,   187,   188,   189,   190,   191,   192,   193,   194,
+     195,   196,   197,   198,   199,   200,   201,    -1,   203,    -1,
+     205,   206,   207,   208,   209,   210,   211,   212,   213,   214,
+     215,   216,   217,   218,   219,   220,   221,   222,   223,   224,
+     225,   226,   227,   228,   229,   230,   231,   232,   233,   234,
+     235,   236,   237,   238,   239,   240,   241,   242,   243,   244,
+     245,   246,   247,   248,   249,   250,   251,   252,   253,   254,
+     255,   256,   257,   258,   259,   260,   261,   262,   263,   264,
+     265,   266,   267,   268,   269,   270,   271,   272,   273,   274,
+     275,   276,   277,   278,   279,   280,   281,   282,   283,   284,
+     285,   286,   287,   288,   289,   290,   291,   292,   293,   294,
+     295,   296,   297,   298,   299,   300,   301,   302,   303,   304,
+     305,   306,   307,   308,   309,   310,   311,   312,   313,   314,
+     315,   316,   317,   318,   319,   320,   321,   322,   323,   324,
+     325,   326,   327,   328,   329,   330,   331,   332,   333,   334,
+     335,   336,   337,   338,   339,   340,   341,   342,   343,   344,
+     345,   346,   347,   348,   349,   350,   351,   352,   353,   354,
+     355,   356,   357,   358,    -1,    -1,    -1,    -1,    -1,    -1,
+     365,    -1,    -1,    -1,   369,   370,   371,    -1,    -1,   374,
+     375,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   394,
+     395,    -1,    -1,    -1,   399,   400,    -1,    -1,    -1,    -1,
+      -1,   406,   407,   408,   409,   410,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,   419,   420,   421,
-     422,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,   434,   435,   436,   437,   438,   439,   440,    -1,
+      -1,    -1,    -1,    -1,   429,   430,   431,   432,   433,   434,
+      -1,    -1,    -1,    -1,   439,   440,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,   456,   457,   458,   459,   460,   461,
-     462,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,   476,    -1,   478,   479,   480,   481,
-     482,   483,   484,   485,   486,   487,   488,   489,   490,   491,
-     492,   493,   494,   495,   496,   497,   498,   499,   500,   501,
-     502,   503,   504,   505,   506,   507,   508,   509,   510,   511,
-     512,   513,   514,   515,     3,     4,     5,     6,     7,     8,
-       9,    10,    11,    12,    13,    14,    15,    16,    17,    18,
-      19,    20,    21,    22,    23,    24,    25,    26,    27,    28,
-      29,    30,    31,    32,    33,    34,    35,    36,    37,    38,
-      39,    40,    41,    42,    43,    44,    45,    46,    47,    48,
-      49,    50,    51,    52,    53,    54,    55,    56,    57,    58,
-      59,    60,    61,    62,    63,    64,    65,    66,    67,    68,
-      69,    70,    71,    72,    73,    74,    75,    76,    77,    78,
-      79,    80,    81,    82,    83,    84,    85,    86,    87,    88,
-      89,    90,    91,    92,    93,    94,    95,    96,    97,    98,
-      99,   100,   101,   102,   103,   104,   105,   106,   107,   108,
-     109,   110,   111,   112,   113,   114,   115,   116,   117,   118,
-     119,   120,   121,   122,   123,   124,   125,   126,   127,   128,
-     129,   130,   131,   132,   133,   134,   135,   136,   137,   138,
-     139,   140,   141,   142,   143,   144,   145,   146,   147,   148,
-     149,   150,   151,   152,   153,   154,   155,   156,   157,   158,
-     159,   160,   161,   162,   163,   164,   165,   166,   167,   168,
-     169,   170,   171,   172,   173,   174,   175,   176,   177,   178,
-     179,   180,   181,   182,   183,   184,   185,   186,   187,   188,
-     189,   190,   191,   192,   193,   194,   195,   196,   197,   198,
-     199,   200,   201,   202,   203,   204,   205,   206,   207,   208,
-     209,   210,   211,   212,   213,   214,   215,   216,   217,   218,
-     219,   220,   221,   222,   223,   224,   225,   226,   227,   228,
-     229,   230,   231,   232,   233,   234,   235,   236,   237,   238,
-     239,   240,   241,   242,   243,   244,   245,   246,   247,   248,
-     249,   250,   251,   252,   253,   254,   255,   256,   257,   258,
-     259,   260,   261,   262,   263,   264,   265,   266,   267,   268,
-     269,   270,   271,   272,   273,   274,   275,   276,   277,   278,
-     279,   280,   281,   282,   283,   284,   285,   286,   287,   288,
-     289,   290,   291,   292,   293,   294,   295,   296,   297,   298,
-     299,   300,   301,   302,   303,   304,   305,   306,   307,   308,
-     309,   310,   311,   312,   313,   314,   315,   316,   317,   318,
-     319,   320,   321,   322,   323,   324,   325,   326,   327,   328,
-     329,   330,   331,   332,   333,   334,   335,   336,   337,   338,
-     339,   340,   341,   342,   343,   344,   345,   346,   347,   348,
-     349,   350,   351,   352,   353,   354,   355,   356,   357,   358,
-      -1,    -1,    -1,   362,   363,   364,   365,   366,   367,   368,
-     369,   370,   371,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-     419,   420,   421,   422,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,   434,   435,   436,   437,   438,
-     439,   440,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,   456,   457,   458,
-     459,   460,   461,   462,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,   476,    -1,   478,
-     479,   480,   481,   482,   483,   484,   485,   486,   487,   488,
-     489,   490,   491,   492,   493,   494,   495,   496,   497,   498,
-     499,   500,   501,   502,   503,   504,   505,   506,   507,   508,
-     509,   510,   511,   512,   513,   514,   515,     4,     5,     6,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   463,   464,
+     465,   466,   467,   468,   469,   470,   471,   472,   473,   474,
+     475,    -1,    -1,   478,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,    -1,    -1,    -1,   491,     4,     5,     6,
        7,     8,     9,    10,    11,    12,    13,    14,    15,    16,
       17,    18,    19,    20,    21,    22,    23,    24,    25,    26,
       27,    28,    29,    30,    31,    32,    33,    34,    35,    36,
@@ -4448,7 +4554,7 @@ static const yytype_int16 yycheck[] =
       -1,    -1,   369,   370,   371,    -1,    -1,   374,   375,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,   394,   395,    -1,
-      -1,    -1,   399,   400,    -1,    -1,    -1,    -1,    -1,   406,
+      -1,   398,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   406,
      407,   408,   409,   410,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,   429,   430,   431,   432,   433,   434,    -1,    -1,
@@ -4497,7 +4603,7 @@ static const yytype_int16 yycheck[] =
      369,   370,   371,    -1,    -1,   374,   375,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,   394,   395,    -1,    -1,    -1,
-     399,   400,    -1,    -1,    -1,    -1,    -1,   406,   407,   408,
+     399,    -1,    -1,    -1,    -1,    -1,    -1,   406,   407,   408,
      409,   410,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
      429,   430,   431,   432,   433,   434,    -1,    -1,    -1,    -1,
@@ -4594,8 +4700,8 @@ static const yytype_int16 yycheck[] =
       -1,    -1,   365,    -1,    -1,    -1,   369,   370,   371,    -1,
       -1,   374,   375,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,   394,   395,    -1,    -1,    -1,   399,    -1,    -1,    -1,
-      -1,    -1,    -1,   406,   407,   408,   409,   410,    -1,    -1,
+      -1,   394,   395,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
+      -1,    -1,   405,   406,   407,   408,   409,   410,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,   429,   430,   431,   432,
      433,   434,    -1,    -1,    -1,    -1,   439,   440,    -1,    -1,
@@ -4643,7 +4749,7 @@ static const yytype_int16 yycheck[] =
      365,    -1,    -1,    -1,   369,   370,   371,    -1,    -1,   374,
      375,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   394,
-     395,    -1,    -1,   398,    -1,    -1,    -1,    -1,    -1,    -1,
+     395,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,   406,   407,   408,   409,   410,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,   429,   430,   431,   432,   433,   434,
@@ -4692,7 +4798,7 @@ static const yytype_int16 yycheck[] =
       -1,    -1,   369,   370,   371,    -1,    -1,   374,   375,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,   394,   395,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   405,   406,
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   406,
      407,   408,   409,   410,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,   429,   430,   431,   432,   433,   434,    -1,    -1,
@@ -4787,115 +4893,17 @@ static const yytype_int16 yycheck[] =
      341,   342,   343,   344,   345,   346,   347,   348,   349,   350,
      351,   352,   353,   354,   355,   356,   357,   358,    -1,    -1,
       -1,    -1,    -1,    -1,   365,    -1,    -1,    -1,   369,   370,
-     371,    -1,    -1,   374,   375,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,   394,   395,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,   406,   407,   408,   409,   410,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   429,   430,
-     431,   432,   433,   434,    -1,    -1,    -1,    -1,   439,   440,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,   463,   464,   465,   466,   467,   468,   469,   470,
-     471,   472,   473,   474,   475,    -1,    -1,   478,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-     491,     4,     5,     6,     7,     8,     9,    10,    11,    12,
-      13,    14,    15,    16,    17,    18,    19,    20,    21,    22,
-      23,    24,    25,    26,    27,    28,    29,    30,    31,    32,
-      33,    34,    35,    36,    37,    38,    39,    40,    41,    42,
-      43,    44,    45,    46,    47,    48,    49,    50,    51,    52,
-      53,    54,    55,    56,    57,    58,    59,    60,    -1,    -1,
-      63,    64,    65,    66,    67,    68,    69,    70,    71,    72,
-      73,    74,    75,    76,    77,    78,    79,    80,    81,    82,
-      83,    84,    85,    86,    87,    88,    89,    90,    91,    92,
-      93,    94,    95,    96,    97,    98,    99,   100,   101,   102,
-     103,   104,   105,   106,   107,   108,   109,   110,   111,   112,
-     113,   114,   115,   116,   117,   118,   119,   120,   121,   122,
-     123,   124,   125,   126,   127,   128,   129,   130,   131,   132,
-     133,   134,   135,   136,   137,   138,   139,   140,   141,   142,
-     143,   144,   145,   146,   147,   148,   149,   150,   151,   152,
-     153,   154,   155,   156,   157,   158,   159,   160,   161,   162,
-     163,   164,   165,   166,   167,   168,   169,   170,   171,   172,
-     173,   174,   175,   176,   177,   178,   179,   180,   181,   182,
-     183,   184,   185,   186,   187,   188,   189,   190,   191,   192,
-     193,   194,   195,   196,   197,   198,   199,   200,   201,    -1,
-     203,    -1,   205,   206,   207,   208,   209,   210,   211,   212,
-     213,   214,   215,   216,   217,   218,   219,   220,   221,   222,
-     223,   224,   225,   226,   227,   228,   229,   230,   231,   232,
-     233,   234,   235,   236,   237,   238,   239,   240,   241,   242,
-     243,   244,   245,   246,   247,   248,   249,   250,   251,   252,
-     253,   254,   255,   256,   257,   258,   259,   260,   261,   262,
-     263,   264,   265,   266,   267,   268,   269,   270,   271,   272,
-     273,   274,   275,   276,   277,   278,   279,   280,   281,   282,
-     283,   284,   285,   286,   287,   288,   289,   290,   291,   292,
-     293,   294,   295,   296,   297,   298,   299,   300,   301,   302,
-     303,   304,   305,   306,   307,   308,   309,   310,   311,   312,
-     313,   314,   315,   316,   317,   318,   319,   320,   321,   322,
-     323,   324,   325,   326,   327,   328,   329,   330,   331,   332,
-     333,   334,   335,   336,   337,   338,   339,   340,   341,   342,
-     343,   344,   345,   346,   347,   348,   349,   350,   351,   352,
-     353,   354,   355,   356,   357,   358,    -1,    -1,    -1,    -1,
-      -1,    -1,   365,    -1,    -1,    -1,   369,   370,   371,    -1,
-      -1,   374,   375,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,   394,   395,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,   406,   407,   408,   409,   410,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,   429,   430,   431,   432,
-     433,   434,    -1,    -1,    -1,    -1,   439,   440,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-     463,   464,   465,   466,   467,   468,   469,   470,   471,   472,
-     473,   474,   475,    -1,    -1,   478,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   491,     4,
-       5,     6,     7,     8,     9,    10,    11,    12,    13,    14,
-      15,    16,    17,    18,    19,    20,    21,    22,    23,    24,
-      25,    26,    27,    28,    29,    30,    31,    32,    33,    34,
-      35,    36,    37,    38,    39,    40,    41,    42,    43,    44,
-      45,    46,    47,    48,    49,    50,    51,    52,    53,    54,
-      55,    56,    57,    58,    59,    60,    -1,    -1,    63,    64,
-      65,    66,    67,    68,    69,    70,    71,    72,    73,    74,
-      75,    76,    77,    78,    79,    80,    81,    82,    83,    84,
-      85,    86,    87,    88,    89,    90,    91,    92,    93,    94,
-      95,    96,    97,    98,    99,   100,   101,   102,   103,   104,
-     105,   106,   107,   108,   109,   110,   111,   112,   113,   114,
-     115,   116,   117,   118,   119,   120,   121,   122,   123,   124,
-     125,   126,   127,   128,   129,   130,   131,   132,   133,   134,
-     135,   136,   137,   138,   139,   140,   141,   142,   143,   144,
-     145,   146,   147,   148,   149,   150,   151,   152,   153,   154,
-     155,   156,   157,   158,   159,   160,   161,   162,   163,   164,
-     165,   166,   167,   168,   169,   170,   171,   172,   173,   174,
-     175,   176,   177,   178,   179,   180,   181,   182,   183,   184,
-     185,   186,   187,   188,   189,   190,   191,   192,   193,   194,
-     195,   196,   197,   198,   199,   200,   201,    -1,   203,    -1,
-     205,   206,   207,   208,   209,   210,   211,   212,   213,   214,
-     215,   216,   217,   218,   219,   220,   221,   222,   223,   224,
-     225,   226,   227,   228,   229,   230,   231,   232,   233,   234,
-     235,   236,   237,   238,   239,   240,   241,   242,   243,   244,
-     245,   246,   247,   248,   249,   250,   251,   252,   253,   254,
-     255,   256,   257,   258,   259,   260,   261,   262,   263,   264,
-     265,   266,   267,   268,   269,   270,   271,   272,   273,   274,
-     275,   276,   277,   278,   279,   280,   281,   282,   283,   284,
-     285,   286,   287,   288,   289,   290,   291,   292,   293,   294,
-     295,   296,   297,   298,   299,   300,   301,   302,   303,   304,
-     305,   306,   307,   308,   309,   310,   311,   312,   313,   314,
-     315,   316,   317,   318,   319,   320,   321,   322,   323,   324,
-     325,   326,   327,   328,   329,   330,   331,   332,   333,   334,
-     335,   336,   337,   338,   339,   340,   341,   342,   343,   344,
-     345,   346,   347,   348,   349,   350,   351,   352,   353,   354,
-     355,   356,   357,   358,    -1,    -1,    -1,    -1,    -1,    -1,
-     365,    -1,    -1,    -1,   369,   370,   371,    -1,    -1,    -1,
+     371,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,   434,
-      -1,    -1,    -1,    -1,   439,   440,    -1,    -1,    -1,    -1,
+      -1,    -1,    -1,   434,    -1,    -1,    -1,    -1,   439,   440,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
       -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,    -1,
-      -1,    -1,    -1,   478
+      -1,    -1,    -1,    -1,    -1,    -1,    -1,   478
 };
 
 /* YYSTOS[STATE-NUM] -- The symbol kind of the accessing symbol of
@@ -4946,65 +4954,66 @@ static const yytype_int16 yystos[] =
      496,   497,   498,   499,   500,   501,   502,   503,   504,   505,
      506,   507,   508,   509,   510,   511,   512,   513,   514,   515,
      547,   548,   551,   552,   553,   554,   558,   559,   560,   561,
-     562,   563,   566,   567,   568,   569,   570,   572,   579,   580,
-     581,   626,   627,   628,   630,   637,   641,   642,   648,   651,
-     395,   395,   395,   395,   395,   395,   395,   395,   397,   580,
-     399,   433,   395,   395,   405,   433,   405,   629,   396,   402,
-     555,   556,   557,   567,   572,   402,   405,   433,   405,   433,
-     550,   568,   572,     3,   410,   413,   494,   495,   496,   573,
-     574,   576,   577,     0,   627,   552,   560,   567,   405,   551,
-     433,   633,   634,   652,   653,   430,   433,   633,   430,   633,
-     430,   633,   430,   633,   430,   633,   633,   652,   430,   633,
-     427,   428,   433,   631,   632,   572,   583,   399,   433,   457,
-     564,   565,   433,   571,   397,   405,   575,   399,   605,   630,
-     401,   556,   555,   557,   433,   433,   395,   404,   575,   399,
-     402,   405,   374,   375,   394,   395,   406,   407,   408,   409,
-     410,   429,   430,   431,   432,   433,   463,   464,   465,   466,
-     467,   468,   469,   470,   471,   472,   473,   474,   475,   517,
-     518,   519,   521,   522,   523,   524,   525,   526,   527,   528,
-     529,   570,   572,   578,   574,   575,   396,   433,   405,   404,
-     402,   396,   402,   396,   402,   404,   402,   402,   402,   396,
-     402,   402,   402,   402,   402,   402,   402,   396,   402,   396,
-     402,   395,   398,   402,   405,   567,   572,   584,   585,   586,
-     589,   582,   404,   396,   402,   396,   402,   398,   528,   530,
-     531,   532,   533,   534,   535,   536,   537,   538,   539,   540,
-     541,   572,   397,   405,   399,   400,   405,   441,   442,   443,
-     444,   446,   447,   448,   449,   450,   451,   452,   453,   454,
-     455,   477,   528,   541,   543,   545,   547,   551,   570,   572,
-     594,   595,   596,   597,   598,   606,   607,   608,   609,   612,
-     613,   616,   617,   618,   625,   630,   401,   404,   575,   404,
-     575,   399,   543,   592,   404,   549,   433,   528,   528,   545,
-     579,   528,   374,   375,   380,   397,   401,   396,   396,   402,
-     440,   543,   395,   528,   402,   414,   630,   394,   397,   430,
-     634,   652,   433,   653,   394,   429,   430,   431,   432,   638,
-     639,   430,   541,   546,   640,   430,   429,   430,   431,   432,
-     643,   644,   430,   429,   430,   431,   432,   517,   645,   646,
-     430,   394,   647,   430,   652,   433,   546,   579,   649,   650,
-     430,   546,   398,   632,   399,   572,   433,   590,   591,   400,
-     585,   590,   584,   543,   565,   433,   410,   411,   412,   407,
-     409,   372,   373,   376,   377,   413,   414,   378,   379,   417,
-     416,   415,   381,   383,   382,   418,   398,   398,   541,   400,
-     599,   395,   405,   405,   620,   395,   395,   405,   405,   545,
-     395,   545,   403,   405,   405,   405,   405,   384,   385,   386,
-     387,   388,   389,   390,   391,   392,   393,   404,   544,   402,
-     405,   400,   595,   609,   613,   618,   401,   592,   592,   404,
-     400,   592,   593,   592,   584,   396,   396,   433,   520,   545,
-     433,   543,   528,   394,   430,   635,   636,   396,   404,   396,
-     402,   396,   402,   396,   402,   402,   396,   402,   396,   402,
-     396,   402,   402,   396,   402,   402,   396,   402,   396,   402,
-     396,   396,   587,   590,   575,   402,   405,   405,   400,   528,
-     528,   528,   530,   530,   531,   531,   532,   532,   532,   532,
-     533,   533,   534,   535,   536,   537,   538,   539,   542,   398,
-     606,   619,   595,   621,   545,   405,   545,   403,   543,   543,
-     592,   400,   402,   400,   528,   398,   398,   402,   398,   402,
-     639,   638,   546,   640,   644,   643,   646,   645,   394,   647,
-     649,   650,   567,   588,   589,   405,   591,   545,   600,   545,
-     560,   611,   441,   594,   607,   622,   396,   396,   400,   592,
-     394,   430,   396,   396,   396,   396,   396,   396,   400,   589,
-     403,   400,   433,   396,   395,   611,   623,   624,   602,   603,
-     604,   610,   614,   543,   404,   596,   601,   605,   545,   405,
-     396,   445,   598,   596,   399,   592,   396,   545,   601,   602,
-     606,   615,   405,   400
+     562,   563,   566,   567,   568,   569,   570,   572,   574,   581,
+     582,   583,   628,   629,   630,   632,   639,   643,   644,   650,
+     653,   395,   395,   395,   395,   395,   395,   395,   395,   397,
+     582,   399,   433,   395,   395,   405,   433,   405,   631,   396,
+     402,   555,   556,   557,   567,   572,   573,   402,   405,     3,
+     433,   494,   495,   496,   575,   576,   405,   433,   550,   568,
+     572,   433,   410,   413,   578,   579,     0,   629,   552,   560,
+     567,   405,   551,   433,   635,   636,   654,   655,   430,   433,
+     635,   430,   635,   430,   635,   430,   635,   430,   635,   635,
+     654,   430,   635,   427,   428,   433,   633,   634,   572,   585,
+     399,   433,   457,   564,   565,   433,   571,   397,   405,   577,
+     399,   607,   632,   401,   556,   555,   557,   433,   575,   433,
+     433,   395,   404,   577,   576,   399,   402,   405,   577,   374,
+     375,   394,   395,   406,   407,   408,   409,   410,   429,   430,
+     431,   432,   433,   463,   464,   465,   466,   467,   468,   469,
+     470,   471,   472,   473,   474,   475,   517,   518,   519,   521,
+     522,   523,   524,   525,   526,   527,   528,   529,   570,   572,
+     580,   577,   396,   433,   405,   404,   402,   396,   402,   396,
+     402,   404,   402,   402,   402,   396,   402,   402,   402,   402,
+     402,   402,   402,   396,   402,   396,   402,   395,   398,   402,
+     405,   567,   572,   586,   587,   588,   591,   584,   404,   396,
+     402,   396,   402,   398,   528,   530,   531,   532,   533,   534,
+     535,   536,   537,   538,   539,   540,   541,   572,   397,   405,
+     399,   400,   405,   441,   442,   443,   444,   446,   447,   448,
+     449,   450,   451,   452,   453,   454,   455,   477,   528,   541,
+     543,   545,   547,   551,   570,   572,   596,   597,   598,   599,
+     600,   608,   609,   610,   611,   614,   615,   618,   619,   620,
+     627,   632,   401,   404,   577,   577,   404,   577,   399,   543,
+     594,   404,   549,   433,   528,   528,   545,   581,   528,   374,
+     375,   380,   397,   401,   396,   396,   402,   440,   543,   395,
+     528,   402,   414,   632,   394,   397,   430,   636,   654,   433,
+     655,   394,   429,   430,   431,   432,   640,   641,   430,   541,
+     546,   642,   430,   429,   430,   431,   432,   645,   646,   430,
+     429,   430,   431,   432,   517,   647,   648,   430,   394,   649,
+     430,   654,   433,   546,   581,   651,   652,   430,   546,   398,
+     634,   399,   572,   433,   592,   593,   400,   587,   592,   586,
+     543,   565,   433,   410,   411,   412,   407,   409,   372,   373,
+     376,   377,   413,   414,   378,   379,   417,   416,   415,   381,
+     383,   382,   418,   398,   398,   541,   400,   601,   395,   405,
+     405,   622,   395,   395,   405,   405,   545,   395,   545,   403,
+     405,   405,   405,   405,   384,   385,   386,   387,   388,   389,
+     390,   391,   392,   393,   404,   544,   402,   405,   400,   597,
+     611,   615,   620,   401,   594,   594,   404,   400,   594,   595,
+     594,   586,   396,   396,   433,   520,   545,   433,   543,   528,
+     394,   430,   637,   638,   396,   404,   396,   402,   396,   402,
+     396,   402,   402,   396,   402,   396,   402,   396,   402,   402,
+     396,   402,   402,   396,   402,   396,   402,   396,   396,   589,
+     592,   577,   402,   405,   405,   400,   528,   528,   528,   530,
+     530,   531,   531,   532,   532,   532,   532,   533,   533,   534,
+     535,   536,   537,   538,   539,   542,   398,   608,   621,   597,
+     623,   545,   405,   545,   403,   543,   543,   594,   400,   402,
+     400,   528,   398,   398,   402,   398,   402,   641,   640,   546,
+     642,   646,   645,   648,   647,   394,   649,   651,   652,   567,
+     590,   591,   405,   593,   545,   602,   545,   560,   613,   441,
+     596,   609,   624,   396,   396,   400,   594,   394,   430,   396,
+     396,   396,   396,   396,   396,   400,   591,   403,   400,   433,
+     396,   395,   613,   625,   626,   604,   605,   606,   612,   616,
+     543,   404,   598,   603,   607,   545,   405,   396,   445,   600,
+     598,   399,   594,   396,   545,   603,   604,   608,   617,   405,
+     400
 };
 
 /* YYR1[RULE-NUM] -- Symbol kind of the left-hand side of rule RULE-NUM.  */
@@ -5022,71 +5031,72 @@ static const yytype_int16 yyr1[] =
      544,   544,   544,   544,   544,   544,   544,   544,   544,   545,
      545,   546,   547,   547,   547,   547,   547,   547,   547,   547,
      547,   547,   549,   548,   550,   550,   551,   551,   551,   551,
-     552,   552,   553,   553,   553,   554,   555,   555,   555,   556,
-     556,   556,   556,   557,   558,   558,   558,   558,   558,   559,
-     559,   559,   559,   559,   560,   560,   561,   562,   562,   562,
-     562,   562,   562,   562,   562,   562,   562,   563,   564,   564,
-     565,   565,   565,   566,   567,   567,   568,   568,   568,   568,
-     568,   568,   568,   568,   568,   568,   568,   569,   569,   569,
+     552,   552,   553,   553,   553,   554,   555,   555,   555,   555,
+     555,   556,   556,   556,   556,   557,   558,   558,   558,   558,
+     558,   559,   559,   559,   559,   559,   559,   559,   560,   560,
+     561,   562,   562,   562,   562,   562,   562,   562,   562,   562,
+     562,   563,   564,   564,   565,   565,   565,   566,   567,   567,
+     568,   568,   568,   568,   568,   568,   568,   568,   568,   568,
+     568,   569,   569,   569,   569,   569,   569,   569,   569,   569,
      569,   569,   569,   569,   569,   569,   569,   569,   569,   569,
      569,   569,   569,   569,   569,   569,   569,   569,   569,   569,
      569,   569,   569,   569,   569,   569,   569,   569,   569,   569,
-     569,   569,   569,   569,   569,   569,   569,   569,   569,   570,
-     571,   571,   572,   572,   572,   573,   573,   574,   574,   574,
-     574,   575,   575,   575,   575,   576,   576,   577,   578,   578,
-     578,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   579,   579,   579,   579,   579,   579,   579,   579,   579,
-     579,   580,   580,   580,   582,   581,   583,   581,   584,   584,
-     585,   585,   587,   586,   588,   588,   589,   589,   590,   590,
-     591,   591,   592,   592,   592,   592,   593,   593,   594,   595,
-     595,   596,   596,   596,   596,   596,   596,   596,   596,   597,
-     598,   599,   600,   598,   601,   601,   603,   602,   604,   602,
-     605,   605,   606,   606,   607,   607,   608,   608,   609,   610,
-     610,   611,   611,   612,   612,   614,   613,   615,   615,   616,
-     616,   617,   617,   619,   618,   620,   618,   621,   618,   622,
-     622,   623,   623,   624,   624,   625,   625,   625,   625,   625,
-     625,   625,   625,   626,   626,   627,   627,   627,   629,   628,
-     630,   631,   631,   632,   632,   632,   632,   633,   633,   634,
-     634,   635,   635,   636,   636,   637,   637,   637,   637,   637,
-     637,   638,   638,   639,   639,   639,   639,   639,   640,   640,
-     641,   641,   642,   642,   642,   642,   642,   642,   642,   642,
-     643,   643,   644,   644,   644,   644,   645,   645,   646,   646,
-     646,   646,   646,   647,   647,   648,   648,   648,   648,   649,
-     649,   650,   650,   651,   651,   652,   652,   653,   653
+     569,   569,   569,   570,   571,   571,   572,   572,   573,   574,
+     575,   575,   576,   576,   576,   576,   577,   577,   577,   577,
+     578,   578,   579,   580,   580,   580,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   581,   581,   581,   581,
+     581,   581,   581,   581,   581,   581,   582,   582,   582,   584,
+     583,   585,   583,   586,   586,   587,   587,   589,   588,   590,
+     590,   591,   591,   592,   592,   593,   593,   594,   594,   594,
+     594,   595,   595,   596,   597,   597,   598,   598,   598,   598,
+     598,   598,   598,   598,   599,   600,   601,   602,   600,   603,
+     603,   605,   604,   606,   604,   607,   607,   608,   608,   609,
+     609,   610,   610,   611,   612,   612,   613,   613,   614,   614,
+     616,   615,   617,   617,   618,   618,   619,   619,   621,   620,
+     622,   620,   623,   620,   624,   624,   625,   625,   626,   626,
+     627,   627,   627,   627,   627,   627,   627,   627,   628,   628,
+     629,   629,   629,   631,   630,   632,   633,   633,   634,   634,
+     634,   634,   635,   635,   636,   636,   637,   637,   638,   638,
+     639,   639,   639,   639,   639,   639,   640,   640,   641,   641,
+     641,   641,   641,   642,   642,   643,   643,   644,   644,   644,
+     644,   644,   644,   644,   644,   645,   645,   646,   646,   646,
+     646,   647,   647,   648,   648,   648,   648,   648,   649,   649,
+     650,   650,   650,   650,   651,   651,   652,   652,   653,   653,
+     654,   654,   655,   655
 };
 
 /* YYR2[RULE-NUM] -- Number of symbols on the right-hand side of rule RULE-NUM.  */
@@ -5105,23 +5115,18 @@ static const yytype_int8 yyr2[] =
        3,     1,     2,     3,     2,     2,     4,     2,     3,     4,
        2,     3,     0,     6,     1,     3,     2,     3,     3,     4,
        1,     1,     2,     3,     5,     3,     2,     3,     4,     2,
-       1,     2,     1,     1,     1,     3,     4,     6,     5,     1,
-       2,     3,     5,     4,     1,     2,     1,     1,     1,     1,
-       1,     1,     1,     1,     1,     1,     1,     4,     1,     3,
-       1,     3,     1,     1,     1,     2,     1,     1,     1,     1,
+       3,     2,     1,     2,     1,     1,     1,     3,     4,     6,
+       5,     1,     2,     3,     5,     4,     2,     3,     1,     2,
        1,     1,     1,     1,     1,     1,     1,     1,     1,     1,
-       1,     1,     1,     1,     1,     1,     1,     1,     1,     1,
-       1,     1,     1,     1,     1,     1,     1,     1,     1,     1,
-       1,     1,     1,     1,     1,     1,     1,     1,     1,     1,
-       1,     1,     1,     1,     1,     1,     1,     4,     1,     1,
-       1,     3,     2,     3,     2,     1,     2,     1,     1,     1,
-       1,     2,     3,     3,     4,     1,     0,     3,     1,     1,
-       3,     1,     2,     1,     1,     1,     1,     1,     1,     1,
+       1,     4,     1,     3,     1,     3,     1,     1,     1,     2,
        1,     1,     1,     1,     1,     1,     1,     1,     1,     1,
        1,     1,     1,     1,     1,     1,     1,     1,     1,     1,
        1,     1,     1,     1,     1,     1,     1,     1,     1,     1,
        1,     1,     1,     1,     1,     1,     1,     1,     1,     1,
        1,     1,     1,     1,     1,     1,     1,     1,     1,     1,
+       1,     4,     1,     1,     1,     3,     2,     3,     2,     2,
+       1,     2,     1,     1,     1,     1,     2,     3,     3,     4,
+       1,     0,     3,     1,     1,     3,     1,     2,     1,     1,
        1,     1,     1,     1,     1,     1,     1,     1,     1,     1,
        1,     1,     1,     1,     1,     1,     1,     1,     1,     1,
        1,     1,     1,     1,     1,     1,     1,     1,     1,     1,
@@ -5152,23 +5157,29 @@ static const yytype_int8 yyr2[] =
        1,     1,     1,     1,     1,     1,     1,     1,     1,     1,
        1,     1,     1,     1,     1,     1,     1,     1,     1,     1,
        1,     1,     1,     1,     1,     1,     1,     1,     1,     1,
-       1,     1,     1,     1,     0,     6,     0,     5,     1,     2,
-       1,     3,     0,     5,     1,     2,     3,     4,     1,     3,
-       1,     2,     1,     3,     4,     2,     1,     3,     1,     1,
-       1,     1,     1,     1,     1,     1,     1,     1,     1,     2,
-       2,     0,     0,     5,     1,     1,     0,     2,     0,     2,
-       2,     3,     1,     2,     1,     2,     1,     2,     5,     3,
-       1,     1,     4,     1,     2,     0,     8,     0,     1,     3,
-       2,     1,     2,     0,     6,     0,     8,     0,     7,     1,
-       1,     1,     0,     2,     3,     2,     2,     2,     3,     2,
-       2,     2,     2,     1,     2,     1,     1,     1,     0,     3,
-       5,     1,     3,     1,     4,     1,     1,     1,     3,     5,
-       5,     1,     3,     1,     3,     4,     6,     6,     8,     6,
-       8,     1,     3,     1,     1,     1,     1,     1,     1,     3,
-       4,     6,     4,     6,     6,     8,     6,     8,     6,     8,
-       1,     3,     1,     1,     1,     1,     1,     3,     1,     1,
-       1,     1,     1,     1,     3,     6,     8,     4,     6,     1,
-       3,     1,     1,     4,     6,     1,     3,     3,     3
+       1,     1,     1,     1,     1,     1,     1,     1,     1,     1,
+       1,     1,     1,     1,     1,     1,     1,     1,     1,     1,
+       1,     1,     1,     1,     1,     1,     1,     1,     1,     1,
+       1,     1,     1,     1,     1,     1,     1,     1,     1,     1,
+       1,     1,     1,     1,     1,     1,     1,     1,     1,     1,
+       1,     1,     1,     1,     1,     1,     1,     1,     1,     0,
+       6,     0,     5,     1,     2,     1,     3,     0,     5,     1,
+       2,     3,     4,     1,     3,     1,     2,     1,     3,     4,
+       2,     1,     3,     1,     1,     1,     1,     1,     1,     1,
+       1,     1,     1,     1,     2,     2,     0,     0,     5,     1,
+       1,     0,     2,     0,     2,     2,     3,     1,     2,     1,
+       2,     1,     2,     5,     3,     1,     1,     4,     1,     2,
+       0,     8,     0,     1,     3,     2,     1,     2,     0,     6,
+       0,     8,     0,     7,     1,     1,     1,     0,     2,     3,
+       2,     2,     2,     3,     2,     2,     2,     2,     1,     2,
+       1,     1,     1,     0,     3,     5,     1,     3,     1,     4,
+       1,     1,     1,     3,     5,     5,     1,     3,     1,     3,
+       4,     6,     6,     8,     6,     8,     1,     3,     1,     1,
+       1,     1,     1,     1,     3,     4,     6,     4,     6,     6,
+       8,     6,     8,     6,     8,     1,     3,     1,     1,     1,
+       1,     1,     3,     1,     1,     1,     1,     1,     1,     3,
+       6,     8,     4,     6,     1,     3,     1,     1,     4,     6,
+       1,     3,     3,     3
 };
 
 
@@ -5914,7 +5925,7 @@ yyreduce:
                  {
         (yyval.interm.intermTypedNode) = parseContext.handleVariable((yyvsp[0].lex).loc, (yyvsp[0].lex).symbol, (yyvsp[0].lex).string);
     }
-#line 5918 "glslang_tab.cpp"
+#line 5929 "glslang_tab.cpp"
     break;
 
   case 3: /* primary_expression: variable_identifier  */
@@ -5922,7 +5933,7 @@ yyreduce:
                           {
         (yyval.interm.intermTypedNode) = (yyvsp[0].interm.intermTypedNode);
     }
-#line 5926 "glslang_tab.cpp"
+#line 5937 "glslang_tab.cpp"
     break;
 
   case 4: /* primary_expression: LEFT_PAREN expression RIGHT_PAREN  */
@@ -5932,7 +5943,7 @@ yyreduce:
         if ((yyval.interm.intermTypedNode)->getAsConstantUnion() && parseContext.isEsProfile())
             (yyval.interm.intermTypedNode)->getAsConstantUnion()->setExpression();
     }
-#line 5936 "glslang_tab.cpp"
+#line 5947 "glslang_tab.cpp"
     break;
 
   case 5: /* primary_expression: FLOATCONSTANT  */
@@ -5940,7 +5951,7 @@ yyreduce:
                     {
         (yyval.interm.intermTypedNode) = parseContext.intermediate.addConstantUnion((yyvsp[0].lex).d, EbtFloat, (yyvsp[0].lex).loc, true);
     }
-#line 5944 "glslang_tab.cpp"
+#line 5955 "glslang_tab.cpp"
     break;
 
   case 6: /* primary_expression: INTCONSTANT  */
@@ -5948,7 +5959,7 @@ yyreduce:
                   {
         (yyval.interm.intermTypedNode) = parseContext.intermediate.addConstantUnion((yyvsp[0].lex).i, (yyvsp[0].lex).loc, true);
     }
-#line 5952 "glslang_tab.cpp"
+#line 5963 "glslang_tab.cpp"
     break;
 
   case 7: /* primary_expression: UINTCONSTANT  */
@@ -5957,7 +5968,7 @@ yyreduce:
         parseContext.fullIntegerCheck((yyvsp[0].lex).loc, "unsigned literal");
         (yyval.interm.intermTypedNode) = parseContext.intermediate.addConstantUnion((yyvsp[0].lex).u, (yyvsp[0].lex).loc, true);
     }
-#line 5961 "glslang_tab.cpp"
+#line 5972 "glslang_tab.cpp"
     break;
 
   case 8: /* primary_expression: BOOLCONSTANT  */
@@ -5965,7 +5976,7 @@ yyreduce:
                    {
         (yyval.interm.intermTypedNode) = parseContext.intermediate.addConstantUnion((yyvsp[0].lex).b, (yyvsp[0].lex).loc, true);
     }
-#line 5969 "glslang_tab.cpp"
+#line 5980 "glslang_tab.cpp"
     break;
 
   case 9: /* primary_expression: STRING_LITERAL  */
@@ -5973,7 +5984,7 @@ yyreduce:
                      {
         (yyval.interm.intermTypedNode) = parseContext.intermediate.addConstantUnion((yyvsp[0].lex).string, (yyvsp[0].lex).loc, true);
     }
-#line 5977 "glslang_tab.cpp"
+#line 5988 "glslang_tab.cpp"
     break;
 
   case 10: /* primary_expression: INT32CONSTANT  */
@@ -5982,7 +5993,7 @@ yyreduce:
         parseContext.explicitInt32Check((yyvsp[0].lex).loc, "32-bit signed literal");
         (yyval.interm.intermTypedNode) = parseContext.intermediate.addConstantUnion((yyvsp[0].lex).i, (yyvsp[0].lex).loc, true);
     }
-#line 5986 "glslang_tab.cpp"
+#line 5997 "glslang_tab.cpp"
     break;
 
   case 11: /* primary_expression: UINT32CONSTANT  */
@@ -5991,7 +6002,7 @@ yyreduce:
         parseContext.explicitInt32Check((yyvsp[0].lex).loc, "32-bit signed literal");
         (yyval.interm.intermTypedNode) = parseContext.intermediate.addConstantUnion((yyvsp[0].lex).u, (yyvsp[0].lex).loc, true);
     }
-#line 5995 "glslang_tab.cpp"
+#line 6006 "glslang_tab.cpp"
     break;
 
   case 12: /* primary_expression: INT64CONSTANT  */
@@ -6000,7 +6011,7 @@ yyreduce:
         parseContext.int64Check((yyvsp[0].lex).loc, "64-bit integer literal");
         (yyval.interm.intermTypedNode) = parseContext.intermediate.addConstantUnion((yyvsp[0].lex).i64, (yyvsp[0].lex).loc, true);
     }
-#line 6004 "glslang_tab.cpp"
+#line 6015 "glslang_tab.cpp"
     break;
 
   case 13: /* primary_expression: UINT64CONSTANT  */
@@ -6009,7 +6020,7 @@ yyreduce:
         parseContext.int64Check((yyvsp[0].lex).loc, "64-bit unsigned integer literal");
         (yyval.interm.intermTypedNode) = parseContext.intermediate.addConstantUnion((yyvsp[0].lex).u64, (yyvsp[0].lex).loc, true);
     }
-#line 6013 "glslang_tab.cpp"
+#line 6024 "glslang_tab.cpp"
     break;
 
   case 14: /* primary_expression: INT16CONSTANT  */
@@ -6018,7 +6029,7 @@ yyreduce:
         parseContext.explicitInt16Check((yyvsp[0].lex).loc, "16-bit integer literal");
         (yyval.interm.intermTypedNode) = parseContext.intermediate.addConstantUnion((short)(yyvsp[0].lex).i, (yyvsp[0].lex).loc, true);
     }
-#line 6022 "glslang_tab.cpp"
+#line 6033 "glslang_tab.cpp"
     break;
 
   case 15: /* primary_expression: UINT16CONSTANT  */
@@ -6027,7 +6038,7 @@ yyreduce:
         parseContext.explicitInt16Check((yyvsp[0].lex).loc, "16-bit unsigned integer literal");
         (yyval.interm.intermTypedNode) = parseContext.intermediate.addConstantUnion((unsigned short)(yyvsp[0].lex).u, (yyvsp[0].lex).loc, true);
     }
-#line 6031 "glslang_tab.cpp"
+#line 6042 "glslang_tab.cpp"
     break;
 
   case 16: /* primary_expression: DOUBLECONSTANT  */
@@ -6038,7 +6049,7 @@ yyreduce:
             parseContext.doubleCheck((yyvsp[0].lex).loc, "double literal");
         (yyval.interm.intermTypedNode) = parseContext.intermediate.addConstantUnion((yyvsp[0].lex).d, EbtDouble, (yyvsp[0].lex).loc, true);
     }
-#line 6042 "glslang_tab.cpp"
+#line 6053 "glslang_tab.cpp"
     break;
 
   case 17: /* primary_expression: FLOAT16CONSTANT  */
@@ -6047,7 +6058,7 @@ yyreduce:
         parseContext.float16Check((yyvsp[0].lex).loc, "half float literal");
         (yyval.interm.intermTypedNode) = parseContext.intermediate.addConstantUnion((yyvsp[0].lex).d, EbtFloat16, (yyvsp[0].lex).loc, true);
     }
-#line 6051 "glslang_tab.cpp"
+#line 6062 "glslang_tab.cpp"
     break;
 
   case 18: /* primary_expression: FLOATE2M1CONSTANT  */
@@ -6056,7 +6067,7 @@ yyreduce:
         parseContext.floate2m1ScalarVectorCheck((yyvsp[0].lex).loc, "fe2m1 literal");
         (yyval.interm.intermTypedNode) = parseContext.intermediate.addConstantUnion((yyvsp[0].lex).d, EbtFloatE2M1, (yyvsp[0].lex).loc, true);
     }
-#line 6060 "glslang_tab.cpp"
+#line 6071 "glslang_tab.cpp"
     break;
 
   case 19: /* primary_expression: FLOATE3M2CONSTANT  */
@@ -6065,7 +6076,7 @@ yyreduce:
         parseContext.floate3m2ScalarVectorCheck((yyvsp[0].lex).loc, "fe3m2 literal");
         (yyval.interm.intermTypedNode) = parseContext.intermediate.addConstantUnion((yyvsp[0].lex).d, EbtFloatE3M2, (yyvsp[0].lex).loc, true);
     }
-#line 6069 "glslang_tab.cpp"
+#line 6080 "glslang_tab.cpp"
     break;
 
   case 20: /* primary_expression: FLOATE2M3CONSTANT  */
@@ -6074,7 +6085,7 @@ yyreduce:
         parseContext.floate2m3ScalarVectorCheck((yyvsp[0].lex).loc, "fe2m3 literal");
         (yyval.interm.intermTypedNode) = parseContext.intermediate.addConstantUnion((yyvsp[0].lex).d, EbtFloatE2M3, (yyvsp[0].lex).loc, true);
     }
-#line 6078 "glslang_tab.cpp"
+#line 6089 "glslang_tab.cpp"
     break;
 
   case 21: /* primary_expression: FLOATUE8M0CONSTANT  */
@@ -6083,7 +6094,7 @@ yyreduce:
         parseContext.floatue8m0ScalarVectorCheck((yyvsp[0].lex).loc, "fue8m0 literal");
         (yyval.interm.intermTypedNode) = parseContext.intermediate.addConstantUnion((yyvsp[0].lex).d, EbtFloatUE8M0, (yyvsp[0].lex).loc, true);
     }
-#line 6087 "glslang_tab.cpp"
+#line 6098 "glslang_tab.cpp"
     break;
 
   case 22: /* primary_expression: FLOATMXINT8CONSTANT  */
@@ -6092,7 +6103,7 @@ yyreduce:
         parseContext.floatmxint8ScalarVectorCheck((yyvsp[0].lex).loc, "fmxint8 literal");
         (yyval.interm.intermTypedNode) = parseContext.intermediate.addConstantUnion((yyvsp[0].lex).d, EbtFloatMXINT8, (yyvsp[0].lex).loc, true);
     }
-#line 6096 "glslang_tab.cpp"
+#line 6107 "glslang_tab.cpp"
     break;
 
   case 23: /* postfix_expression: primary_expression  */
@@ -6100,7 +6111,7 @@ yyreduce:
                          {
         (yyval.interm.intermTypedNode) = (yyvsp[0].interm.intermTypedNode);
     }
-#line 6104 "glslang_tab.cpp"
+#line 6115 "glslang_tab.cpp"
     break;
 
   case 24: /* postfix_expression: postfix_expression LEFT_BRACKET integer_expression RIGHT_BRACKET  */
@@ -6108,7 +6119,7 @@ yyreduce:
                                                                        {
         (yyval.interm.intermTypedNode) = parseContext.handleBracketDereference((yyvsp[-2].lex).loc, (yyvsp[-3].interm.intermTypedNode), (yyvsp[-1].interm.intermTypedNode));
     }
-#line 6112 "glslang_tab.cpp"
+#line 6123 "glslang_tab.cpp"
     break;
 
   case 25: /* postfix_expression: function_call  */
@@ -6116,7 +6127,7 @@ yyreduce:
                     {
         (yyval.interm.intermTypedNode) = (yyvsp[0].interm.intermTypedNode);
     }
-#line 6120 "glslang_tab.cpp"
+#line 6131 "glslang_tab.cpp"
     break;
 
   case 26: /* postfix_expression: postfix_expression DOT IDENTIFIER  */
@@ -6124,7 +6135,7 @@ yyreduce:
                                         {
         (yyval.interm.intermTypedNode) = parseContext.handleDotDereference((yyvsp[0].lex).loc, (yyvsp[-2].interm.intermTypedNode), *(yyvsp[0].lex).string);
     }
-#line 6128 "glslang_tab.cpp"
+#line 6139 "glslang_tab.cpp"
     break;
 
   case 27: /* postfix_expression: postfix_expression ARROW IDENTIFIER  */
@@ -6132,7 +6143,7 @@ yyreduce:
                                           {
         (yyval.interm.intermTypedNode) = parseContext.handleDotDereference((yyvsp[0].lex).loc, parseContext.handlePointerDeref((yyvsp[-1].lex).loc, (yyvsp[-2].interm.intermTypedNode)), *(yyvsp[0].lex).string);
     }
-#line 6136 "glslang_tab.cpp"
+#line 6147 "glslang_tab.cpp"
     break;
 
   case 28: /* postfix_expression: postfix_expression INC_OP  */
@@ -6142,7 +6153,7 @@ yyreduce:
         parseContext.lValueErrorCheck((yyvsp[0].lex).loc, "++", (yyvsp[-1].interm.intermTypedNode));
         (yyval.interm.intermTypedNode) = parseContext.handleUnaryMath((yyvsp[0].lex).loc, "++", EOpPostIncrement, (yyvsp[-1].interm.intermTypedNode));
     }
-#line 6146 "glslang_tab.cpp"
+#line 6157 "glslang_tab.cpp"
     break;
 
   case 29: /* postfix_expression: postfix_expression DEC_OP  */
@@ -6152,7 +6163,7 @@ yyreduce:
         parseContext.lValueErrorCheck((yyvsp[0].lex).loc, "--", (yyvsp[-1].interm.intermTypedNode));
         (yyval.interm.intermTypedNode) = parseContext.handleUnaryMath((yyvsp[0].lex).loc, "--", EOpPostDecrement, (yyvsp[-1].interm.intermTypedNode));
     }
-#line 6156 "glslang_tab.cpp"
+#line 6167 "glslang_tab.cpp"
     break;
 
   case 30: /* integer_expression: expression  */
@@ -6161,7 +6172,7 @@ yyreduce:
         parseContext.arrayIndexCheck((yyvsp[0].interm.intermTypedNode), "[]");
         (yyval.interm.intermTypedNode) = (yyvsp[0].interm.intermTypedNode);
     }
-#line 6165 "glslang_tab.cpp"
+#line 6176 "glslang_tab.cpp"
     break;
 
   case 31: /* function_call: function_call_or_method  */
@@ -6170,7 +6181,7 @@ yyreduce:
         (yyval.interm.intermTypedNode) = parseContext.handleFunctionCall((yyvsp[0].interm).loc, (yyvsp[0].interm).function, (yyvsp[0].interm).intermNode);
         delete (yyvsp[0].interm).function;
     }
-#line 6174 "glslang_tab.cpp"
+#line 6185 "glslang_tab.cpp"
     break;
 
   case 32: /* function_call_or_method: function_call_generic  */
@@ -6178,7 +6189,7 @@ yyreduce:
                             {
         (yyval.interm) = (yyvsp[0].interm);
     }
-#line 6182 "glslang_tab.cpp"
+#line 6193 "glslang_tab.cpp"
     break;
 
   case 33: /* function_call_generic: function_call_header_with_parameters RIGHT_PAREN  */
@@ -6187,7 +6198,7 @@ yyreduce:
         (yyval.interm) = (yyvsp[-1].interm);
         (yyval.interm).loc = (yyvsp[0].lex).loc;
     }
-#line 6191 "glslang_tab.cpp"
+#line 6202 "glslang_tab.cpp"
     break;
 
   case 34: /* function_call_generic: function_call_header_no_parameters RIGHT_PAREN  */
@@ -6196,7 +6207,7 @@ yyreduce:
         (yyval.interm) = (yyvsp[-1].interm);
         (yyval.interm).loc = (yyvsp[0].lex).loc;
     }
-#line 6200 "glslang_tab.cpp"
+#line 6211 "glslang_tab.cpp"
     break;
 
   case 35: /* function_call_header_no_parameters: function_call_header VOID  */
@@ -6204,7 +6215,7 @@ yyreduce:
                                 {
         (yyval.interm) = (yyvsp[-1].interm);
     }
-#line 6208 "glslang_tab.cpp"
+#line 6219 "glslang_tab.cpp"
     break;
 
   case 36: /* function_call_header_no_parameters: function_call_header  */
@@ -6212,7 +6223,7 @@ yyreduce:
                            {
         (yyval.interm) = (yyvsp[0].interm);
     }
-#line 6216 "glslang_tab.cpp"
+#line 6227 "glslang_tab.cpp"
     break;
 
   case 37: /* function_call_header_with_parameters: function_call_header assignment_expression  */
@@ -6235,7 +6246,7 @@ yyreduce:
             (yyval.interm).intermNode = (yyvsp[0].interm.intermTypedNode);
         }
     }
-#line 6239 "glslang_tab.cpp"
+#line 6250 "glslang_tab.cpp"
     break;
 
   case 38: /* function_call_header_with_parameters: function_call_header_with_parameters COMMA assignment_expression  */
@@ -6262,7 +6273,7 @@ yyreduce:
             (yyval.interm).intermNode = parseContext.intermediate.growAggregate((yyvsp[-2].interm).intermNode, (yyvsp[0].interm.intermTypedNode), (yyvsp[-1].lex).loc);
         }
     }
-#line 6266 "glslang_tab.cpp"
+#line 6277 "glslang_tab.cpp"
     break;
 
   case 39: /* function_call_header: function_identifier LEFT_PAREN  */
@@ -6270,7 +6281,7 @@ yyreduce:
                                      {
         (yyval.interm) = (yyvsp[-1].interm);
     }
-#line 6274 "glslang_tab.cpp"
+#line 6285 "glslang_tab.cpp"
     break;
 
   case 40: /* function_identifier: type_specifier  */
@@ -6280,7 +6291,7 @@ yyreduce:
         (yyval.interm).intermNode = 0;
         (yyval.interm).function = parseContext.handleConstructorCall((yyvsp[0].interm.type).loc, (yyvsp[0].interm.type));
     }
-#line 6284 "glslang_tab.cpp"
+#line 6295 "glslang_tab.cpp"
     break;
 
   case 41: /* function_identifier: postfix_expression  */
@@ -6312,7 +6323,7 @@ yyreduce:
             (yyval.interm).function = new TFunction(empty, TType(EbtVoid), EOpNull);
         }
     }
-#line 6316 "glslang_tab.cpp"
+#line 6327 "glslang_tab.cpp"
     break;
 
   case 42: /* function_identifier: non_uniform_qualifier  */
@@ -6322,7 +6333,7 @@ yyreduce:
         (yyval.interm).intermNode = 0;
         (yyval.interm).function = parseContext.handleConstructorCall((yyvsp[0].interm.type).loc, (yyvsp[0].interm.type));
     }
-#line 6326 "glslang_tab.cpp"
+#line 6337 "glslang_tab.cpp"
     break;
 
   case 43: /* unary_expression: postfix_expression  */
@@ -6333,7 +6344,7 @@ yyreduce:
         if (TIntermMethod* method = (yyvsp[0].interm.intermTypedNode)->getAsMethodNode())
             parseContext.error((yyvsp[0].interm.intermTypedNode)->getLoc(), "incomplete method syntax", method->getMethodName().c_str(), "");
     }
-#line 6337 "glslang_tab.cpp"
+#line 6348 "glslang_tab.cpp"
     break;
 
   case 44: /* unary_expression: INC_OP unary_expression  */
@@ -6342,7 +6353,7 @@ yyreduce:
         parseContext.lValueErrorCheck((yyvsp[-1].lex).loc, "++", (yyvsp[0].interm.intermTypedNode));
         (yyval.interm.intermTypedNode) = parseContext.handleUnaryMath((yyvsp[-1].lex).loc, "++", EOpPreIncrement, (yyvsp[0].interm.intermTypedNode));
     }
-#line 6346 "glslang_tab.cpp"
+#line 6357 "glslang_tab.cpp"
     break;
 
   case 45: /* unary_expression: DEC_OP unary_expression  */
@@ -6351,7 +6362,7 @@ yyreduce:
         parseContext.lValueErrorCheck((yyvsp[-1].lex).loc, "--", (yyvsp[0].interm.intermTypedNode));
         (yyval.interm.intermTypedNode) = parseContext.handleUnaryMath((yyvsp[-1].lex).loc, "--", EOpPreDecrement, (yyvsp[0].interm.intermTypedNode));
     }
-#line 6355 "glslang_tab.cpp"
+#line 6366 "glslang_tab.cpp"
     break;
 
   case 46: /* unary_expression: unary_operator unary_expression  */
@@ -6372,7 +6383,7 @@ yyreduce:
                 (yyval.interm.intermTypedNode)->getAsConstantUnion()->setExpression();
         }
     }
-#line 6376 "glslang_tab.cpp"
+#line 6387 "glslang_tab.cpp"
     break;
 
   case 47: /* unary_expression: LEFT_PAREN type_specifier_nonarray RIGHT_PAREN unary_expression  */
@@ -6380,7 +6391,7 @@ yyreduce:
                                                                       {
         (yyval.interm.intermTypedNode) = parseContext.handleTypeCast((yyvsp[-3].lex).loc, new TType((yyvsp[-2].interm.type)), (yyvsp[0].interm.intermTypedNode));
     }
-#line 6384 "glslang_tab.cpp"
+#line 6395 "glslang_tab.cpp"
     break;
 
   case 48: /* unary_expression: STAR unary_expression  */
@@ -6388,38 +6399,38 @@ yyreduce:
                             {
         (yyval.interm.intermTypedNode) = parseContext.handlePointerDeref((yyvsp[-1].lex).loc, (yyvsp[0].interm.intermTypedNode));
     }
-#line 6392 "glslang_tab.cpp"
+#line 6403 "glslang_tab.cpp"
     break;
 
   case 49: /* unary_operator: PLUS  */
 #line 658 "glslang.y"
             { (yyval.interm).loc = (yyvsp[0].lex).loc; (yyval.interm).op = EOpNull; }
-#line 6398 "glslang_tab.cpp"
+#line 6409 "glslang_tab.cpp"
     break;
 
   case 50: /* unary_operator: DASH  */
 #line 659 "glslang.y"
             { (yyval.interm).loc = (yyvsp[0].lex).loc; (yyval.interm).op = EOpNegative; }
-#line 6404 "glslang_tab.cpp"
+#line 6415 "glslang_tab.cpp"
     break;
 
   case 51: /* unary_operator: BANG  */
 #line 660 "glslang.y"
             { (yyval.interm).loc = (yyvsp[0].lex).loc; (yyval.interm).op = EOpLogicalNot; }
-#line 6410 "glslang_tab.cpp"
+#line 6421 "glslang_tab.cpp"
     break;
 
   case 52: /* unary_operator: TILDE  */
 #line 661 "glslang.y"
             { (yyval.interm).loc = (yyvsp[0].lex).loc; (yyval.interm).op = EOpBitwiseNot;
               parseContext.fullIntegerCheck((yyvsp[0].lex).loc, "bitwise not"); }
-#line 6417 "glslang_tab.cpp"
+#line 6428 "glslang_tab.cpp"
     break;
 
   case 53: /* multiplicative_expression: unary_expression  */
 #line 667 "glslang.y"
                        { (yyval.interm.intermTypedNode) = (yyvsp[0].interm.intermTypedNode); }
-#line 6423 "glslang_tab.cpp"
+#line 6434 "glslang_tab.cpp"
     break;
 
   case 54: /* multiplicative_expression: multiplicative_expression STAR unary_expression  */
@@ -6429,7 +6440,7 @@ yyreduce:
         if ((yyval.interm.intermTypedNode) == 0)
             (yyval.interm.intermTypedNode) = (yyvsp[-2].interm.intermTypedNode);
     }
-#line 6433 "glslang_tab.cpp"
+#line 6444 "glslang_tab.cpp"
     break;
 
   case 55: /* multiplicative_expression: multiplicative_expression SLASH unary_expression  */
@@ -6439,7 +6450,7 @@ yyreduce:
         if ((yyval.interm.intermTypedNode) == 0)
             (yyval.interm.intermTypedNode) = (yyvsp[-2].interm.intermTypedNode);
     }
-#line 6443 "glslang_tab.cpp"
+#line 6454 "glslang_tab.cpp"
     break;
 
   case 56: /* multiplicative_expression: multiplicative_expression PERCENT unary_expression  */
@@ -6450,13 +6461,13 @@ yyreduce:
         if ((yyval.interm.intermTypedNode) == 0)
             (yyval.interm.intermTypedNode) = (yyvsp[-2].interm.intermTypedNode);
     }
-#line 6454 "glslang_tab.cpp"
+#line 6465 "glslang_tab.cpp"
     break;
 
   case 57: /* additive_expression: multiplicative_expression  */
 #line 687 "glslang.y"
                                 { (yyval.interm.intermTypedNode) = (yyvsp[0].interm.intermTypedNode); }
-#line 6460 "glslang_tab.cpp"
+#line 6471 "glslang_tab.cpp"
     break;
 
   case 58: /* additive_expression: additive_expression PLUS multiplicative_expression  */
@@ -6466,7 +6477,7 @@ yyreduce:
         if ((yyval.interm.intermTypedNode) == 0)
             (yyval.interm.intermTypedNode) = (yyvsp[-2].interm.intermTypedNode);
     }
-#line 6470 "glslang_tab.cpp"
+#line 6481 "glslang_tab.cpp"
     break;
 
   case 59: /* additive_expression: additive_expression DASH multiplicative_expression  */
@@ -6476,13 +6487,13 @@ yyreduce:
         if ((yyval.interm.intermTypedNode) == 0)
             (yyval.interm.intermTypedNode) = (yyvsp[-2].interm.intermTypedNode);
     }
-#line 6480 "glslang_tab.cpp"
+#line 6491 "glslang_tab.cpp"
     break;
 
   case 60: /* shift_expression: additive_expression  */
 #line 701 "glslang.y"
                           { (yyval.interm.intermTypedNode) = (yyvsp[0].interm.intermTypedNode); }
-#line 6486 "glslang_tab.cpp"
+#line 6497 "glslang_tab.cpp"
     break;
 
   case 61: /* shift_expression: shift_expression LEFT_OP additive_expression  */
@@ -6493,7 +6504,7 @@ yyreduce:
         if ((yyval.interm.intermTypedNode) == 0)
             (yyval.interm.intermTypedNode) = (yyvsp[-2].interm.intermTypedNode);
     }
-#line 6497 "glslang_tab.cpp"
+#line 6508 "glslang_tab.cpp"
     break;
 
   case 62: /* shift_expression: shift_expression RIGHT_OP additive_expression  */
@@ -6504,13 +6515,13 @@ yyreduce:
         if ((yyval.interm.intermTypedNode) == 0)
             (yyval.interm.intermTypedNode) = (yyvsp[-2].interm.intermTypedNode);
     }
-#line 6508 "glslang_tab.cpp"
+#line 6519 "glslang_tab.cpp"
     break;
 
   case 63: /* relational_expression: shift_expression  */
 #line 717 "glslang.y"
                        { (yyval.interm.intermTypedNode) = (yyvsp[0].interm.intermTypedNode); }
-#line 6514 "glslang_tab.cpp"
+#line 6525 "glslang_tab.cpp"
     break;
 
   case 64: /* relational_expression: relational_expression LEFT_ANGLE shift_expression  */
@@ -6520,7 +6531,7 @@ yyreduce:
         if ((yyval.interm.intermTypedNode) == 0)
             (yyval.interm.intermTypedNode) = parseContext.intermediate.addConstantUnion(false, (yyvsp[-1].lex).loc);
     }
-#line 6524 "glslang_tab.cpp"
+#line 6535 "glslang_tab.cpp"
     break;
 
   case 65: /* relational_expression: relational_expression RIGHT_ANGLE shift_expression  */
@@ -6530,7 +6541,7 @@ yyreduce:
         if ((yyval.interm.intermTypedNode) == 0)
             (yyval.interm.intermTypedNode) = parseContext.intermediate.addConstantUnion(false, (yyvsp[-1].lex).loc);
     }
-#line 6534 "glslang_tab.cpp"
+#line 6545 "glslang_tab.cpp"
     break;
 
   case 66: /* relational_expression: relational_expression LE_OP shift_expression  */
@@ -6540,7 +6551,7 @@ yyreduce:
         if ((yyval.interm.intermTypedNode) == 0)
             (yyval.interm.intermTypedNode) = parseContext.intermediate.addConstantUnion(false, (yyvsp[-1].lex).loc);
     }
-#line 6544 "glslang_tab.cpp"
+#line 6555 "glslang_tab.cpp"
     break;
 
   case 67: /* relational_expression: relational_expression GE_OP shift_expression  */
@@ -6550,13 +6561,13 @@ yyreduce:
         if ((yyval.interm.intermTypedNode) == 0)
             (yyval.interm.intermTypedNode) = parseContext.intermediate.addConstantUnion(false, (yyvsp[-1].lex).loc);
     }
-#line 6554 "glslang_tab.cpp"
+#line 6565 "glslang_tab.cpp"
     break;
 
   case 68: /* equality_expression: relational_expression  */
 #line 741 "glslang.y"
                             { (yyval.interm.intermTypedNode) = (yyvsp[0].interm.intermTypedNode); }
-#line 6560 "glslang_tab.cpp"
+#line 6571 "glslang_tab.cpp"
     break;
 
   case 69: /* equality_expression: equality_expression EQ_OP relational_expression  */
@@ -6570,7 +6581,7 @@ yyreduce:
         if ((yyval.interm.intermTypedNode) == 0)
             (yyval.interm.intermTypedNode) = parseContext.intermediate.addConstantUnion(false, (yyvsp[-1].lex).loc);
     }
-#line 6574 "glslang_tab.cpp"
+#line 6585 "glslang_tab.cpp"
     break;
 
   case 70: /* equality_expression: equality_expression NE_OP relational_expression  */
@@ -6584,13 +6595,13 @@ yyreduce:
         if ((yyval.interm.intermTypedNode) == 0)
             (yyval.interm.intermTypedNode) = parseContext.intermediate.addConstantUnion(false, (yyvsp[-1].lex).loc);
     }
-#line 6588 "glslang_tab.cpp"
+#line 6599 "glslang_tab.cpp"
     break;
 
   case 71: /* and_expression: equality_expression  */
 #line 763 "glslang.y"
                           { (yyval.interm.intermTypedNode) = (yyvsp[0].interm.intermTypedNode); }
-#line 6594 "glslang_tab.cpp"
+#line 6605 "glslang_tab.cpp"
     break;
 
   case 72: /* and_expression: and_expression AMPERSAND equality_expression  */
@@ -6601,13 +6612,13 @@ yyreduce:
         if ((yyval.interm.intermTypedNode) == 0)
             (yyval.interm.intermTypedNode) = (yyvsp[-2].interm.intermTypedNode);
     }
-#line 6605 "glslang_tab.cpp"
+#line 6616 "glslang_tab.cpp"
     break;
 
   case 73: /* exclusive_or_expression: and_expression  */
 #line 773 "glslang.y"
                      { (yyval.interm.intermTypedNode) = (yyvsp[0].interm.intermTypedNode); }
-#line 6611 "glslang_tab.cpp"
+#line 6622 "glslang_tab.cpp"
     break;
 
   case 74: /* exclusive_or_expression: exclusive_or_expression CARET and_expression  */
@@ -6618,13 +6629,13 @@ yyreduce:
         if ((yyval.interm.intermTypedNode) == 0)
             (yyval.interm.intermTypedNode) = (yyvsp[-2].interm.intermTypedNode);
     }
-#line 6622 "glslang_tab.cpp"
+#line 6633 "glslang_tab.cpp"
     break;
 
   case 75: /* inclusive_or_expression: exclusive_or_expression  */
 #line 783 "glslang.y"
                               { (yyval.interm.intermTypedNode) = (yyvsp[0].interm.intermTypedNode); }
-#line 6628 "glslang_tab.cpp"
+#line 6639 "glslang_tab.cpp"
     break;
 
   case 76: /* inclusive_or_expression: inclusive_or_expression VERTICAL_BAR exclusive_or_expression  */
@@ -6635,13 +6646,13 @@ yyreduce:
         if ((yyval.interm.intermTypedNode) == 0)
             (yyval.interm.intermTypedNode) = (yyvsp[-2].interm.intermTypedNode);
     }
-#line 6639 "glslang_tab.cpp"
+#line 6650 "glslang_tab.cpp"
     break;
 
   case 77: /* logical_and_expression: inclusive_or_expression  */
 #line 793 "glslang.y"
                               { (yyval.interm.intermTypedNode) = (yyvsp[0].interm.intermTypedNode); }
-#line 6645 "glslang_tab.cpp"
+#line 6656 "glslang_tab.cpp"
     break;
 
   case 78: /* logical_and_expression: logical_and_expression AND_OP inclusive_or_expression  */
@@ -6651,13 +6662,13 @@ yyreduce:
         if ((yyval.interm.intermTypedNode) == 0)
             (yyval.interm.intermTypedNode) = parseContext.intermediate.addConstantUnion(false, (yyvsp[-1].lex).loc);
     }
-#line 6655 "glslang_tab.cpp"
+#line 6666 "glslang_tab.cpp"
     break;
 
   case 79: /* logical_xor_expression: logical_and_expression  */
 #line 802 "glslang.y"
                              { (yyval.interm.intermTypedNode) = (yyvsp[0].interm.intermTypedNode); }
-#line 6661 "glslang_tab.cpp"
+#line 6672 "glslang_tab.cpp"
     break;
 
   case 80: /* logical_xor_expression: logical_xor_expression XOR_OP logical_and_expression  */
@@ -6667,13 +6678,13 @@ yyreduce:
         if ((yyval.interm.intermTypedNode) == 0)
             (yyval.interm.intermTypedNode) = parseContext.intermediate.addConstantUnion(false, (yyvsp[-1].lex).loc);
     }
-#line 6671 "glslang_tab.cpp"
+#line 6682 "glslang_tab.cpp"
     break;
 
   case 81: /* logical_or_expression: logical_xor_expression  */
 #line 811 "glslang.y"
                              { (yyval.interm.intermTypedNode) = (yyvsp[0].interm.intermTypedNode); }
-#line 6677 "glslang_tab.cpp"
+#line 6688 "glslang_tab.cpp"
     break;
 
   case 82: /* logical_or_expression: logical_or_expression OR_OP logical_xor_expression  */
@@ -6683,13 +6694,13 @@ yyreduce:
         if ((yyval.interm.intermTypedNode) == 0)
             (yyval.interm.intermTypedNode) = parseContext.intermediate.addConstantUnion(false, (yyvsp[-1].lex).loc);
     }
-#line 6687 "glslang_tab.cpp"
+#line 6698 "glslang_tab.cpp"
     break;
 
   case 83: /* conditional_expression: logical_or_expression  */
 #line 820 "glslang.y"
                             { (yyval.interm.intermTypedNode) = (yyvsp[0].interm.intermTypedNode); }
-#line 6693 "glslang_tab.cpp"
+#line 6704 "glslang_tab.cpp"
     break;
 
   case 84: /* $@1: %empty  */
@@ -6697,7 +6708,7 @@ yyreduce:
                                      {
         ++parseContext.controlFlowNestingLevel;
     }
-#line 6701 "glslang_tab.cpp"
+#line 6712 "glslang_tab.cpp"
     break;
 
   case 85: /* conditional_expression: logical_or_expression QUESTION $@1 expression COLON assignment_expression  */
@@ -6714,13 +6725,13 @@ yyreduce:
             (yyval.interm.intermTypedNode) = (yyvsp[0].interm.intermTypedNode);
         }
     }
-#line 6718 "glslang_tab.cpp"
+#line 6729 "glslang_tab.cpp"
     break;
 
   case 86: /* assignment_expression: conditional_expression  */
 #line 839 "glslang.y"
                              { (yyval.interm.intermTypedNode) = (yyvsp[0].interm.intermTypedNode); }
-#line 6724 "glslang_tab.cpp"
+#line 6735 "glslang_tab.cpp"
     break;
 
   case 87: /* assignment_expression: unary_expression assignment_operator assignment_expression  */
@@ -6738,7 +6749,7 @@ yyreduce:
             (yyval.interm.intermTypedNode) = (yyvsp[-2].interm.intermTypedNode);
         }
     }
-#line 6742 "glslang_tab.cpp"
+#line 6753 "glslang_tab.cpp"
     break;
 
   case 88: /* assignment_operator: EQUAL  */
@@ -6747,7 +6758,7 @@ yyreduce:
         (yyval.interm).loc = (yyvsp[0].lex).loc;
         (yyval.interm).op = EOpAssign;
     }
-#line 6751 "glslang_tab.cpp"
+#line 6762 "glslang_tab.cpp"
     break;
 
   case 89: /* assignment_operator: MUL_ASSIGN  */
@@ -6756,7 +6767,7 @@ yyreduce:
         (yyval.interm).loc = (yyvsp[0].lex).loc;
         (yyval.interm).op = EOpMulAssign;
     }
-#line 6760 "glslang_tab.cpp"
+#line 6771 "glslang_tab.cpp"
     break;
 
   case 90: /* assignment_operator: DIV_ASSIGN  */
@@ -6765,7 +6776,7 @@ yyreduce:
         (yyval.interm).loc = (yyvsp[0].lex).loc;
         (yyval.interm).op = EOpDivAssign;
     }
-#line 6769 "glslang_tab.cpp"
+#line 6780 "glslang_tab.cpp"
     break;
 
   case 91: /* assignment_operator: MOD_ASSIGN  */
@@ -6775,7 +6786,7 @@ yyreduce:
         (yyval.interm).loc = (yyvsp[0].lex).loc;
         (yyval.interm).op = EOpModAssign;
     }
-#line 6779 "glslang_tab.cpp"
+#line 6790 "glslang_tab.cpp"
     break;
 
   case 92: /* assignment_operator: ADD_ASSIGN  */
@@ -6784,7 +6795,7 @@ yyreduce:
         (yyval.interm).loc = (yyvsp[0].lex).loc;
         (yyval.interm).op = EOpAddAssign;
     }
-#line 6788 "glslang_tab.cpp"
+#line 6799 "glslang_tab.cpp"
     break;
 
   case 93: /* assignment_operator: SUB_ASSIGN  */
@@ -6793,7 +6804,7 @@ yyreduce:
         (yyval.interm).loc = (yyvsp[0].lex).loc;
         (yyval.interm).op = EOpSubAssign;
     }
-#line 6797 "glslang_tab.cpp"
+#line 6808 "glslang_tab.cpp"
     break;
 
   case 94: /* assignment_operator: LEFT_ASSIGN  */
@@ -6802,7 +6813,7 @@ yyreduce:
         parseContext.fullIntegerCheck((yyvsp[0].lex).loc, "bit-shift left assign");
         (yyval.interm).loc = (yyvsp[0].lex).loc; (yyval.interm).op = EOpLeftShiftAssign;
     }
-#line 6806 "glslang_tab.cpp"
+#line 6817 "glslang_tab.cpp"
     break;
 
   case 95: /* assignment_operator: RIGHT_ASSIGN  */
@@ -6811,7 +6822,7 @@ yyreduce:
         parseContext.fullIntegerCheck((yyvsp[0].lex).loc, "bit-shift right assign");
         (yyval.interm).loc = (yyvsp[0].lex).loc; (yyval.interm).op = EOpRightShiftAssign;
     }
-#line 6815 "glslang_tab.cpp"
+#line 6826 "glslang_tab.cpp"
     break;
 
   case 96: /* assignment_operator: AND_ASSIGN  */
@@ -6820,7 +6831,7 @@ yyreduce:
         parseContext.fullIntegerCheck((yyvsp[0].lex).loc, "bitwise-and assign");
         (yyval.interm).loc = (yyvsp[0].lex).loc; (yyval.interm).op = EOpAndAssign;
     }
-#line 6824 "glslang_tab.cpp"
+#line 6835 "glslang_tab.cpp"
     break;
 
   case 97: /* assignment_operator: XOR_ASSIGN  */
@@ -6829,7 +6840,7 @@ yyreduce:
         parseContext.fullIntegerCheck((yyvsp[0].lex).loc, "bitwise-xor assign");
         (yyval.interm).loc = (yyvsp[0].lex).loc; (yyval.interm).op = EOpExclusiveOrAssign;
     }
-#line 6833 "glslang_tab.cpp"
+#line 6844 "glslang_tab.cpp"
     break;
 
   case 98: /* assignment_operator: OR_ASSIGN  */
@@ -6838,7 +6849,7 @@ yyreduce:
         parseContext.fullIntegerCheck((yyvsp[0].lex).loc, "bitwise-or assign");
         (yyval.interm).loc = (yyvsp[0].lex).loc; (yyval.interm).op = EOpInclusiveOrAssign;
     }
-#line 6842 "glslang_tab.cpp"
+#line 6853 "glslang_tab.cpp"
     break;
 
   case 99: /* expression: assignment_expression  */
@@ -6846,7 +6857,7 @@ yyreduce:
                             {
         (yyval.interm.intermTypedNode) = (yyvsp[0].interm.intermTypedNode);
     }
-#line 6850 "glslang_tab.cpp"
+#line 6861 "glslang_tab.cpp"
     break;
 
   case 100: /* expression: expression COMMA assignment_expression  */
@@ -6859,7 +6870,7 @@ yyreduce:
             (yyval.interm.intermTypedNode) = (yyvsp[0].interm.intermTypedNode);
         }
     }
-#line 6863 "glslang_tab.cpp"
+#line 6874 "glslang_tab.cpp"
     break;
 
   case 101: /* constant_expression: conditional_expression  */
@@ -6868,7 +6879,7 @@ yyreduce:
         parseContext.constantValueCheck((yyvsp[0].interm.intermTypedNode), "");
         (yyval.interm.intermTypedNode) = (yyvsp[0].interm.intermTypedNode);
     }
-#line 6872 "glslang_tab.cpp"
+#line 6883 "glslang_tab.cpp"
     break;
 
   case 102: /* declaration: function_prototype SEMICOLON  */
@@ -6878,7 +6889,7 @@ yyreduce:
         (yyval.interm.intermNode) = 0;
         // TODO: 4.0 functionality: subroutines: make the identifier a user type for this signature
     }
-#line 6882 "glslang_tab.cpp"
+#line 6893 "glslang_tab.cpp"
     break;
 
   case 103: /* declaration: spirv_instruction_qualifier function_prototype SEMICOLON  */
@@ -6890,7 +6901,7 @@ yyreduce:
         (yyval.interm.intermNode) = 0;
         // TODO: 4.0 functionality: subroutines: make the identifier a user type for this signature
     }
-#line 6894 "glslang_tab.cpp"
+#line 6905 "glslang_tab.cpp"
     break;
 
   case 104: /* declaration: spirv_execution_mode_qualifier SEMICOLON  */
@@ -6900,7 +6911,7 @@ yyreduce:
         parseContext.requireExtensions((yyvsp[0].lex).loc, 1, &E_GL_EXT_spirv_intrinsics, "SPIR-V execution mode qualifier");
         (yyval.interm.intermNode) = 0;
     }
-#line 6904 "glslang_tab.cpp"
+#line 6915 "glslang_tab.cpp"
     break;
 
   case 105: /* declaration: init_declarator_list SEMICOLON  */
@@ -6910,7 +6921,7 @@ yyreduce:
             (yyvsp[-1].interm).intermNode->getAsAggregate()->setOperator(EOpSequence);
         (yyval.interm.intermNode) = (yyvsp[-1].interm).intermNode;
     }
-#line 6914 "glslang_tab.cpp"
+#line 6925 "glslang_tab.cpp"
     break;
 
   case 106: /* declaration: PRECISION precision_qualifier type_specifier SEMICOLON  */
@@ -6922,7 +6933,7 @@ yyreduce:
         parseContext.setDefaultPrecision((yyvsp[-3].lex).loc, (yyvsp[-1].interm.type), (yyvsp[-2].interm.type).qualifier.precision);
         (yyval.interm.intermNode) = 0;
     }
-#line 6926 "glslang_tab.cpp"
+#line 6937 "glslang_tab.cpp"
     break;
 
   case 107: /* declaration: block_structure SEMICOLON  */
@@ -6930,7 +6941,7 @@ yyreduce:
                                 {
         (yyval.interm.intermNode) = parseContext.declareBlock((yyvsp[-1].interm).loc, *(yyvsp[-1].interm).typeList);
     }
-#line 6934 "glslang_tab.cpp"
+#line 6945 "glslang_tab.cpp"
     break;
 
   case 108: /* declaration: block_structure IDENTIFIER SEMICOLON  */
@@ -6938,7 +6949,7 @@ yyreduce:
                                            {
         (yyval.interm.intermNode) = parseContext.declareBlock((yyvsp[-2].interm).loc, *(yyvsp[-2].interm).typeList, (yyvsp[-1].lex).string);
     }
-#line 6942 "glslang_tab.cpp"
+#line 6953 "glslang_tab.cpp"
     break;
 
   case 109: /* declaration: block_structure IDENTIFIER array_specifier SEMICOLON  */
@@ -6946,7 +6957,7 @@ yyreduce:
                                                            {
         (yyval.interm.intermNode) = parseContext.declareBlock((yyvsp[-3].interm).loc, *(yyvsp[-3].interm).typeList, (yyvsp[-2].lex).string, (yyvsp[-1].interm).arraySizes);
     }
-#line 6950 "glslang_tab.cpp"
+#line 6961 "glslang_tab.cpp"
     break;
 
   case 110: /* declaration: type_qualifier SEMICOLON  */
@@ -6956,7 +6967,7 @@ yyreduce:
         parseContext.updateStandaloneQualifierDefaults((yyvsp[-1].interm.type).loc, (yyvsp[-1].interm.type));
         (yyval.interm.intermNode) = 0;
     }
-#line 6960 "glslang_tab.cpp"
+#line 6971 "glslang_tab.cpp"
     break;
 
   case 111: /* declaration: type_qualifier identifier_list SEMICOLON  */
@@ -6966,13 +6977,13 @@ yyreduce:
         parseContext.addQualifierToExisting((yyvsp[-2].interm.type).loc, (yyvsp[-2].interm.type).qualifier, *(yyvsp[-1].interm.identifierList));
         (yyval.interm.intermNode) = 0;
     }
-#line 6970 "glslang_tab.cpp"
+#line 6981 "glslang_tab.cpp"
     break;
 
   case 112: /* $@2: %empty  */
 #line 976 "glslang.y"
                                            { parseContext.nestedBlockCheck((yyvsp[-2].interm.type).loc); }
-#line 6976 "glslang_tab.cpp"
+#line 6987 "glslang_tab.cpp"
     break;
 
   case 113: /* block_structure: type_qualifier IDENTIFIER LEFT_BRACE $@2 struct_declaration_list RIGHT_BRACE  */
@@ -6986,7 +6997,7 @@ yyreduce:
         (yyval.interm).loc = (yyvsp[-5].interm.type).loc;
         (yyval.interm).typeList = (yyvsp[-1].interm.typeList);
     }
-#line 6990 "glslang_tab.cpp"
+#line 7001 "glslang_tab.cpp"
     break;
 
   case 114: /* identifier_list: IDENTIFIER  */
@@ -6995,7 +7006,7 @@ yyreduce:
         (yyval.interm.identifierList) = new TIdentifierList;
         (yyval.interm.identifierList)->push_back((yyvsp[0].lex).string);
     }
-#line 6999 "glslang_tab.cpp"
+#line 7010 "glslang_tab.cpp"
     break;
 
   case 115: /* identifier_list: identifier_list COMMA IDENTIFIER  */
@@ -7004,7 +7015,7 @@ yyreduce:
         (yyval.interm.identifierList) = (yyvsp[-2].interm.identifierList);
         (yyval.interm.identifierList)->push_back((yyvsp[0].lex).string);
     }
-#line 7008 "glslang_tab.cpp"
+#line 7019 "glslang_tab.cpp"
     break;
 
   case 116: /* function_prototype: function_declarator RIGHT_PAREN  */
@@ -7014,7 +7025,7 @@ yyreduce:
         if (parseContext.compileOnly) (yyval.interm).function->setExport();
         (yyval.interm).loc = (yyvsp[0].lex).loc;
     }
-#line 7018 "glslang_tab.cpp"
+#line 7029 "glslang_tab.cpp"
     break;
 
   case 117: /* function_prototype: function_declarator RIGHT_PAREN attribute  */
@@ -7027,7 +7038,7 @@ yyreduce:
         parseContext.requireExtensions((yyvsp[-1].lex).loc, 3, extensions, "attribute");
         parseContext.handleFunctionAttributes((yyvsp[-1].lex).loc, *(yyval.interm).function, *(yyvsp[0].interm.attributes));
     }
-#line 7031 "glslang_tab.cpp"
+#line 7042 "glslang_tab.cpp"
     break;
 
   case 118: /* function_prototype: attribute function_declarator RIGHT_PAREN  */
@@ -7040,7 +7051,7 @@ yyreduce:
         parseContext.requireExtensions((yyvsp[0].lex).loc, 3, extensions, "attribute");
         parseContext.handleFunctionAttributes((yyvsp[0].lex).loc, *(yyval.interm).function, *(yyvsp[-2].interm.attributes));
     }
-#line 7044 "glslang_tab.cpp"
+#line 7055 "glslang_tab.cpp"
     break;
 
   case 119: /* function_prototype: attribute function_declarator RIGHT_PAREN attribute  */
@@ -7054,7 +7065,7 @@ yyreduce:
         parseContext.handleFunctionAttributes((yyvsp[-1].lex).loc, *(yyval.interm).function, *(yyvsp[-3].interm.attributes));
         parseContext.handleFunctionAttributes((yyvsp[-1].lex).loc, *(yyval.interm).function, *(yyvsp[0].interm.attributes));
     }
-#line 7058 "glslang_tab.cpp"
+#line 7069 "glslang_tab.cpp"
     break;
 
   case 120: /* function_declarator: function_header  */
@@ -7062,7 +7073,7 @@ yyreduce:
                       {
         (yyval.interm.function) = (yyvsp[0].interm.function);
     }
-#line 7066 "glslang_tab.cpp"
+#line 7077 "glslang_tab.cpp"
     break;
 
   case 121: /* function_declarator: function_header_with_parameters  */
@@ -7070,7 +7081,7 @@ yyreduce:
                                       {
         (yyval.interm.function) = (yyvsp[0].interm.function);
     }
-#line 7074 "glslang_tab.cpp"
+#line 7085 "glslang_tab.cpp"
     break;
 
   case 122: /* function_header_with_parameters: function_header parameter_declaration  */
@@ -7088,7 +7099,7 @@ yyreduce:
         else
             delete (yyvsp[0].interm).param.type;
     }
-#line 7092 "glslang_tab.cpp"
+#line 7103 "glslang_tab.cpp"
     break;
 
   case 123: /* function_header_with_parameters: function_header_with_parameters COMMA parameter_declaration  */
@@ -7113,7 +7124,7 @@ yyreduce:
                 parseContext.vkRelaxedRemapFunctionParameter((yyvsp[-2].interm.function), (yyvsp[0].interm).param);
         }
     }
-#line 7117 "glslang_tab.cpp"
+#line 7128 "glslang_tab.cpp"
     break;
 
   case 124: /* function_header_with_parameters: function_header_with_parameters COMMA DOT DOT DOT  */
@@ -7122,7 +7133,7 @@ yyreduce:
         (yyval.interm.function) = (yyvsp[-4].interm.function);
         parseContext.makeVariadic((yyvsp[-4].interm.function), (yyvsp[-2].lex).loc);
     }
-#line 7126 "glslang_tab.cpp"
+#line 7137 "glslang_tab.cpp"
     break;
 
   case 125: /* function_header: fully_specified_type IDENTIFIER LEFT_PAREN  */
@@ -7146,7 +7157,7 @@ yyreduce:
         function = new TFunction((yyvsp[-1].lex).string, type);
         (yyval.interm.function) = function;
     }
-#line 7150 "glslang_tab.cpp"
+#line 7161 "glslang_tab.cpp"
     break;
 
   case 126: /* parameter_declarator: type_specifier IDENTIFIER  */
@@ -7166,7 +7177,7 @@ yyreduce:
         (yyval.interm).loc = (yyvsp[0].lex).loc;
         (yyval.interm).param = param;
     }
-#line 7170 "glslang_tab.cpp"
+#line 7181 "glslang_tab.cpp"
     break;
 
   case 127: /* parameter_declarator: type_specifier IDENTIFIER array_specifier  */
@@ -7190,7 +7201,7 @@ yyreduce:
         (yyval.interm).loc = (yyvsp[-1].lex).loc;
         (yyval.interm).param = param;
     }
-#line 7194 "glslang_tab.cpp"
+#line 7205 "glslang_tab.cpp"
     break;
 
   case 128: /* parameter_declarator: type_specifier IDENTIFIER EQUAL initializer  */
@@ -7200,11 +7211,37 @@ yyreduce:
         (yyval.interm).loc = (yyvsp[-2].lex).loc;
         (yyval.interm).param = param;
     }
-#line 7204 "glslang_tab.cpp"
+#line 7215 "glslang_tab.cpp"
     break;
 
-  case 129: /* parameter_declaration: type_qualifier parameter_declarator  */
+  case 129: /* parameter_declarator: image_type_specifier IDENTIFIER  */
+#line 1144 "glslang.y"
+                                      {
+        parseContext.reservedErrorCheck((yyvsp[0].lex).loc, *(yyvsp[0].lex).string);
+        TParameter param = {(yyvsp[0].lex).string, new TType((yyvsp[-1].interm.type)), {}};
+        (yyval.interm).loc = (yyvsp[0].lex).loc;
+        (yyval.interm).param = param;
+    }
+#line 7226 "glslang_tab.cpp"
+    break;
+
+  case 130: /* parameter_declarator: image_type_specifier IDENTIFIER array_specifier  */
 #line 1150 "glslang.y"
+                                                      {
+        TType* type = new TType((yyvsp[-2].interm.type));
+        type->transferArraySizes((yyvsp[0].interm).arraySizes);
+        parseContext.arrayOfArrayVersionCheck((yyvsp[-1].lex).loc, type->getArraySizes());
+        parseContext.arraySizeRequiredCheck((yyvsp[0].interm).loc, *(yyvsp[0].interm).arraySizes);
+        parseContext.reservedErrorCheck((yyvsp[-1].lex).loc, *(yyvsp[-1].lex).string);
+        TParameter param = { (yyvsp[-1].lex).string, type, {} };
+        (yyval.interm).loc = (yyvsp[-1].lex).loc;
+        (yyval.interm).param = param;
+    }
+#line 7241 "glslang_tab.cpp"
+    break;
+
+  case 131: /* parameter_declaration: type_qualifier parameter_declarator  */
+#line 1166 "glslang.y"
                                           {
         (yyval.interm) = (yyvsp[0].interm);
         if ((yyvsp[-1].interm.type).qualifier.precision != EpqNone)
@@ -7216,11 +7253,11 @@ yyreduce:
         parseContext.paramCheckFix((yyvsp[-1].interm.type).loc, (yyvsp[-1].interm.type).qualifier, *(yyval.interm).param.type);
 
     }
-#line 7220 "glslang_tab.cpp"
+#line 7257 "glslang_tab.cpp"
     break;
 
-  case 130: /* parameter_declaration: parameter_declarator  */
-#line 1161 "glslang.y"
+  case 132: /* parameter_declaration: parameter_declarator  */
+#line 1177 "glslang.y"
                            {
         (yyval.interm) = (yyvsp[0].interm);
 
@@ -7228,11 +7265,11 @@ yyreduce:
         parseContext.paramCheckFixStorage((yyvsp[0].interm).loc, EvqTemporary, *(yyval.interm).param.type);
         parseContext.precisionQualifierCheck((yyval.interm).loc, (yyval.interm).param.type->getBasicType(), (yyval.interm).param.type->getQualifier(), (yyval.interm).param.type->hasTypeParameter());
     }
-#line 7232 "glslang_tab.cpp"
+#line 7269 "glslang_tab.cpp"
     break;
 
-  case 131: /* parameter_declaration: type_qualifier parameter_type_specifier  */
-#line 1171 "glslang.y"
+  case 133: /* parameter_declaration: type_qualifier parameter_type_specifier  */
+#line 1187 "glslang.y"
                                               {
         (yyval.interm) = (yyvsp[0].interm);
         if ((yyvsp[-1].interm.type).qualifier.precision != EpqNone)
@@ -7243,11 +7280,11 @@ yyreduce:
         parseContext.parameterTypeCheck((yyvsp[0].interm).loc, (yyvsp[-1].interm.type).qualifier.storage, *(yyval.interm).param.type);
         parseContext.paramCheckFix((yyvsp[-1].interm.type).loc, (yyvsp[-1].interm.type).qualifier, *(yyval.interm).param.type);
     }
-#line 7247 "glslang_tab.cpp"
+#line 7284 "glslang_tab.cpp"
     break;
 
-  case 132: /* parameter_declaration: parameter_type_specifier  */
-#line 1181 "glslang.y"
+  case 134: /* parameter_declaration: parameter_type_specifier  */
+#line 1197 "glslang.y"
                                {
         (yyval.interm) = (yyvsp[0].interm);
 
@@ -7255,121 +7292,141 @@ yyreduce:
         parseContext.paramCheckFixStorage((yyvsp[0].interm).loc, EvqTemporary, *(yyval.interm).param.type);
         parseContext.precisionQualifierCheck((yyval.interm).loc, (yyval.interm).param.type->getBasicType(), (yyval.interm).param.type->getQualifier(), (yyval.interm).param.type->hasTypeParameter());
     }
-#line 7259 "glslang_tab.cpp"
+#line 7296 "glslang_tab.cpp"
     break;
 
-  case 133: /* parameter_type_specifier: type_specifier  */
-#line 1191 "glslang.y"
+  case 135: /* parameter_type_specifier: type_specifier  */
+#line 1207 "glslang.y"
                      {
         TParameter param = { 0, new TType((yyvsp[0].interm.type)), {} };
         (yyval.interm).param = param;
         if ((yyvsp[0].interm.type).arraySizes)
             parseContext.arraySizeRequiredCheck((yyvsp[0].interm.type).loc, *(yyvsp[0].interm.type).arraySizes);
     }
-#line 7270 "glslang_tab.cpp"
+#line 7307 "glslang_tab.cpp"
     break;
 
-  case 134: /* init_declarator_list: single_declaration  */
-#line 1200 "glslang.y"
+  case 136: /* init_declarator_list: single_declaration  */
+#line 1216 "glslang.y"
                          {
         (yyval.interm) = (yyvsp[0].interm);
     }
-#line 7278 "glslang_tab.cpp"
+#line 7315 "glslang_tab.cpp"
     break;
 
-  case 135: /* init_declarator_list: init_declarator_list COMMA IDENTIFIER  */
-#line 1203 "glslang.y"
+  case 137: /* init_declarator_list: init_declarator_list COMMA IDENTIFIER  */
+#line 1219 "glslang.y"
                                             {
         (yyval.interm) = (yyvsp[-2].interm);
         TIntermNode* declNode = parseContext.declareVariable((yyvsp[0].lex).loc, *(yyvsp[0].lex).string, (yyvsp[-2].interm).type);
         (yyval.interm).intermNode = parseContext.intermediate.growAggregate((yyvsp[-2].interm).intermNode, declNode, (yyvsp[0].lex).loc);
     }
-#line 7288 "glslang_tab.cpp"
+#line 7325 "glslang_tab.cpp"
     break;
 
-  case 136: /* init_declarator_list: init_declarator_list COMMA IDENTIFIER array_specifier  */
-#line 1208 "glslang.y"
+  case 138: /* init_declarator_list: init_declarator_list COMMA IDENTIFIER array_specifier  */
+#line 1224 "glslang.y"
                                                             {
         (yyval.interm) = (yyvsp[-3].interm);
         TIntermNode* declNode = parseContext.declareVariable((yyvsp[-1].lex).loc, *(yyvsp[-1].lex).string, (yyvsp[-3].interm).type, (yyvsp[0].interm).arraySizes);
         (yyval.interm).intermNode = parseContext.intermediate.growAggregate((yyvsp[-3].interm).intermNode, declNode, (yyvsp[-1].lex).loc);
     }
-#line 7298 "glslang_tab.cpp"
+#line 7335 "glslang_tab.cpp"
     break;
 
-  case 137: /* init_declarator_list: init_declarator_list COMMA IDENTIFIER array_specifier EQUAL initializer  */
-#line 1213 "glslang.y"
+  case 139: /* init_declarator_list: init_declarator_list COMMA IDENTIFIER array_specifier EQUAL initializer  */
+#line 1229 "glslang.y"
                                                                               {
         (yyval.interm).type = (yyvsp[-5].interm).type;
         TIntermNode* declNode = parseContext.declareVariable((yyvsp[-3].lex).loc, *(yyvsp[-3].lex).string, (yyvsp[-5].interm).type, (yyvsp[-2].interm).arraySizes, (yyvsp[0].interm.intermTypedNode));
         (yyval.interm).intermNode = parseContext.intermediate.growAggregate((yyvsp[-5].interm).intermNode, declNode, (yyvsp[-1].lex).loc);
     }
-#line 7308 "glslang_tab.cpp"
+#line 7345 "glslang_tab.cpp"
     break;
 
-  case 138: /* init_declarator_list: init_declarator_list COMMA IDENTIFIER EQUAL initializer  */
-#line 1218 "glslang.y"
+  case 140: /* init_declarator_list: init_declarator_list COMMA IDENTIFIER EQUAL initializer  */
+#line 1234 "glslang.y"
                                                               {
         (yyval.interm).type = (yyvsp[-4].interm).type;
         TIntermNode* declNode = parseContext.declareVariable((yyvsp[-2].lex).loc, *(yyvsp[-2].lex).string, (yyvsp[-4].interm).type, 0, (yyvsp[0].interm.intermTypedNode));
         (yyval.interm).intermNode = parseContext.intermediate.growAggregate((yyvsp[-4].interm).intermNode, declNode, (yyvsp[-1].lex).loc);
     }
-#line 7318 "glslang_tab.cpp"
+#line 7355 "glslang_tab.cpp"
     break;
 
-  case 139: /* single_declaration: fully_specified_type  */
-#line 1226 "glslang.y"
+  case 141: /* single_declaration: fully_specified_type  */
+#line 1242 "glslang.y"
                            {
         (yyval.interm).type = (yyvsp[0].interm.type);
         (yyval.interm).intermNode = 0;
         parseContext.declareTypeDefaults((yyval.interm).loc, (yyval.interm).type);
     }
-#line 7328 "glslang_tab.cpp"
+#line 7365 "glslang_tab.cpp"
     break;
 
-  case 140: /* single_declaration: fully_specified_type IDENTIFIER  */
-#line 1231 "glslang.y"
+  case 142: /* single_declaration: fully_specified_type IDENTIFIER  */
+#line 1247 "glslang.y"
                                       {
         (yyval.interm).type = (yyvsp[-1].interm.type);
         TIntermNode* declNode = parseContext.declareVariable((yyvsp[0].lex).loc, *(yyvsp[0].lex).string, (yyvsp[-1].interm.type));
         (yyval.interm).intermNode = parseContext.intermediate.growAggregate(nullptr, declNode, (yyvsp[0].lex).loc);
 
     }
-#line 7339 "glslang_tab.cpp"
+#line 7376 "glslang_tab.cpp"
     break;
 
-  case 141: /* single_declaration: fully_specified_type IDENTIFIER array_specifier  */
-#line 1237 "glslang.y"
+  case 143: /* single_declaration: fully_specified_type IDENTIFIER array_specifier  */
+#line 1253 "glslang.y"
                                                       {
         (yyval.interm).type = (yyvsp[-2].interm.type);
         TIntermNode* declNode = parseContext.declareVariable((yyvsp[-1].lex).loc, *(yyvsp[-1].lex).string, (yyvsp[-2].interm.type), (yyvsp[0].interm).arraySizes);
         (yyval.interm).intermNode = parseContext.intermediate.growAggregate(nullptr, declNode, (yyvsp[-1].lex).loc);
     }
-#line 7349 "glslang_tab.cpp"
+#line 7386 "glslang_tab.cpp"
     break;
 
-  case 142: /* single_declaration: fully_specified_type IDENTIFIER array_specifier EQUAL initializer  */
-#line 1242 "glslang.y"
+  case 144: /* single_declaration: fully_specified_type IDENTIFIER array_specifier EQUAL initializer  */
+#line 1258 "glslang.y"
                                                                         {
         (yyval.interm).type = (yyvsp[-4].interm.type);
         TIntermNode* declNode = parseContext.declareVariable((yyvsp[-3].lex).loc, *(yyvsp[-3].lex).string, (yyvsp[-4].interm.type), (yyvsp[-2].interm).arraySizes, (yyvsp[0].interm.intermTypedNode));
         (yyval.interm).intermNode = parseContext.intermediate.growAggregate(nullptr, declNode, (yyvsp[-3].lex).loc);
     }
-#line 7359 "glslang_tab.cpp"
+#line 7396 "glslang_tab.cpp"
     break;
 
-  case 143: /* single_declaration: fully_specified_type IDENTIFIER EQUAL initializer  */
-#line 1247 "glslang.y"
+  case 145: /* single_declaration: fully_specified_type IDENTIFIER EQUAL initializer  */
+#line 1263 "glslang.y"
                                                         {
         (yyval.interm).type = (yyvsp[-3].interm.type);
         TIntermNode* declNode = parseContext.declareVariable((yyvsp[-2].lex).loc, *(yyvsp[-2].lex).string, (yyvsp[-3].interm.type), 0, (yyvsp[0].interm.intermTypedNode));
         (yyval.interm).intermNode = parseContext.intermediate.growAggregate(nullptr, declNode, (yyvsp[-2].lex).loc);
     }
-#line 7369 "glslang_tab.cpp"
+#line 7406 "glslang_tab.cpp"
     break;
 
-  case 144: /* fully_specified_type: type_specifier  */
-#line 1256 "glslang.y"
+  case 146: /* single_declaration: image_fully_specified_type IDENTIFIER  */
+#line 1268 "glslang.y"
+                                            {
+        (yyval.interm).type = (yyvsp[-1].interm.type);
+        TIntermNode* declNode = parseContext.declareVariable((yyvsp[0].lex).loc, *(yyvsp[0].lex).string, (yyvsp[-1].interm.type));
+        (yyval.interm).intermNode = parseContext.intermediate.growAggregate(nullptr, declNode, (yyvsp[0].lex).loc);
+    }
+#line 7416 "glslang_tab.cpp"
+    break;
+
+  case 147: /* single_declaration: image_fully_specified_type IDENTIFIER array_specifier  */
+#line 1273 "glslang.y"
+                                                            {
+        (yyval.interm).type = (yyvsp[-2].interm.type);
+        TIntermNode* declNode = parseContext.declareVariable((yyvsp[-1].lex).loc, *(yyvsp[-1].lex).string, (yyvsp[-2].interm.type), (yyvsp[0].interm).arraySizes);
+        (yyval.interm).intermNode = parseContext.intermediate.growAggregate(nullptr, declNode, (yyvsp[-1].lex).loc);
+    }
+#line 7426 "glslang_tab.cpp"
+    break;
+
+  case 148: /* fully_specified_type: type_specifier  */
+#line 1282 "glslang.y"
                      {
         (yyval.interm.type) = (yyvsp[0].interm.type);
 
@@ -7380,11 +7437,11 @@ yyreduce:
         }
         parseContext.precisionQualifierCheck((yyval.interm.type).loc, (yyval.interm.type).basicType, (yyval.interm.type).qualifier, (yyval.interm.type).hasTypeParameter());
     }
-#line 7384 "glslang_tab.cpp"
+#line 7441 "glslang_tab.cpp"
     break;
 
-  case 145: /* fully_specified_type: type_qualifier type_specifier  */
-#line 1266 "glslang.y"
+  case 149: /* fully_specified_type: type_qualifier type_specifier  */
+#line 1292 "glslang.y"
                                      {
         parseContext.pointerQualifiers((yyvsp[-1].interm.type), (yyvsp[0].interm.type));
         parseContext.globalQualifierFixCheck((yyvsp[-1].interm.type).loc, (yyvsp[-1].interm.type).qualifier, false, &(yyvsp[0].interm.type));
@@ -7410,22 +7467,22 @@ yyreduce:
              (parseContext.language == EShLangFragment && (yyval.interm.type).qualifier.storage == EvqVaryingIn)))
             (yyval.interm.type).qualifier.smooth = true;
     }
-#line 7414 "glslang_tab.cpp"
+#line 7471 "glslang_tab.cpp"
     break;
 
-  case 146: /* invariant_qualifier: INVARIANT  */
-#line 1294 "glslang.y"
+  case 150: /* invariant_qualifier: INVARIANT  */
+#line 1320 "glslang.y"
                 {
         parseContext.globalCheck((yyvsp[0].lex).loc, "invariant");
         parseContext.profileRequires((yyval.interm.type).loc, ENoProfile, 120, 0, "invariant");
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.invariant = true;
     }
-#line 7425 "glslang_tab.cpp"
+#line 7482 "glslang_tab.cpp"
     break;
 
-  case 147: /* interpolation_qualifier: SMOOTH  */
-#line 1303 "glslang.y"
+  case 151: /* interpolation_qualifier: SMOOTH  */
+#line 1329 "glslang.y"
              {
         parseContext.globalCheck((yyvsp[0].lex).loc, "smooth");
         parseContext.profileRequires((yyvsp[0].lex).loc, ENoProfile, 130, 0, "smooth");
@@ -7433,11 +7490,11 @@ yyreduce:
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.smooth = true;
     }
-#line 7437 "glslang_tab.cpp"
+#line 7494 "glslang_tab.cpp"
     break;
 
-  case 148: /* interpolation_qualifier: FLAT  */
-#line 1310 "glslang.y"
+  case 152: /* interpolation_qualifier: FLAT  */
+#line 1336 "glslang.y"
            {
         parseContext.globalCheck((yyvsp[0].lex).loc, "flat");
         parseContext.profileRequires((yyvsp[0].lex).loc, ENoProfile, 130, 0, "flat");
@@ -7445,11 +7502,11 @@ yyreduce:
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.flat = true;
     }
-#line 7449 "glslang_tab.cpp"
+#line 7506 "glslang_tab.cpp"
     break;
 
-  case 149: /* interpolation_qualifier: NOPERSPECTIVE  */
-#line 1317 "glslang.y"
+  case 153: /* interpolation_qualifier: NOPERSPECTIVE  */
+#line 1343 "glslang.y"
                     {
         parseContext.globalCheck((yyvsp[0].lex).loc, "noperspective");
         parseContext.profileRequires((yyvsp[0].lex).loc, EEsProfile, 0, E_GL_NV_shader_noperspective_interpolation, "noperspective");
@@ -7457,11 +7514,11 @@ yyreduce:
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.nopersp = true;
     }
-#line 7461 "glslang_tab.cpp"
+#line 7518 "glslang_tab.cpp"
     break;
 
-  case 150: /* interpolation_qualifier: EXPLICITINTERPAMD  */
-#line 1324 "glslang.y"
+  case 154: /* interpolation_qualifier: EXPLICITINTERPAMD  */
+#line 1350 "glslang.y"
                         {
         parseContext.globalCheck((yyvsp[0].lex).loc, "__explicitInterpAMD");
         parseContext.profileRequires((yyvsp[0].lex).loc, ECoreProfile, 450, E_GL_AMD_shader_explicit_vertex_parameter, "explicit interpolation");
@@ -7469,11 +7526,11 @@ yyreduce:
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.explicitInterp = true;
     }
-#line 7473 "glslang_tab.cpp"
+#line 7530 "glslang_tab.cpp"
     break;
 
-  case 151: /* interpolation_qualifier: PERVERTEXNV  */
-#line 1331 "glslang.y"
+  case 155: /* interpolation_qualifier: PERVERTEXNV  */
+#line 1357 "glslang.y"
                   {
         parseContext.globalCheck((yyvsp[0].lex).loc, "pervertexNV");
         parseContext.profileRequires((yyvsp[0].lex).loc, ECoreProfile, 0, E_GL_NV_fragment_shader_barycentric, "fragment shader barycentric");
@@ -7482,11 +7539,11 @@ yyreduce:
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.pervertexNV = true;
     }
-#line 7486 "glslang_tab.cpp"
+#line 7543 "glslang_tab.cpp"
     break;
 
-  case 152: /* interpolation_qualifier: PERVERTEXEXT  */
-#line 1339 "glslang.y"
+  case 156: /* interpolation_qualifier: PERVERTEXEXT  */
+#line 1365 "glslang.y"
                    {
         parseContext.globalCheck((yyvsp[0].lex).loc, "pervertexEXT");
         parseContext.profileRequires((yyvsp[0].lex).loc, ECoreProfile, 0, E_GL_EXT_fragment_shader_barycentric, "fragment shader barycentric");
@@ -7495,11 +7552,11 @@ yyreduce:
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.pervertexEXT = true;
     }
-#line 7499 "glslang_tab.cpp"
+#line 7556 "glslang_tab.cpp"
     break;
 
-  case 153: /* interpolation_qualifier: PERPRIMITIVENV  */
-#line 1347 "glslang.y"
+  case 157: /* interpolation_qualifier: PERPRIMITIVENV  */
+#line 1373 "glslang.y"
                      {
         // No need for profile version or extension check. Shader stage already checks both.
         parseContext.globalCheck((yyvsp[0].lex).loc, "perprimitiveNV");
@@ -7510,11 +7567,11 @@ yyreduce:
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.perPrimitiveNV = true;
     }
-#line 7514 "glslang_tab.cpp"
+#line 7571 "glslang_tab.cpp"
     break;
 
-  case 154: /* interpolation_qualifier: PERPRIMITIVEEXT  */
-#line 1357 "glslang.y"
+  case 158: /* interpolation_qualifier: PERPRIMITIVEEXT  */
+#line 1383 "glslang.y"
                       {
         // No need for profile version or extension check. Shader stage already checks both.
         parseContext.globalCheck((yyvsp[0].lex).loc, "perprimitiveEXT");
@@ -7525,11 +7582,11 @@ yyreduce:
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.perPrimitiveNV = true;
     }
-#line 7529 "glslang_tab.cpp"
+#line 7586 "glslang_tab.cpp"
     break;
 
-  case 155: /* interpolation_qualifier: PERVIEWNV  */
-#line 1367 "glslang.y"
+  case 159: /* interpolation_qualifier: PERVIEWNV  */
+#line 1393 "glslang.y"
                 {
         // No need for profile version or extension check. Shader stage already checks both.
         parseContext.globalCheck((yyvsp[0].lex).loc, "perviewNV");
@@ -7537,11 +7594,11 @@ yyreduce:
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.perViewNV = true;
     }
-#line 7541 "glslang_tab.cpp"
+#line 7598 "glslang_tab.cpp"
     break;
 
-  case 156: /* interpolation_qualifier: PERTASKNV  */
-#line 1374 "glslang.y"
+  case 160: /* interpolation_qualifier: PERTASKNV  */
+#line 1400 "glslang.y"
                 {
         // No need for profile version or extension check. Shader stage already checks both.
         parseContext.globalCheck((yyvsp[0].lex).loc, "taskNV");
@@ -7549,66 +7606,66 @@ yyreduce:
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.perTaskNV = true;
     }
-#line 7553 "glslang_tab.cpp"
+#line 7610 "glslang_tab.cpp"
     break;
 
-  case 157: /* layout_qualifier: LAYOUT LEFT_PAREN layout_qualifier_id_list RIGHT_PAREN  */
-#line 1384 "glslang.y"
+  case 161: /* layout_qualifier: LAYOUT LEFT_PAREN layout_qualifier_id_list RIGHT_PAREN  */
+#line 1410 "glslang.y"
                                                              {
         (yyval.interm.type) = (yyvsp[-1].interm.type);
     }
-#line 7561 "glslang_tab.cpp"
+#line 7618 "glslang_tab.cpp"
     break;
 
-  case 158: /* layout_qualifier_id_list: layout_qualifier_id  */
-#line 1390 "glslang.y"
+  case 162: /* layout_qualifier_id_list: layout_qualifier_id  */
+#line 1416 "glslang.y"
                           {
         (yyval.interm.type) = (yyvsp[0].interm.type);
     }
-#line 7569 "glslang_tab.cpp"
+#line 7626 "glslang_tab.cpp"
     break;
 
-  case 159: /* layout_qualifier_id_list: layout_qualifier_id_list COMMA layout_qualifier_id  */
-#line 1393 "glslang.y"
+  case 163: /* layout_qualifier_id_list: layout_qualifier_id_list COMMA layout_qualifier_id  */
+#line 1419 "glslang.y"
                                                          {
         (yyval.interm.type) = (yyvsp[-2].interm.type);
         parseContext.checkRepeatedLocalSize((yyvsp[0].interm.type).loc, (yyval.interm.type).shaderQualifiers, (yyvsp[0].interm.type).shaderQualifiers);
         (yyval.interm.type).shaderQualifiers.merge((yyvsp[0].interm.type).shaderQualifiers);
         parseContext.mergeObjectLayoutQualifiers((yyval.interm.type).qualifier, (yyvsp[0].interm.type).qualifier, false);
     }
-#line 7580 "glslang_tab.cpp"
+#line 7637 "glslang_tab.cpp"
     break;
 
-  case 160: /* layout_qualifier_id: IDENTIFIER  */
-#line 1401 "glslang.y"
+  case 164: /* layout_qualifier_id: IDENTIFIER  */
+#line 1427 "glslang.y"
                  {
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         parseContext.setLayoutQualifier((yyvsp[0].lex).loc, (yyval.interm.type), *(yyvsp[0].lex).string);
     }
-#line 7589 "glslang_tab.cpp"
+#line 7646 "glslang_tab.cpp"
     break;
 
-  case 161: /* layout_qualifier_id: IDENTIFIER EQUAL assignment_expression  */
-#line 1405 "glslang.y"
+  case 165: /* layout_qualifier_id: IDENTIFIER EQUAL assignment_expression  */
+#line 1431 "glslang.y"
                                              {
         (yyval.interm.type).init((yyvsp[-2].lex).loc);
         parseContext.setLayoutQualifier((yyvsp[-2].lex).loc, (yyval.interm.type), *(yyvsp[-2].lex).string, (yyvsp[0].interm.intermTypedNode));
     }
-#line 7598 "glslang_tab.cpp"
+#line 7655 "glslang_tab.cpp"
     break;
 
-  case 162: /* layout_qualifier_id: SHARED  */
-#line 1409 "glslang.y"
+  case 166: /* layout_qualifier_id: SHARED  */
+#line 1435 "glslang.y"
              { // because "shared" is both an identifier and a keyword
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         TString strShared("shared");
         parseContext.setLayoutQualifier((yyvsp[0].lex).loc, (yyval.interm.type), strShared);
     }
-#line 7608 "glslang_tab.cpp"
+#line 7665 "glslang_tab.cpp"
     break;
 
-  case 163: /* precise_qualifier: PRECISE  */
-#line 1417 "glslang.y"
+  case 167: /* precise_qualifier: PRECISE  */
+#line 1443 "glslang.y"
               {
         parseContext.profileRequires((yyval.interm.type).loc, ECoreProfile | ECompatibilityProfile, 400, E_GL_ARB_gpu_shader5, "precise");
         parseContext.profileRequires((yyvsp[0].lex).loc, EEsProfile, 320, Num_AEP_gpu_shader5, AEP_gpu_shader5, "precise");
@@ -7616,19 +7673,19 @@ yyreduce:
         (yyval.interm.type).qualifier.noContraction = true;
         parseContext.intermediate.setUsePrecise();
     }
-#line 7620 "glslang_tab.cpp"
+#line 7677 "glslang_tab.cpp"
     break;
 
-  case 164: /* type_qualifier: single_type_qualifier  */
-#line 1427 "glslang.y"
+  case 168: /* type_qualifier: single_type_qualifier  */
+#line 1453 "glslang.y"
                             {
         (yyval.interm.type) = (yyvsp[0].interm.type);
     }
-#line 7628 "glslang_tab.cpp"
+#line 7685 "glslang_tab.cpp"
     break;
 
-  case 165: /* type_qualifier: type_qualifier single_type_qualifier  */
-#line 1430 "glslang.y"
+  case 169: /* type_qualifier: type_qualifier single_type_qualifier  */
+#line 1456 "glslang.y"
                                            {
         (yyval.interm.type) = (yyvsp[-1].interm.type);
         if ((yyval.interm.type).basicType == EbtVoid)
@@ -7637,151 +7694,151 @@ yyreduce:
         (yyval.interm.type).shaderQualifiers.merge((yyvsp[0].interm.type).shaderQualifiers);
         parseContext.mergeQualifiers((yyval.interm.type).loc, (yyval.interm.type).qualifier, (yyvsp[0].interm.type).qualifier, false);
     }
-#line 7641 "glslang_tab.cpp"
+#line 7698 "glslang_tab.cpp"
     break;
 
-  case 166: /* single_type_qualifier: storage_qualifier  */
-#line 1441 "glslang.y"
+  case 170: /* single_type_qualifier: storage_qualifier  */
+#line 1467 "glslang.y"
                         {
         (yyval.interm.type) = (yyvsp[0].interm.type);
     }
-#line 7649 "glslang_tab.cpp"
+#line 7706 "glslang_tab.cpp"
     break;
 
-  case 167: /* single_type_qualifier: layout_qualifier  */
-#line 1444 "glslang.y"
+  case 171: /* single_type_qualifier: layout_qualifier  */
+#line 1470 "glslang.y"
                        {
         (yyval.interm.type) = (yyvsp[0].interm.type);
     }
-#line 7657 "glslang_tab.cpp"
+#line 7714 "glslang_tab.cpp"
     break;
 
-  case 168: /* single_type_qualifier: precision_qualifier  */
-#line 1447 "glslang.y"
+  case 172: /* single_type_qualifier: precision_qualifier  */
+#line 1473 "glslang.y"
                           {
         parseContext.checkPrecisionQualifier((yyvsp[0].interm.type).loc, (yyvsp[0].interm.type).qualifier.precision);
         (yyval.interm.type) = (yyvsp[0].interm.type);
     }
-#line 7666 "glslang_tab.cpp"
+#line 7723 "glslang_tab.cpp"
     break;
 
-  case 169: /* single_type_qualifier: interpolation_qualifier  */
-#line 1451 "glslang.y"
+  case 173: /* single_type_qualifier: interpolation_qualifier  */
+#line 1477 "glslang.y"
                               {
         // allow inheritance of storage qualifier from block declaration
         (yyval.interm.type) = (yyvsp[0].interm.type);
     }
-#line 7675 "glslang_tab.cpp"
+#line 7732 "glslang_tab.cpp"
     break;
 
-  case 170: /* single_type_qualifier: invariant_qualifier  */
-#line 1455 "glslang.y"
+  case 174: /* single_type_qualifier: invariant_qualifier  */
+#line 1481 "glslang.y"
                           {
         // allow inheritance of storage qualifier from block declaration
         (yyval.interm.type) = (yyvsp[0].interm.type);
     }
-#line 7684 "glslang_tab.cpp"
+#line 7741 "glslang_tab.cpp"
     break;
 
-  case 171: /* single_type_qualifier: precise_qualifier  */
-#line 1459 "glslang.y"
+  case 175: /* single_type_qualifier: precise_qualifier  */
+#line 1485 "glslang.y"
                         {
         // allow inheritance of storage qualifier from block declaration
         (yyval.interm.type) = (yyvsp[0].interm.type);
     }
-#line 7693 "glslang_tab.cpp"
+#line 7750 "glslang_tab.cpp"
     break;
 
-  case 172: /* single_type_qualifier: non_uniform_qualifier  */
-#line 1463 "glslang.y"
+  case 176: /* single_type_qualifier: non_uniform_qualifier  */
+#line 1489 "glslang.y"
                             {
         (yyval.interm.type) = (yyvsp[0].interm.type);
     }
-#line 7701 "glslang_tab.cpp"
+#line 7758 "glslang_tab.cpp"
     break;
 
-  case 173: /* single_type_qualifier: spirv_storage_class_qualifier  */
-#line 1466 "glslang.y"
+  case 177: /* single_type_qualifier: spirv_storage_class_qualifier  */
+#line 1492 "glslang.y"
                                     {
         parseContext.globalCheck((yyvsp[0].interm.type).loc, "spirv_storage_class");
         parseContext.requireExtensions((yyvsp[0].interm.type).loc, 1, &E_GL_EXT_spirv_intrinsics, "SPIR-V storage class qualifier");
         (yyval.interm.type) = (yyvsp[0].interm.type);
     }
-#line 7711 "glslang_tab.cpp"
+#line 7768 "glslang_tab.cpp"
     break;
 
-  case 174: /* single_type_qualifier: spirv_decorate_qualifier  */
-#line 1471 "glslang.y"
+  case 178: /* single_type_qualifier: spirv_decorate_qualifier  */
+#line 1497 "glslang.y"
                                {
         parseContext.requireExtensions((yyvsp[0].interm.type).loc, 1, &E_GL_EXT_spirv_intrinsics, "SPIR-V decorate qualifier");
         (yyval.interm.type) = (yyvsp[0].interm.type);
     }
-#line 7720 "glslang_tab.cpp"
+#line 7777 "glslang_tab.cpp"
     break;
 
-  case 175: /* single_type_qualifier: SPIRV_BY_REFERENCE  */
-#line 1475 "glslang.y"
+  case 179: /* single_type_qualifier: SPIRV_BY_REFERENCE  */
+#line 1501 "glslang.y"
                          {
         parseContext.requireExtensions((yyvsp[0].lex).loc, 1, &E_GL_EXT_spirv_intrinsics, "spirv_by_reference");
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.setSpirvByReference();
     }
-#line 7730 "glslang_tab.cpp"
+#line 7787 "glslang_tab.cpp"
     break;
 
-  case 176: /* single_type_qualifier: SPIRV_LITERAL  */
-#line 1480 "glslang.y"
+  case 180: /* single_type_qualifier: SPIRV_LITERAL  */
+#line 1506 "glslang.y"
                     {
         parseContext.requireExtensions((yyvsp[0].lex).loc, 1, &E_GL_EXT_spirv_intrinsics, "spirv_by_literal");
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.setSpirvLiteral();
     }
-#line 7740 "glslang_tab.cpp"
+#line 7797 "glslang_tab.cpp"
     break;
 
-  case 177: /* storage_qualifier: CONST  */
-#line 1488 "glslang.y"
+  case 181: /* storage_qualifier: CONST  */
+#line 1514 "glslang.y"
             {
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.storage = EvqConst;  // will later turn into EvqConstReadOnly, if the initializer is not constant
     }
-#line 7749 "glslang_tab.cpp"
+#line 7806 "glslang_tab.cpp"
     break;
 
-  case 178: /* storage_qualifier: INOUT  */
-#line 1492 "glslang.y"
+  case 182: /* storage_qualifier: INOUT  */
+#line 1518 "glslang.y"
             {
         parseContext.globalCheck((yyvsp[0].lex).loc, "inout");
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.storage = EvqInOut;
     }
-#line 7759 "glslang_tab.cpp"
+#line 7816 "glslang_tab.cpp"
     break;
 
-  case 179: /* storage_qualifier: IN  */
-#line 1497 "glslang.y"
+  case 183: /* storage_qualifier: IN  */
+#line 1523 "glslang.y"
          {
         parseContext.globalCheck((yyvsp[0].lex).loc, "in");
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         // whether this is a parameter "in" or a pipeline "in" will get sorted out a bit later
         (yyval.interm.type).qualifier.storage = EvqIn;
     }
-#line 7770 "glslang_tab.cpp"
+#line 7827 "glslang_tab.cpp"
     break;
 
-  case 180: /* storage_qualifier: OUT  */
-#line 1503 "glslang.y"
+  case 184: /* storage_qualifier: OUT  */
+#line 1529 "glslang.y"
           {
         parseContext.globalCheck((yyvsp[0].lex).loc, "out");
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         // whether this is a parameter "out" or a pipeline "out" will get sorted out a bit later
         (yyval.interm.type).qualifier.storage = EvqOut;
     }
-#line 7781 "glslang_tab.cpp"
+#line 7838 "glslang_tab.cpp"
     break;
 
-  case 181: /* storage_qualifier: CENTROID  */
-#line 1509 "glslang.y"
+  case 185: /* storage_qualifier: CENTROID  */
+#line 1535 "glslang.y"
                {
         parseContext.profileRequires((yyvsp[0].lex).loc, ENoProfile, 120, 0, "centroid");
         parseContext.profileRequires((yyvsp[0].lex).loc, EEsProfile, 300, 0, "centroid");
@@ -7789,31 +7846,31 @@ yyreduce:
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.centroid = true;
     }
-#line 7793 "glslang_tab.cpp"
+#line 7850 "glslang_tab.cpp"
     break;
 
-  case 182: /* storage_qualifier: UNIFORM  */
-#line 1516 "glslang.y"
+  case 186: /* storage_qualifier: UNIFORM  */
+#line 1542 "glslang.y"
               {
         parseContext.globalCheck((yyvsp[0].lex).loc, "uniform");
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.storage = EvqUniform;
     }
-#line 7803 "glslang_tab.cpp"
+#line 7860 "glslang_tab.cpp"
     break;
 
-  case 183: /* storage_qualifier: TILEIMAGEEXT  */
-#line 1521 "glslang.y"
+  case 187: /* storage_qualifier: TILEIMAGEEXT  */
+#line 1547 "glslang.y"
                    {
         parseContext.globalCheck((yyvsp[0].lex).loc, "tileImageEXT");
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.storage = EvqTileImageEXT;
     }
-#line 7813 "glslang_tab.cpp"
+#line 7870 "glslang_tab.cpp"
     break;
 
-  case 184: /* storage_qualifier: SHARED  */
-#line 1526 "glslang.y"
+  case 188: /* storage_qualifier: SHARED  */
+#line 1552 "glslang.y"
              {
         parseContext.globalCheck((yyvsp[0].lex).loc, "shared");
         parseContext.profileRequires((yyvsp[0].lex).loc, ECoreProfile | ECompatibilityProfile, 430, E_GL_ARB_compute_shader, "shared");
@@ -7822,21 +7879,21 @@ yyreduce:
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.storage = EvqShared;
     }
-#line 7826 "glslang_tab.cpp"
+#line 7883 "glslang_tab.cpp"
     break;
 
-  case 185: /* storage_qualifier: BUFFER  */
-#line 1534 "glslang.y"
+  case 189: /* storage_qualifier: BUFFER  */
+#line 1560 "glslang.y"
              {
         parseContext.globalCheck((yyvsp[0].lex).loc, "buffer");
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.storage = EvqBuffer;
     }
-#line 7836 "glslang_tab.cpp"
+#line 7893 "glslang_tab.cpp"
     break;
 
-  case 186: /* storage_qualifier: ATTRIBUTE  */
-#line 1539 "glslang.y"
+  case 190: /* storage_qualifier: ATTRIBUTE  */
+#line 1565 "glslang.y"
                 {
         parseContext.requireStage((yyvsp[0].lex).loc, EShLangVertex, "attribute");
         parseContext.checkDeprecated((yyvsp[0].lex).loc, ECoreProfile, 130, "attribute");
@@ -7849,11 +7906,11 @@ yyreduce:
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.storage = EvqVaryingIn;
     }
-#line 7853 "glslang_tab.cpp"
+#line 7910 "glslang_tab.cpp"
     break;
 
-  case 187: /* storage_qualifier: VARYING  */
-#line 1551 "glslang.y"
+  case 191: /* storage_qualifier: VARYING  */
+#line 1577 "glslang.y"
               {
         parseContext.checkDeprecated((yyvsp[0].lex).loc, ENoProfile, 130, "varying");
         parseContext.checkDeprecated((yyvsp[0].lex).loc, ECoreProfile, 130, "varying");
@@ -7868,11 +7925,11 @@ yyreduce:
         else
             (yyval.interm.type).qualifier.storage = EvqVaryingIn;
     }
-#line 7872 "glslang_tab.cpp"
+#line 7929 "glslang_tab.cpp"
     break;
 
-  case 188: /* storage_qualifier: PATCH  */
-#line 1565 "glslang.y"
+  case 192: /* storage_qualifier: PATCH  */
+#line 1591 "glslang.y"
             {
         parseContext.globalCheck((yyvsp[0].lex).loc, "patch");
         if (parseContext.language != EShLangGeometry ||
@@ -7881,41 +7938,41 @@ yyreduce:
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.patch = true;
     }
-#line 7885 "glslang_tab.cpp"
+#line 7942 "glslang_tab.cpp"
     break;
 
-  case 189: /* storage_qualifier: SAMPLE  */
-#line 1573 "glslang.y"
+  case 193: /* storage_qualifier: SAMPLE  */
+#line 1599 "glslang.y"
              {
         parseContext.globalCheck((yyvsp[0].lex).loc, "sample");
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.sample = true;
     }
-#line 7895 "glslang_tab.cpp"
+#line 7952 "glslang_tab.cpp"
     break;
 
-  case 190: /* storage_qualifier: RESOURCEHEAP  */
-#line 1578 "glslang.y"
+  case 194: /* storage_qualifier: RESOURCEHEAP  */
+#line 1604 "glslang.y"
                    {
         parseContext.globalCheck((yyvsp[0].lex).loc, "resourceHeap");
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.storage = EvqResourceHeap;
     }
-#line 7905 "glslang_tab.cpp"
+#line 7962 "glslang_tab.cpp"
     break;
 
-  case 191: /* storage_qualifier: SAMPLERHEAP  */
-#line 1583 "glslang.y"
+  case 195: /* storage_qualifier: SAMPLERHEAP  */
+#line 1609 "glslang.y"
                   {
         parseContext.globalCheck((yyvsp[0].lex).loc, "samplerHeap");
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.storage = EvqSamplerHeap;
     }
-#line 7915 "glslang_tab.cpp"
+#line 7972 "glslang_tab.cpp"
     break;
 
-  case 192: /* storage_qualifier: HITATTRNV  */
-#line 1588 "glslang.y"
+  case 196: /* storage_qualifier: HITATTRNV  */
+#line 1614 "glslang.y"
                 {
         parseContext.globalCheck((yyvsp[0].lex).loc, "hitAttributeNV");
         parseContext.requireStage((yyvsp[0].lex).loc, (EShLanguageMask)(EShLangIntersectMask | EShLangClosestHitMask
@@ -7924,11 +7981,11 @@ yyreduce:
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.storage = EvqHitAttr;
     }
-#line 7928 "glslang_tab.cpp"
+#line 7985 "glslang_tab.cpp"
     break;
 
-  case 193: /* storage_qualifier: HITOBJECTATTRNV  */
-#line 1596 "glslang.y"
+  case 197: /* storage_qualifier: HITOBJECTATTRNV  */
+#line 1622 "glslang.y"
                       {
         parseContext.globalCheck((yyvsp[0].lex).loc, "hitAttributeNV");
         parseContext.requireStage((yyvsp[0].lex).loc, (EShLanguageMask)(EShLangRayGenMask | EShLangClosestHitMask
@@ -7937,11 +7994,11 @@ yyreduce:
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.storage = EvqHitObjectAttrNV;
     }
-#line 7941 "glslang_tab.cpp"
+#line 7998 "glslang_tab.cpp"
     break;
 
-  case 194: /* storage_qualifier: HITOBJECTATTREXT  */
-#line 1604 "glslang.y"
+  case 198: /* storage_qualifier: HITOBJECTATTREXT  */
+#line 1630 "glslang.y"
                        {
         parseContext.globalCheck((yyvsp[0].lex).loc, "hitAttributeEXT");
         parseContext.requireStage((yyvsp[0].lex).loc, (EShLanguageMask)(EShLangRayGenMask | EShLangClosestHitMask
@@ -7950,11 +8007,11 @@ yyreduce:
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.storage = EvqHitObjectAttrEXT;
     }
-#line 7954 "glslang_tab.cpp"
+#line 8011 "glslang_tab.cpp"
     break;
 
-  case 195: /* storage_qualifier: HITATTREXT  */
-#line 1612 "glslang.y"
+  case 199: /* storage_qualifier: HITATTREXT  */
+#line 1638 "glslang.y"
                  {
         parseContext.globalCheck((yyvsp[0].lex).loc, "hitAttributeEXT");
         parseContext.requireStage((yyvsp[0].lex).loc, (EShLanguageMask)(EShLangIntersectMask | EShLangClosestHitMask
@@ -7963,11 +8020,11 @@ yyreduce:
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.storage = EvqHitAttr;
     }
-#line 7967 "glslang_tab.cpp"
+#line 8024 "glslang_tab.cpp"
     break;
 
-  case 196: /* storage_qualifier: PAYLOADNV  */
-#line 1620 "glslang.y"
+  case 200: /* storage_qualifier: PAYLOADNV  */
+#line 1646 "glslang.y"
                 {
         parseContext.globalCheck((yyvsp[0].lex).loc, "rayPayloadNV");
         parseContext.requireStage((yyvsp[0].lex).loc, (EShLanguageMask)(EShLangRayGenMask | EShLangClosestHitMask |
@@ -7976,11 +8033,11 @@ yyreduce:
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.storage = EvqPayload;
     }
-#line 7980 "glslang_tab.cpp"
+#line 8037 "glslang_tab.cpp"
     break;
 
-  case 197: /* storage_qualifier: PAYLOADEXT  */
-#line 1628 "glslang.y"
+  case 201: /* storage_qualifier: PAYLOADEXT  */
+#line 1654 "glslang.y"
                  {
         parseContext.globalCheck((yyvsp[0].lex).loc, "rayPayloadEXT");
         parseContext.requireStage((yyvsp[0].lex).loc, (EShLanguageMask)(EShLangRayGenMask | EShLangClosestHitMask |
@@ -7989,11 +8046,11 @@ yyreduce:
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.storage = EvqPayload;
     }
-#line 7993 "glslang_tab.cpp"
+#line 8050 "glslang_tab.cpp"
     break;
 
-  case 198: /* storage_qualifier: PAYLOADINNV  */
-#line 1636 "glslang.y"
+  case 202: /* storage_qualifier: PAYLOADINNV  */
+#line 1662 "glslang.y"
                   {
         parseContext.globalCheck((yyvsp[0].lex).loc, "rayPayloadInNV");
         parseContext.requireStage((yyvsp[0].lex).loc, (EShLanguageMask)(EShLangClosestHitMask |
@@ -8002,11 +8059,11 @@ yyreduce:
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.storage = EvqPayloadIn;
     }
-#line 8006 "glslang_tab.cpp"
+#line 8063 "glslang_tab.cpp"
     break;
 
-  case 199: /* storage_qualifier: PAYLOADINEXT  */
-#line 1644 "glslang.y"
+  case 203: /* storage_qualifier: PAYLOADINEXT  */
+#line 1670 "glslang.y"
                    {
         parseContext.globalCheck((yyvsp[0].lex).loc, "rayPayloadInEXT");
         parseContext.requireStage((yyvsp[0].lex).loc, (EShLanguageMask)(EShLangClosestHitMask |
@@ -8015,11 +8072,11 @@ yyreduce:
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.storage = EvqPayloadIn;
     }
-#line 8019 "glslang_tab.cpp"
+#line 8076 "glslang_tab.cpp"
     break;
 
-  case 200: /* storage_qualifier: CALLDATANV  */
-#line 1652 "glslang.y"
+  case 204: /* storage_qualifier: CALLDATANV  */
+#line 1678 "glslang.y"
                  {
         parseContext.globalCheck((yyvsp[0].lex).loc, "callableDataNV");
         parseContext.requireStage((yyvsp[0].lex).loc, (EShLanguageMask)(EShLangRayGenMask |
@@ -8028,11 +8085,11 @@ yyreduce:
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.storage = EvqCallableData;
     }
-#line 8032 "glslang_tab.cpp"
+#line 8089 "glslang_tab.cpp"
     break;
 
-  case 201: /* storage_qualifier: CALLDATAEXT  */
-#line 1660 "glslang.y"
+  case 205: /* storage_qualifier: CALLDATAEXT  */
+#line 1686 "glslang.y"
                   {
         parseContext.globalCheck((yyvsp[0].lex).loc, "callableDataEXT");
         parseContext.requireStage((yyvsp[0].lex).loc, (EShLanguageMask)(EShLangRayGenMask |
@@ -8041,11 +8098,11 @@ yyreduce:
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.storage = EvqCallableData;
     }
-#line 8045 "glslang_tab.cpp"
+#line 8102 "glslang_tab.cpp"
     break;
 
-  case 202: /* storage_qualifier: CALLDATAINNV  */
-#line 1668 "glslang.y"
+  case 206: /* storage_qualifier: CALLDATAINNV  */
+#line 1694 "glslang.y"
                    {
         parseContext.globalCheck((yyvsp[0].lex).loc, "callableDataInNV");
         parseContext.requireStage((yyvsp[0].lex).loc, (EShLanguageMask)(EShLangCallableMask), "callableDataInNV");
@@ -8053,11 +8110,11 @@ yyreduce:
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.storage = EvqCallableDataIn;
     }
-#line 8057 "glslang_tab.cpp"
+#line 8114 "glslang_tab.cpp"
     break;
 
-  case 203: /* storage_qualifier: CALLDATAINEXT  */
-#line 1675 "glslang.y"
+  case 207: /* storage_qualifier: CALLDATAINEXT  */
+#line 1701 "glslang.y"
                     {
         parseContext.globalCheck((yyvsp[0].lex).loc, "callableDataInEXT");
         parseContext.requireStage((yyvsp[0].lex).loc, (EShLanguageMask)(EShLangCallableMask), "callableDataInEXT");
@@ -8065,147 +8122,147 @@ yyreduce:
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.storage = EvqCallableDataIn;
     }
-#line 8069 "glslang_tab.cpp"
+#line 8126 "glslang_tab.cpp"
     break;
 
-  case 204: /* storage_qualifier: COHERENT  */
-#line 1682 "glslang.y"
+  case 208: /* storage_qualifier: COHERENT  */
+#line 1708 "glslang.y"
                {
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.coherent = true;
     }
-#line 8078 "glslang_tab.cpp"
+#line 8135 "glslang_tab.cpp"
     break;
 
-  case 205: /* storage_qualifier: DEVICECOHERENT  */
-#line 1686 "glslang.y"
+  case 209: /* storage_qualifier: DEVICECOHERENT  */
+#line 1712 "glslang.y"
                      {
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         parseContext.requireExtensions((yyvsp[0].lex).loc, 1, &E_GL_KHR_memory_scope_semantics, "devicecoherent");
         (yyval.interm.type).qualifier.devicecoherent = true;
     }
-#line 8088 "glslang_tab.cpp"
+#line 8145 "glslang_tab.cpp"
     break;
 
-  case 206: /* storage_qualifier: QUEUEFAMILYCOHERENT  */
-#line 1691 "glslang.y"
+  case 210: /* storage_qualifier: QUEUEFAMILYCOHERENT  */
+#line 1717 "glslang.y"
                           {
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         parseContext.requireExtensions((yyvsp[0].lex).loc, 1, &E_GL_KHR_memory_scope_semantics, "queuefamilycoherent");
         (yyval.interm.type).qualifier.queuefamilycoherent = true;
     }
-#line 8098 "glslang_tab.cpp"
+#line 8155 "glslang_tab.cpp"
     break;
 
-  case 207: /* storage_qualifier: WORKGROUPCOHERENT  */
-#line 1696 "glslang.y"
+  case 211: /* storage_qualifier: WORKGROUPCOHERENT  */
+#line 1722 "glslang.y"
                         {
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         parseContext.requireExtensions((yyvsp[0].lex).loc, 1, &E_GL_KHR_memory_scope_semantics, "workgroupcoherent");
         (yyval.interm.type).qualifier.workgroupcoherent = true;
     }
-#line 8108 "glslang_tab.cpp"
+#line 8165 "glslang_tab.cpp"
     break;
 
-  case 208: /* storage_qualifier: SUBGROUPCOHERENT  */
-#line 1701 "glslang.y"
+  case 212: /* storage_qualifier: SUBGROUPCOHERENT  */
+#line 1727 "glslang.y"
                        {
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         parseContext.requireExtensions((yyvsp[0].lex).loc, 1, &E_GL_KHR_memory_scope_semantics, "subgroupcoherent");
         (yyval.interm.type).qualifier.subgroupcoherent = true;
     }
-#line 8118 "glslang_tab.cpp"
+#line 8175 "glslang_tab.cpp"
     break;
 
-  case 209: /* storage_qualifier: NONPRIVATE  */
-#line 1706 "glslang.y"
+  case 213: /* storage_qualifier: NONPRIVATE  */
+#line 1732 "glslang.y"
                  {
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         parseContext.requireExtensions((yyvsp[0].lex).loc, 1, &E_GL_KHR_memory_scope_semantics, "nonprivate");
         (yyval.interm.type).qualifier.nonprivate = true;
     }
-#line 8128 "glslang_tab.cpp"
+#line 8185 "glslang_tab.cpp"
     break;
 
-  case 210: /* storage_qualifier: SHADERCALLCOHERENT  */
-#line 1711 "glslang.y"
+  case 214: /* storage_qualifier: SHADERCALLCOHERENT  */
+#line 1737 "glslang.y"
                          {
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         parseContext.requireExtensions((yyvsp[0].lex).loc, 1, &E_GL_EXT_ray_tracing, "shadercallcoherent");
         (yyval.interm.type).qualifier.shadercallcoherent = true;
     }
-#line 8138 "glslang_tab.cpp"
+#line 8195 "glslang_tab.cpp"
     break;
 
-  case 211: /* storage_qualifier: VOLATILE  */
-#line 1716 "glslang.y"
+  case 215: /* storage_qualifier: VOLATILE  */
+#line 1742 "glslang.y"
                {
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.volatil = true;
     }
-#line 8147 "glslang_tab.cpp"
+#line 8204 "glslang_tab.cpp"
     break;
 
-  case 212: /* storage_qualifier: RESTRICT  */
-#line 1720 "glslang.y"
+  case 216: /* storage_qualifier: RESTRICT  */
+#line 1746 "glslang.y"
                {
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.restrict = true;
     }
-#line 8156 "glslang_tab.cpp"
+#line 8213 "glslang_tab.cpp"
     break;
 
-  case 213: /* storage_qualifier: READONLY  */
-#line 1724 "glslang.y"
+  case 217: /* storage_qualifier: READONLY  */
+#line 1750 "glslang.y"
                {
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.readonly = true;
     }
-#line 8165 "glslang_tab.cpp"
+#line 8222 "glslang_tab.cpp"
     break;
 
-  case 214: /* storage_qualifier: WRITEONLY  */
-#line 1728 "glslang.y"
+  case 218: /* storage_qualifier: WRITEONLY  */
+#line 1754 "glslang.y"
                 {
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.writeonly = true;
     }
-#line 8174 "glslang_tab.cpp"
+#line 8231 "glslang_tab.cpp"
     break;
 
-  case 215: /* storage_qualifier: NONTEMPORAL  */
-#line 1732 "glslang.y"
+  case 219: /* storage_qualifier: NONTEMPORAL  */
+#line 1758 "glslang.y"
                   {
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.nontemporal  = true;
     }
-#line 8183 "glslang_tab.cpp"
+#line 8240 "glslang_tab.cpp"
     break;
 
-  case 216: /* storage_qualifier: SUBROUTINE  */
-#line 1736 "glslang.y"
+  case 220: /* storage_qualifier: SUBROUTINE  */
+#line 1762 "glslang.y"
                  {
         parseContext.spvRemoved((yyvsp[0].lex).loc, "subroutine");
         parseContext.globalCheck((yyvsp[0].lex).loc, "subroutine");
         parseContext.unimplemented((yyvsp[0].lex).loc, "subroutine");
         (yyval.interm.type).init((yyvsp[0].lex).loc);
     }
-#line 8194 "glslang_tab.cpp"
+#line 8251 "glslang_tab.cpp"
     break;
 
-  case 217: /* storage_qualifier: SUBROUTINE LEFT_PAREN type_name_list RIGHT_PAREN  */
-#line 1742 "glslang.y"
+  case 221: /* storage_qualifier: SUBROUTINE LEFT_PAREN type_name_list RIGHT_PAREN  */
+#line 1768 "glslang.y"
                                                        {
         parseContext.spvRemoved((yyvsp[-3].lex).loc, "subroutine");
         parseContext.globalCheck((yyvsp[-3].lex).loc, "subroutine");
         parseContext.unimplemented((yyvsp[-3].lex).loc, "subroutine");
         (yyval.interm.type).init((yyvsp[-3].lex).loc);
     }
-#line 8205 "glslang_tab.cpp"
+#line 8262 "glslang_tab.cpp"
     break;
 
-  case 218: /* storage_qualifier: TASKPAYLOADWORKGROUPEXT  */
-#line 1748 "glslang.y"
+  case 222: /* storage_qualifier: TASKPAYLOADWORKGROUPEXT  */
+#line 1774 "glslang.y"
                               {
         // No need for profile version or extension check. Shader stage already checks both.
         parseContext.globalCheck((yyvsp[0].lex).loc, "taskPayloadSharedEXT");
@@ -8213,38 +8270,38 @@ yyreduce:
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.storage = EvqtaskPayloadSharedEXT;
     }
-#line 8217 "glslang_tab.cpp"
+#line 8274 "glslang_tab.cpp"
     break;
 
-  case 219: /* non_uniform_qualifier: NONUNIFORM  */
-#line 1758 "glslang.y"
+  case 223: /* non_uniform_qualifier: NONUNIFORM  */
+#line 1784 "glslang.y"
                  {
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.nonUniform = true;
     }
-#line 8226 "glslang_tab.cpp"
+#line 8283 "glslang_tab.cpp"
     break;
 
-  case 220: /* type_name_list: IDENTIFIER  */
-#line 1765 "glslang.y"
+  case 224: /* type_name_list: IDENTIFIER  */
+#line 1791 "glslang.y"
                  {
         // TODO
     }
-#line 8234 "glslang_tab.cpp"
+#line 8291 "glslang_tab.cpp"
     break;
 
-  case 221: /* type_name_list: type_name_list COMMA IDENTIFIER  */
-#line 1768 "glslang.y"
+  case 225: /* type_name_list: type_name_list COMMA IDENTIFIER  */
+#line 1794 "glslang.y"
                                       {
         // TODO: 4.0 semantics: subroutines
         // 1) make sure each identifier is a type declared earlier with SUBROUTINE
         // 2) save all of the identifiers for future comparison with the declared function
     }
-#line 8244 "glslang_tab.cpp"
+#line 8301 "glslang_tab.cpp"
     break;
 
-  case 222: /* type_specifier: type_specifier_nonarray type_parameter_specifier_opt  */
-#line 1776 "glslang.y"
+  case 226: /* type_specifier: type_specifier_nonarray type_parameter_specifier_opt  */
+#line 1802 "glslang.y"
                                                            {
         (yyval.interm.type) = (yyvsp[-1].interm.type);
         (yyval.interm.type).qualifier.precision = parseContext.getDefaultPrecision((yyval.interm.type));
@@ -8252,11 +8309,11 @@ yyreduce:
         parseContext.typeParametersCheck((yyvsp[-1].interm.type).loc, (yyval.interm.type));
 
     }
-#line 8256 "glslang_tab.cpp"
+#line 8313 "glslang_tab.cpp"
     break;
 
-  case 223: /* type_specifier: type_specifier_nonarray type_parameter_specifier_opt array_specifier  */
-#line 1783 "glslang.y"
+  case 227: /* type_specifier: type_specifier_nonarray type_parameter_specifier_opt array_specifier  */
+#line 1809 "glslang.y"
                                                                            {
         parseContext.arrayOfArrayVersionCheck((yyvsp[0].interm).loc, (yyvsp[0].interm).arraySizes);
         (yyval.interm.type) = (yyvsp[-2].interm.type);
@@ -8265,87 +8322,96 @@ yyreduce:
         (yyval.interm.type).arraySizes = (yyvsp[0].interm).arraySizes;
         parseContext.typeParametersCheck((yyvsp[-2].interm.type).loc, (yyval.interm.type));
     }
-#line 8269 "glslang_tab.cpp"
+#line 8326 "glslang_tab.cpp"
     break;
 
-  case 224: /* type_specifier: type_specifier_nonarray image_qualifier_list  */
-#line 1791 "glslang.y"
-                                                   {
-        parseContext.requireExtensions((yyvsp[0].interm.type).loc, 1, &E_GL_EXT_shader_image_load_store, "qualifier after the type");
+  case 228: /* image_type_specifier: type_specifier image_qualifier_list  */
+#line 1820 "glslang.y"
+                                          {
+        if (! parseContext.imageQualifierAfterTypeCheck((yyvsp[0].interm.type).loc, (yyvsp[-1].interm.type)))
+            YYABORT;
         (yyval.interm.type) = (yyvsp[-1].interm.type);
-        (yyval.interm.type).qualifier.precision = parseContext.getDefaultPrecision((yyval.interm.type));
-        if (! (yyval.interm.type).isImage())
-            parseContext.error((yyvsp[0].interm.type).loc, "memory qualifiers cannot be used on this type", "", "");
         parseContext.mergeQualifiers((yyvsp[0].interm.type).loc, (yyval.interm.type).qualifier, (yyvsp[0].interm.type).qualifier, false);
     }
-#line 8282 "glslang_tab.cpp"
+#line 8337 "glslang_tab.cpp"
     break;
 
-  case 225: /* image_qualifier_list: image_qualifier  */
-#line 1802 "glslang.y"
+  case 229: /* image_fully_specified_type: fully_specified_type image_qualifier_list  */
+#line 1829 "glslang.y"
+                                                {
+        if (! parseContext.imageQualifierAfterTypeCheck((yyvsp[0].interm.type).loc, (yyvsp[-1].interm.type)))
+            YYABORT;
+        (yyval.interm.type) = (yyvsp[-1].interm.type);
+        parseContext.mergeQualifiers((yyvsp[0].interm.type).loc, (yyval.interm.type).qualifier, (yyvsp[0].interm.type).qualifier, false);
+    }
+#line 8348 "glslang_tab.cpp"
+    break;
+
+  case 230: /* image_qualifier_list: image_qualifier  */
+#line 1838 "glslang.y"
                       {
         (yyval.interm.type) = (yyvsp[0].interm.type);
     }
-#line 8290 "glslang_tab.cpp"
+#line 8356 "glslang_tab.cpp"
     break;
 
-  case 226: /* image_qualifier_list: image_qualifier_list image_qualifier  */
-#line 1805 "glslang.y"
+  case 231: /* image_qualifier_list: image_qualifier_list image_qualifier  */
+#line 1841 "glslang.y"
                                            {
         (yyval.interm.type) = (yyvsp[-1].interm.type);
         parseContext.mergeQualifiers((yyval.interm.type).loc, (yyval.interm.type).qualifier, (yyvsp[0].interm.type).qualifier, false);
     }
-#line 8299 "glslang_tab.cpp"
+#line 8365 "glslang_tab.cpp"
     break;
 
-  case 227: /* image_qualifier: COHERENT  */
-#line 1812 "glslang.y"
+  case 232: /* image_qualifier: COHERENT  */
+#line 1848 "glslang.y"
                {
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.coherent = true;
     }
-#line 8308 "glslang_tab.cpp"
+#line 8374 "glslang_tab.cpp"
     break;
 
-  case 228: /* image_qualifier: VOLATILE  */
-#line 1816 "glslang.y"
+  case 233: /* image_qualifier: VOLATILE  */
+#line 1852 "glslang.y"
                {
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.volatil = true;
     }
-#line 8317 "glslang_tab.cpp"
+#line 8383 "glslang_tab.cpp"
     break;
 
-  case 229: /* image_qualifier: RESTRICT  */
-#line 1820 "glslang.y"
+  case 234: /* image_qualifier: RESTRICT  */
+#line 1856 "glslang.y"
                {
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.restrict = true;
     }
-#line 8326 "glslang_tab.cpp"
+#line 8392 "glslang_tab.cpp"
     break;
 
-  case 230: /* image_qualifier: CONST  */
-#line 1824 "glslang.y"
+  case 235: /* image_qualifier: CONST  */
+#line 1860 "glslang.y"
             {
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).qualifier.readonly = true;
     }
-#line 8335 "glslang_tab.cpp"
+#line 8401 "glslang_tab.cpp"
     break;
 
-  case 231: /* array_specifier: LEFT_BRACKET RIGHT_BRACKET  */
-#line 1831 "glslang.y"
+  case 236: /* array_specifier: LEFT_BRACKET RIGHT_BRACKET  */
+#line 1867 "glslang.y"
                                  {
         (yyval.interm).loc = (yyvsp[-1].lex).loc;
         (yyval.interm).arraySizes = new TArraySizes;
         (yyval.interm).arraySizes->addInnerSize();
     }
-#line 8345 "glslang_tab.cpp"
+#line 8411 "glslang_tab.cpp"
     break;
 
-  case 232: /* array_specifier: LEFT_BRACKET conditional_expression RIGHT_BRACKET  */
-#line 1836 "glslang.y"
+  case 237: /* array_specifier: LEFT_BRACKET conditional_expression RIGHT_BRACKET  */
+#line 1872 "glslang.y"
                                                         {
         (yyval.interm).loc = (yyvsp[-2].lex).loc;
         (yyval.interm).arraySizes = new TArraySizes;
@@ -8354,20 +8420,20 @@ yyreduce:
         parseContext.arraySizeCheck((yyvsp[-1].interm.intermTypedNode)->getLoc(), (yyvsp[-1].interm.intermTypedNode), size, "array size");
         (yyval.interm).arraySizes->addInnerSize(size);
     }
-#line 8358 "glslang_tab.cpp"
+#line 8424 "glslang_tab.cpp"
     break;
 
-  case 233: /* array_specifier: array_specifier LEFT_BRACKET RIGHT_BRACKET  */
-#line 1844 "glslang.y"
+  case 238: /* array_specifier: array_specifier LEFT_BRACKET RIGHT_BRACKET  */
+#line 1880 "glslang.y"
                                                  {
         (yyval.interm) = (yyvsp[-2].interm);
         (yyval.interm).arraySizes->addInnerSize();
     }
-#line 8367 "glslang_tab.cpp"
+#line 8433 "glslang_tab.cpp"
     break;
 
-  case 234: /* array_specifier: array_specifier LEFT_BRACKET conditional_expression RIGHT_BRACKET  */
-#line 1848 "glslang.y"
+  case 239: /* array_specifier: array_specifier LEFT_BRACKET conditional_expression RIGHT_BRACKET  */
+#line 1884 "glslang.y"
                                                                         {
         (yyval.interm) = (yyvsp[-3].interm);
 
@@ -8375,46 +8441,46 @@ yyreduce:
         parseContext.arraySizeCheck((yyvsp[-1].interm.intermTypedNode)->getLoc(), (yyvsp[-1].interm.intermTypedNode), size, "array size");
         (yyval.interm).arraySizes->addInnerSize(size);
     }
-#line 8379 "glslang_tab.cpp"
+#line 8445 "glslang_tab.cpp"
     break;
 
-  case 235: /* type_parameter_specifier_opt: type_parameter_specifier  */
-#line 1858 "glslang.y"
+  case 240: /* type_parameter_specifier_opt: type_parameter_specifier  */
+#line 1894 "glslang.y"
                                {
         (yyval.interm.typeParameters) = (yyvsp[0].interm.typeParameters);
     }
-#line 8387 "glslang_tab.cpp"
+#line 8453 "glslang_tab.cpp"
     break;
 
-  case 236: /* type_parameter_specifier_opt: %empty  */
-#line 1861 "glslang.y"
+  case 241: /* type_parameter_specifier_opt: %empty  */
+#line 1897 "glslang.y"
                         {
         (yyval.interm.typeParameters) = 0;
     }
-#line 8395 "glslang_tab.cpp"
+#line 8461 "glslang_tab.cpp"
     break;
 
-  case 237: /* type_parameter_specifier: LEFT_ANGLE type_parameter_specifier_list RIGHT_ANGLE  */
-#line 1867 "glslang.y"
+  case 242: /* type_parameter_specifier: LEFT_ANGLE type_parameter_specifier_list RIGHT_ANGLE  */
+#line 1903 "glslang.y"
                                                            {
         (yyval.interm.typeParameters) = (yyvsp[-1].interm.typeParameters);
     }
-#line 8403 "glslang_tab.cpp"
+#line 8469 "glslang_tab.cpp"
     break;
 
-  case 238: /* type_parameter_specifier_list: type_specifier  */
-#line 1873 "glslang.y"
+  case 243: /* type_parameter_specifier_list: type_specifier  */
+#line 1909 "glslang.y"
                      {
         (yyval.interm.typeParameters) = new TTypeParameters;
         (yyval.interm.typeParameters)->arraySizes = new TArraySizes;
         (yyval.interm.typeParameters)->spirvType = (yyvsp[0].interm.type).spirvType;
         (yyval.interm.typeParameters)->basicType = (yyvsp[0].interm.type).basicType;
     }
-#line 8414 "glslang_tab.cpp"
+#line 8480 "glslang_tab.cpp"
     break;
 
-  case 239: /* type_parameter_specifier_list: unary_expression  */
-#line 1879 "glslang.y"
+  case 244: /* type_parameter_specifier_list: unary_expression  */
+#line 1915 "glslang.y"
                        {
         (yyval.interm.typeParameters) = new TTypeParameters;
         (yyval.interm.typeParameters)->arraySizes = new TArraySizes;
@@ -8423,11 +8489,11 @@ yyreduce:
         parseContext.arraySizeCheck((yyvsp[0].interm.intermTypedNode)->getLoc(), (yyvsp[0].interm.intermTypedNode), size, "type parameter", true);
         (yyval.interm.typeParameters)->arraySizes->addInnerSize(size);
     }
-#line 8427 "glslang_tab.cpp"
+#line 8493 "glslang_tab.cpp"
     break;
 
-  case 240: /* type_parameter_specifier_list: type_parameter_specifier_list COMMA unary_expression  */
-#line 1887 "glslang.y"
+  case 245: /* type_parameter_specifier_list: type_parameter_specifier_list COMMA unary_expression  */
+#line 1923 "glslang.y"
                                                            {
         (yyval.interm.typeParameters) = (yyvsp[-2].interm.typeParameters);
 
@@ -8435,309 +8501,309 @@ yyreduce:
         parseContext.arraySizeCheck((yyvsp[0].interm.intermTypedNode)->getLoc(), (yyvsp[0].interm.intermTypedNode), size, "type parameter", true);
         (yyval.interm.typeParameters)->arraySizes->addInnerSize(size);
     }
-#line 8439 "glslang_tab.cpp"
+#line 8505 "glslang_tab.cpp"
     break;
 
-  case 241: /* type_specifier_nonarray: VOID  */
-#line 1897 "glslang.y"
+  case 246: /* type_specifier_nonarray: VOID  */
+#line 1933 "glslang.y"
            {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtVoid;
     }
-#line 8448 "glslang_tab.cpp"
+#line 8514 "glslang_tab.cpp"
     break;
 
-  case 242: /* type_specifier_nonarray: type_specifier_nonarray STAR  */
-#line 1901 "glslang.y"
+  case 247: /* type_specifier_nonarray: type_specifier_nonarray STAR  */
+#line 1937 "glslang.y"
                                    {
         (yyval.interm.type) = (yyvsp[-1].interm.type);
         parseContext.pointerTo((yyvsp[0].lex).loc, (yyval.interm.type));
     }
-#line 8457 "glslang_tab.cpp"
+#line 8523 "glslang_tab.cpp"
     break;
 
-  case 243: /* type_specifier_nonarray: FLOAT  */
-#line 1905 "glslang.y"
+  case 248: /* type_specifier_nonarray: FLOAT  */
+#line 1941 "glslang.y"
             {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat;
     }
-#line 8466 "glslang_tab.cpp"
+#line 8532 "glslang_tab.cpp"
     break;
 
-  case 244: /* type_specifier_nonarray: INT  */
-#line 1909 "glslang.y"
+  case 249: /* type_specifier_nonarray: INT  */
+#line 1945 "glslang.y"
           {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtInt;
     }
-#line 8475 "glslang_tab.cpp"
+#line 8541 "glslang_tab.cpp"
     break;
 
-  case 245: /* type_specifier_nonarray: UINT  */
-#line 1913 "glslang.y"
+  case 250: /* type_specifier_nonarray: UINT  */
+#line 1949 "glslang.y"
            {
         parseContext.fullIntegerCheck((yyvsp[0].lex).loc, "unsigned integer");
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtUint;
     }
-#line 8485 "glslang_tab.cpp"
+#line 8551 "glslang_tab.cpp"
     break;
 
-  case 246: /* type_specifier_nonarray: BOOL  */
-#line 1918 "glslang.y"
+  case 251: /* type_specifier_nonarray: BOOL  */
+#line 1954 "glslang.y"
            {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtBool;
     }
-#line 8494 "glslang_tab.cpp"
+#line 8560 "glslang_tab.cpp"
     break;
 
-  case 247: /* type_specifier_nonarray: VEC2  */
-#line 1922 "glslang.y"
+  case 252: /* type_specifier_nonarray: VEC2  */
+#line 1958 "glslang.y"
            {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat;
         (yyval.interm.type).setVector(2);
     }
-#line 8504 "glslang_tab.cpp"
+#line 8570 "glslang_tab.cpp"
     break;
 
-  case 248: /* type_specifier_nonarray: VEC3  */
-#line 1927 "glslang.y"
+  case 253: /* type_specifier_nonarray: VEC3  */
+#line 1963 "glslang.y"
            {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat;
         (yyval.interm.type).setVector(3);
     }
-#line 8514 "glslang_tab.cpp"
+#line 8580 "glslang_tab.cpp"
     break;
 
-  case 249: /* type_specifier_nonarray: VEC4  */
-#line 1932 "glslang.y"
+  case 254: /* type_specifier_nonarray: VEC4  */
+#line 1968 "glslang.y"
            {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat;
         (yyval.interm.type).setVector(4);
     }
-#line 8524 "glslang_tab.cpp"
+#line 8590 "glslang_tab.cpp"
     break;
 
-  case 250: /* type_specifier_nonarray: BVEC2  */
-#line 1937 "glslang.y"
-            {
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtBool;
-        (yyval.interm.type).setVector(2);
-    }
-#line 8534 "glslang_tab.cpp"
-    break;
-
-  case 251: /* type_specifier_nonarray: BVEC3  */
-#line 1942 "glslang.y"
-            {
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtBool;
-        (yyval.interm.type).setVector(3);
-    }
-#line 8544 "glslang_tab.cpp"
-    break;
-
-  case 252: /* type_specifier_nonarray: BVEC4  */
-#line 1947 "glslang.y"
-            {
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtBool;
-        (yyval.interm.type).setVector(4);
-    }
-#line 8554 "glslang_tab.cpp"
-    break;
-
-  case 253: /* type_specifier_nonarray: IVEC2  */
-#line 1952 "glslang.y"
-            {
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtInt;
-        (yyval.interm.type).setVector(2);
-    }
-#line 8564 "glslang_tab.cpp"
-    break;
-
-  case 254: /* type_specifier_nonarray: IVEC3  */
-#line 1957 "glslang.y"
-            {
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtInt;
-        (yyval.interm.type).setVector(3);
-    }
-#line 8574 "glslang_tab.cpp"
-    break;
-
-  case 255: /* type_specifier_nonarray: IVEC4  */
-#line 1962 "glslang.y"
-            {
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtInt;
-        (yyval.interm.type).setVector(4);
-    }
-#line 8584 "glslang_tab.cpp"
-    break;
-
-  case 256: /* type_specifier_nonarray: UVEC2  */
-#line 1967 "glslang.y"
-            {
-        parseContext.fullIntegerCheck((yyvsp[0].lex).loc, "unsigned integer vector");
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtUint;
-        (yyval.interm.type).setVector(2);
-    }
-#line 8595 "glslang_tab.cpp"
-    break;
-
-  case 257: /* type_specifier_nonarray: UVEC3  */
+  case 255: /* type_specifier_nonarray: BVEC2  */
 #line 1973 "glslang.y"
             {
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtBool;
+        (yyval.interm.type).setVector(2);
+    }
+#line 8600 "glslang_tab.cpp"
+    break;
+
+  case 256: /* type_specifier_nonarray: BVEC3  */
+#line 1978 "glslang.y"
+            {
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtBool;
+        (yyval.interm.type).setVector(3);
+    }
+#line 8610 "glslang_tab.cpp"
+    break;
+
+  case 257: /* type_specifier_nonarray: BVEC4  */
+#line 1983 "glslang.y"
+            {
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtBool;
+        (yyval.interm.type).setVector(4);
+    }
+#line 8620 "glslang_tab.cpp"
+    break;
+
+  case 258: /* type_specifier_nonarray: IVEC2  */
+#line 1988 "glslang.y"
+            {
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtInt;
+        (yyval.interm.type).setVector(2);
+    }
+#line 8630 "glslang_tab.cpp"
+    break;
+
+  case 259: /* type_specifier_nonarray: IVEC3  */
+#line 1993 "glslang.y"
+            {
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtInt;
+        (yyval.interm.type).setVector(3);
+    }
+#line 8640 "glslang_tab.cpp"
+    break;
+
+  case 260: /* type_specifier_nonarray: IVEC4  */
+#line 1998 "glslang.y"
+            {
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtInt;
+        (yyval.interm.type).setVector(4);
+    }
+#line 8650 "glslang_tab.cpp"
+    break;
+
+  case 261: /* type_specifier_nonarray: UVEC2  */
+#line 2003 "glslang.y"
+            {
+        parseContext.fullIntegerCheck((yyvsp[0].lex).loc, "unsigned integer vector");
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtUint;
+        (yyval.interm.type).setVector(2);
+    }
+#line 8661 "glslang_tab.cpp"
+    break;
+
+  case 262: /* type_specifier_nonarray: UVEC3  */
+#line 2009 "glslang.y"
+            {
         parseContext.fullIntegerCheck((yyvsp[0].lex).loc, "unsigned integer vector");
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtUint;
         (yyval.interm.type).setVector(3);
     }
-#line 8606 "glslang_tab.cpp"
+#line 8672 "glslang_tab.cpp"
     break;
 
-  case 258: /* type_specifier_nonarray: UVEC4  */
-#line 1979 "glslang.y"
+  case 263: /* type_specifier_nonarray: UVEC4  */
+#line 2015 "glslang.y"
             {
         parseContext.fullIntegerCheck((yyvsp[0].lex).loc, "unsigned integer vector");
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtUint;
         (yyval.interm.type).setVector(4);
     }
-#line 8617 "glslang_tab.cpp"
+#line 8683 "glslang_tab.cpp"
     break;
 
-  case 259: /* type_specifier_nonarray: MAT2  */
-#line 1985 "glslang.y"
+  case 264: /* type_specifier_nonarray: MAT2  */
+#line 2021 "glslang.y"
            {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat;
         (yyval.interm.type).setMatrix(2, 2);
     }
-#line 8627 "glslang_tab.cpp"
+#line 8693 "glslang_tab.cpp"
     break;
 
-  case 260: /* type_specifier_nonarray: MAT3  */
-#line 1990 "glslang.y"
+  case 265: /* type_specifier_nonarray: MAT3  */
+#line 2026 "glslang.y"
            {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat;
         (yyval.interm.type).setMatrix(3, 3);
     }
-#line 8637 "glslang_tab.cpp"
+#line 8703 "glslang_tab.cpp"
     break;
 
-  case 261: /* type_specifier_nonarray: MAT4  */
-#line 1995 "glslang.y"
+  case 266: /* type_specifier_nonarray: MAT4  */
+#line 2031 "glslang.y"
            {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat;
         (yyval.interm.type).setMatrix(4, 4);
     }
-#line 8647 "glslang_tab.cpp"
+#line 8713 "glslang_tab.cpp"
     break;
 
-  case 262: /* type_specifier_nonarray: MAT2X2  */
-#line 2000 "glslang.y"
+  case 267: /* type_specifier_nonarray: MAT2X2  */
+#line 2036 "glslang.y"
              {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat;
         (yyval.interm.type).setMatrix(2, 2);
     }
-#line 8657 "glslang_tab.cpp"
+#line 8723 "glslang_tab.cpp"
     break;
 
-  case 263: /* type_specifier_nonarray: MAT2X3  */
-#line 2005 "glslang.y"
+  case 268: /* type_specifier_nonarray: MAT2X3  */
+#line 2041 "glslang.y"
              {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat;
         (yyval.interm.type).setMatrix(2, 3);
     }
-#line 8667 "glslang_tab.cpp"
+#line 8733 "glslang_tab.cpp"
     break;
 
-  case 264: /* type_specifier_nonarray: MAT2X4  */
-#line 2010 "glslang.y"
+  case 269: /* type_specifier_nonarray: MAT2X4  */
+#line 2046 "glslang.y"
              {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat;
         (yyval.interm.type).setMatrix(2, 4);
     }
-#line 8677 "glslang_tab.cpp"
+#line 8743 "glslang_tab.cpp"
     break;
 
-  case 265: /* type_specifier_nonarray: MAT3X2  */
-#line 2015 "glslang.y"
+  case 270: /* type_specifier_nonarray: MAT3X2  */
+#line 2051 "glslang.y"
              {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat;
         (yyval.interm.type).setMatrix(3, 2);
     }
-#line 8687 "glslang_tab.cpp"
+#line 8753 "glslang_tab.cpp"
     break;
 
-  case 266: /* type_specifier_nonarray: MAT3X3  */
-#line 2020 "glslang.y"
+  case 271: /* type_specifier_nonarray: MAT3X3  */
+#line 2056 "glslang.y"
              {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat;
         (yyval.interm.type).setMatrix(3, 3);
     }
-#line 8697 "glslang_tab.cpp"
+#line 8763 "glslang_tab.cpp"
     break;
 
-  case 267: /* type_specifier_nonarray: MAT3X4  */
-#line 2025 "glslang.y"
+  case 272: /* type_specifier_nonarray: MAT3X4  */
+#line 2061 "glslang.y"
              {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat;
         (yyval.interm.type).setMatrix(3, 4);
     }
-#line 8707 "glslang_tab.cpp"
+#line 8773 "glslang_tab.cpp"
     break;
 
-  case 268: /* type_specifier_nonarray: MAT4X2  */
-#line 2030 "glslang.y"
+  case 273: /* type_specifier_nonarray: MAT4X2  */
+#line 2066 "glslang.y"
              {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat;
         (yyval.interm.type).setMatrix(4, 2);
     }
-#line 8717 "glslang_tab.cpp"
+#line 8783 "glslang_tab.cpp"
     break;
 
-  case 269: /* type_specifier_nonarray: MAT4X3  */
-#line 2035 "glslang.y"
+  case 274: /* type_specifier_nonarray: MAT4X3  */
+#line 2071 "glslang.y"
              {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat;
         (yyval.interm.type).setMatrix(4, 3);
     }
-#line 8727 "glslang_tab.cpp"
+#line 8793 "glslang_tab.cpp"
     break;
 
-  case 270: /* type_specifier_nonarray: MAT4X4  */
-#line 2040 "glslang.y"
+  case 275: /* type_specifier_nonarray: MAT4X4  */
+#line 2076 "glslang.y"
              {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat;
         (yyval.interm.type).setMatrix(4, 4);
     }
-#line 8737 "glslang_tab.cpp"
+#line 8803 "glslang_tab.cpp"
     break;
 
-  case 271: /* type_specifier_nonarray: DOUBLE  */
-#line 2045 "glslang.y"
+  case 276: /* type_specifier_nonarray: DOUBLE  */
+#line 2081 "glslang.y"
              {
         parseContext.requireProfile((yyvsp[0].lex).loc, ECoreProfile | ECompatibilityProfile, "double");
         if (! parseContext.symbolTable.atBuiltInLevel())
@@ -8745,867 +8811,867 @@ yyreduce:
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtDouble;
     }
-#line 8749 "glslang_tab.cpp"
+#line 8815 "glslang_tab.cpp"
     break;
 
-  case 272: /* type_specifier_nonarray: BFLOAT16_T  */
-#line 2052 "glslang.y"
+  case 277: /* type_specifier_nonarray: BFLOAT16_T  */
+#line 2088 "glslang.y"
                  {
         parseContext.bfloat16ScalarVectorCheck((yyvsp[0].lex).loc, "bfloat16_t", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtBFloat16;
     }
-#line 8759 "glslang_tab.cpp"
+#line 8825 "glslang_tab.cpp"
     break;
 
-  case 273: /* type_specifier_nonarray: FLOATE5M2_T  */
-#line 2057 "glslang.y"
+  case 278: /* type_specifier_nonarray: FLOATE5M2_T  */
+#line 2093 "glslang.y"
                   {
         parseContext.floate5m2ScalarVectorCheck((yyvsp[0].lex).loc, "floate5m2_t", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloatE5M2;
     }
-#line 8769 "glslang_tab.cpp"
+#line 8835 "glslang_tab.cpp"
     break;
 
-  case 274: /* type_specifier_nonarray: FLOATE4M3_T  */
-#line 2062 "glslang.y"
+  case 279: /* type_specifier_nonarray: FLOATE4M3_T  */
+#line 2098 "glslang.y"
                   {
         parseContext.floate4m3ScalarVectorCheck((yyvsp[0].lex).loc, "floate4m3_t", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloatE4M3;
     }
-#line 8779 "glslang_tab.cpp"
+#line 8845 "glslang_tab.cpp"
     break;
 
-  case 275: /* type_specifier_nonarray: FLOATE2M1_T  */
-#line 2067 "glslang.y"
+  case 280: /* type_specifier_nonarray: FLOATE2M1_T  */
+#line 2103 "glslang.y"
                   {
         parseContext.floate2m1ScalarVectorCheck((yyvsp[0].lex).loc, "floate2m1_t", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloatE2M1;
     }
-#line 8789 "glslang_tab.cpp"
+#line 8855 "glslang_tab.cpp"
     break;
 
-  case 276: /* type_specifier_nonarray: FLOATE3M2_T  */
-#line 2072 "glslang.y"
+  case 281: /* type_specifier_nonarray: FLOATE3M2_T  */
+#line 2108 "glslang.y"
                   {
         parseContext.floate3m2ScalarVectorCheck((yyvsp[0].lex).loc, "floate3m2_t", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloatE3M2;
     }
-#line 8799 "glslang_tab.cpp"
+#line 8865 "glslang_tab.cpp"
     break;
 
-  case 277: /* type_specifier_nonarray: FLOATE2M3_T  */
-#line 2077 "glslang.y"
+  case 282: /* type_specifier_nonarray: FLOATE2M3_T  */
+#line 2113 "glslang.y"
                   {
         parseContext.floate2m3ScalarVectorCheck((yyvsp[0].lex).loc, "floate2m3_t", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloatE2M3;
     }
-#line 8809 "glslang_tab.cpp"
+#line 8875 "glslang_tab.cpp"
     break;
 
-  case 278: /* type_specifier_nonarray: FLOATUE8M0_T  */
-#line 2082 "glslang.y"
+  case 283: /* type_specifier_nonarray: FLOATUE8M0_T  */
+#line 2118 "glslang.y"
                    {
         parseContext.floatue8m0ScalarVectorCheck((yyvsp[0].lex).loc, "floatue8m0_t", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloatUE8M0;
     }
-#line 8819 "glslang_tab.cpp"
+#line 8885 "glslang_tab.cpp"
     break;
 
-  case 279: /* type_specifier_nonarray: FLOATMXINT8_T  */
-#line 2087 "glslang.y"
+  case 284: /* type_specifier_nonarray: FLOATMXINT8_T  */
+#line 2123 "glslang.y"
                     {
         parseContext.floatmxint8ScalarVectorCheck((yyvsp[0].lex).loc, "floatmxint8_t", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloatMXINT8;
     }
-#line 8829 "glslang_tab.cpp"
+#line 8895 "glslang_tab.cpp"
     break;
 
-  case 280: /* type_specifier_nonarray: FLOAT16_T  */
-#line 2092 "glslang.y"
+  case 285: /* type_specifier_nonarray: FLOAT16_T  */
+#line 2128 "glslang.y"
                 {
         parseContext.float16ScalarVectorCheck((yyvsp[0].lex).loc, "float16_t", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat16;
     }
-#line 8839 "glslang_tab.cpp"
+#line 8905 "glslang_tab.cpp"
     break;
 
-  case 281: /* type_specifier_nonarray: FLOAT32_T  */
-#line 2097 "glslang.y"
+  case 286: /* type_specifier_nonarray: FLOAT32_T  */
+#line 2133 "glslang.y"
                 {
         parseContext.explicitFloat32Check((yyvsp[0].lex).loc, "float32_t", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat;
     }
-#line 8849 "glslang_tab.cpp"
+#line 8915 "glslang_tab.cpp"
     break;
 
-  case 282: /* type_specifier_nonarray: FLOAT64_T  */
-#line 2102 "glslang.y"
+  case 287: /* type_specifier_nonarray: FLOAT64_T  */
+#line 2138 "glslang.y"
                 {
         parseContext.explicitFloat64Check((yyvsp[0].lex).loc, "float64_t", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtDouble;
     }
-#line 8859 "glslang_tab.cpp"
+#line 8925 "glslang_tab.cpp"
     break;
 
-  case 283: /* type_specifier_nonarray: INT8_T  */
-#line 2107 "glslang.y"
+  case 288: /* type_specifier_nonarray: INT8_T  */
+#line 2143 "glslang.y"
              {
         parseContext.int8ScalarVectorCheck((yyvsp[0].lex).loc, "8-bit signed integer", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtInt8;
     }
-#line 8869 "glslang_tab.cpp"
+#line 8935 "glslang_tab.cpp"
     break;
 
-  case 284: /* type_specifier_nonarray: UINT8_T  */
-#line 2112 "glslang.y"
+  case 289: /* type_specifier_nonarray: UINT8_T  */
+#line 2148 "glslang.y"
               {
         parseContext.int8ScalarVectorCheck((yyvsp[0].lex).loc, "8-bit unsigned integer", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtUint8;
     }
-#line 8879 "glslang_tab.cpp"
+#line 8945 "glslang_tab.cpp"
     break;
 
-  case 285: /* type_specifier_nonarray: INT16_T  */
-#line 2117 "glslang.y"
+  case 290: /* type_specifier_nonarray: INT16_T  */
+#line 2153 "glslang.y"
               {
         parseContext.int16ScalarVectorCheck((yyvsp[0].lex).loc, "16-bit signed integer", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtInt16;
     }
-#line 8889 "glslang_tab.cpp"
+#line 8955 "glslang_tab.cpp"
     break;
 
-  case 286: /* type_specifier_nonarray: UINT16_T  */
-#line 2122 "glslang.y"
+  case 291: /* type_specifier_nonarray: UINT16_T  */
+#line 2158 "glslang.y"
                {
         parseContext.int16ScalarVectorCheck((yyvsp[0].lex).loc, "16-bit unsigned integer", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtUint16;
     }
-#line 8899 "glslang_tab.cpp"
+#line 8965 "glslang_tab.cpp"
     break;
 
-  case 287: /* type_specifier_nonarray: INT32_T  */
-#line 2127 "glslang.y"
+  case 292: /* type_specifier_nonarray: INT32_T  */
+#line 2163 "glslang.y"
               {
         parseContext.explicitInt32Check((yyvsp[0].lex).loc, "32-bit signed integer", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtInt;
     }
-#line 8909 "glslang_tab.cpp"
+#line 8975 "glslang_tab.cpp"
     break;
 
-  case 288: /* type_specifier_nonarray: UINT32_T  */
-#line 2132 "glslang.y"
+  case 293: /* type_specifier_nonarray: UINT32_T  */
+#line 2168 "glslang.y"
                {
         parseContext.explicitInt32Check((yyvsp[0].lex).loc, "32-bit unsigned integer", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtUint;
     }
-#line 8919 "glslang_tab.cpp"
+#line 8985 "glslang_tab.cpp"
     break;
 
-  case 289: /* type_specifier_nonarray: INT64_T  */
-#line 2137 "glslang.y"
+  case 294: /* type_specifier_nonarray: INT64_T  */
+#line 2173 "glslang.y"
               {
         parseContext.int64Check((yyvsp[0].lex).loc, "64-bit integer", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtInt64;
     }
-#line 8929 "glslang_tab.cpp"
+#line 8995 "glslang_tab.cpp"
     break;
 
-  case 290: /* type_specifier_nonarray: UINT64_T  */
-#line 2142 "glslang.y"
+  case 295: /* type_specifier_nonarray: UINT64_T  */
+#line 2178 "glslang.y"
                {
         parseContext.int64Check((yyvsp[0].lex).loc, "64-bit unsigned integer", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtUint64;
     }
-#line 8939 "glslang_tab.cpp"
+#line 9005 "glslang_tab.cpp"
     break;
 
-  case 291: /* type_specifier_nonarray: DVEC2  */
-#line 2147 "glslang.y"
-            {
-        parseContext.requireProfile((yyvsp[0].lex).loc, ECoreProfile | ECompatibilityProfile, "double vector");
-        if (! parseContext.symbolTable.atBuiltInLevel())
-            parseContext.doubleCheck((yyvsp[0].lex).loc, "double vector");
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtDouble;
-        (yyval.interm.type).setVector(2);
-    }
-#line 8952 "glslang_tab.cpp"
-    break;
-
-  case 292: /* type_specifier_nonarray: DVEC3  */
-#line 2155 "glslang.y"
-            {
-        parseContext.requireProfile((yyvsp[0].lex).loc, ECoreProfile | ECompatibilityProfile, "double vector");
-        if (! parseContext.symbolTable.atBuiltInLevel())
-            parseContext.doubleCheck((yyvsp[0].lex).loc, "double vector");
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtDouble;
-        (yyval.interm.type).setVector(3);
-    }
-#line 8965 "glslang_tab.cpp"
-    break;
-
-  case 293: /* type_specifier_nonarray: DVEC4  */
-#line 2163 "glslang.y"
-            {
-        parseContext.requireProfile((yyvsp[0].lex).loc, ECoreProfile | ECompatibilityProfile, "double vector");
-        if (! parseContext.symbolTable.atBuiltInLevel())
-            parseContext.doubleCheck((yyvsp[0].lex).loc, "double vector");
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtDouble;
-        (yyval.interm.type).setVector(4);
-    }
-#line 8978 "glslang_tab.cpp"
-    break;
-
-  case 294: /* type_specifier_nonarray: BF16VEC2  */
-#line 2171 "glslang.y"
-               {
-        parseContext.bfloat16ScalarVectorCheck((yyvsp[0].lex).loc, "half float vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtBFloat16;
-        (yyval.interm.type).setVector(2);
-    }
-#line 8989 "glslang_tab.cpp"
-    break;
-
-  case 295: /* type_specifier_nonarray: BF16VEC3  */
-#line 2177 "glslang.y"
-               {
-        parseContext.bfloat16ScalarVectorCheck((yyvsp[0].lex).loc, "half float vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtBFloat16;
-        (yyval.interm.type).setVector(3);
-    }
-#line 9000 "glslang_tab.cpp"
-    break;
-
-  case 296: /* type_specifier_nonarray: BF16VEC4  */
+  case 296: /* type_specifier_nonarray: DVEC2  */
 #line 2183 "glslang.y"
-               {
-        parseContext.bfloat16ScalarVectorCheck((yyvsp[0].lex).loc, "half float vector", parseContext.symbolTable.atBuiltInLevel());
+            {
+        parseContext.requireProfile((yyvsp[0].lex).loc, ECoreProfile | ECompatibilityProfile, "double vector");
+        if (! parseContext.symbolTable.atBuiltInLevel())
+            parseContext.doubleCheck((yyvsp[0].lex).loc, "double vector");
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtBFloat16;
-        (yyval.interm.type).setVector(4);
-    }
-#line 9011 "glslang_tab.cpp"
-    break;
-
-  case 297: /* type_specifier_nonarray: FE5M2VEC2  */
-#line 2189 "glslang.y"
-                {
-        parseContext.floate5m2ScalarVectorCheck((yyvsp[0].lex).loc, "fe5m2 vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloatE5M2;
+        (yyval.interm.type).basicType = EbtDouble;
         (yyval.interm.type).setVector(2);
     }
-#line 9022 "glslang_tab.cpp"
+#line 9018 "glslang_tab.cpp"
     break;
 
-  case 298: /* type_specifier_nonarray: FE5M2VEC3  */
-#line 2195 "glslang.y"
-                {
-        parseContext.floate5m2ScalarVectorCheck((yyvsp[0].lex).loc, "fe5m2 vector", parseContext.symbolTable.atBuiltInLevel());
+  case 297: /* type_specifier_nonarray: DVEC3  */
+#line 2191 "glslang.y"
+            {
+        parseContext.requireProfile((yyvsp[0].lex).loc, ECoreProfile | ECompatibilityProfile, "double vector");
+        if (! parseContext.symbolTable.atBuiltInLevel())
+            parseContext.doubleCheck((yyvsp[0].lex).loc, "double vector");
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloatE5M2;
+        (yyval.interm.type).basicType = EbtDouble;
         (yyval.interm.type).setVector(3);
     }
-#line 9033 "glslang_tab.cpp"
+#line 9031 "glslang_tab.cpp"
     break;
 
-  case 299: /* type_specifier_nonarray: FE5M2VEC4  */
-#line 2201 "glslang.y"
-                {
-        parseContext.floate5m2ScalarVectorCheck((yyvsp[0].lex).loc, "fe5m2 vector", parseContext.symbolTable.atBuiltInLevel());
+  case 298: /* type_specifier_nonarray: DVEC4  */
+#line 2199 "glslang.y"
+            {
+        parseContext.requireProfile((yyvsp[0].lex).loc, ECoreProfile | ECompatibilityProfile, "double vector");
+        if (! parseContext.symbolTable.atBuiltInLevel())
+            parseContext.doubleCheck((yyvsp[0].lex).loc, "double vector");
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloatE5M2;
+        (yyval.interm.type).basicType = EbtDouble;
         (yyval.interm.type).setVector(4);
     }
 #line 9044 "glslang_tab.cpp"
     break;
 
-  case 300: /* type_specifier_nonarray: FE4M3VEC2  */
+  case 299: /* type_specifier_nonarray: BF16VEC2  */
 #line 2207 "glslang.y"
-                {
-        parseContext.floate4m3ScalarVectorCheck((yyvsp[0].lex).loc, "fe4m3 vector", parseContext.symbolTable.atBuiltInLevel());
+               {
+        parseContext.bfloat16ScalarVectorCheck((yyvsp[0].lex).loc, "half float vector", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloatE4M3;
+        (yyval.interm.type).basicType = EbtBFloat16;
         (yyval.interm.type).setVector(2);
     }
 #line 9055 "glslang_tab.cpp"
     break;
 
-  case 301: /* type_specifier_nonarray: FE4M3VEC3  */
+  case 300: /* type_specifier_nonarray: BF16VEC3  */
 #line 2213 "glslang.y"
-                {
-        parseContext.floate4m3ScalarVectorCheck((yyvsp[0].lex).loc, "fe4m3 vector", parseContext.symbolTable.atBuiltInLevel());
+               {
+        parseContext.bfloat16ScalarVectorCheck((yyvsp[0].lex).loc, "half float vector", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloatE4M3;
+        (yyval.interm.type).basicType = EbtBFloat16;
         (yyval.interm.type).setVector(3);
     }
 #line 9066 "glslang_tab.cpp"
     break;
 
-  case 302: /* type_specifier_nonarray: FE4M3VEC4  */
+  case 301: /* type_specifier_nonarray: BF16VEC4  */
 #line 2219 "glslang.y"
+               {
+        parseContext.bfloat16ScalarVectorCheck((yyvsp[0].lex).loc, "half float vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtBFloat16;
+        (yyval.interm.type).setVector(4);
+    }
+#line 9077 "glslang_tab.cpp"
+    break;
+
+  case 302: /* type_specifier_nonarray: FE5M2VEC2  */
+#line 2225 "glslang.y"
+                {
+        parseContext.floate5m2ScalarVectorCheck((yyvsp[0].lex).loc, "fe5m2 vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloatE5M2;
+        (yyval.interm.type).setVector(2);
+    }
+#line 9088 "glslang_tab.cpp"
+    break;
+
+  case 303: /* type_specifier_nonarray: FE5M2VEC3  */
+#line 2231 "glslang.y"
+                {
+        parseContext.floate5m2ScalarVectorCheck((yyvsp[0].lex).loc, "fe5m2 vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloatE5M2;
+        (yyval.interm.type).setVector(3);
+    }
+#line 9099 "glslang_tab.cpp"
+    break;
+
+  case 304: /* type_specifier_nonarray: FE5M2VEC4  */
+#line 2237 "glslang.y"
+                {
+        parseContext.floate5m2ScalarVectorCheck((yyvsp[0].lex).loc, "fe5m2 vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloatE5M2;
+        (yyval.interm.type).setVector(4);
+    }
+#line 9110 "glslang_tab.cpp"
+    break;
+
+  case 305: /* type_specifier_nonarray: FE4M3VEC2  */
+#line 2243 "glslang.y"
+                {
+        parseContext.floate4m3ScalarVectorCheck((yyvsp[0].lex).loc, "fe4m3 vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloatE4M3;
+        (yyval.interm.type).setVector(2);
+    }
+#line 9121 "glslang_tab.cpp"
+    break;
+
+  case 306: /* type_specifier_nonarray: FE4M3VEC3  */
+#line 2249 "glslang.y"
+                {
+        parseContext.floate4m3ScalarVectorCheck((yyvsp[0].lex).loc, "fe4m3 vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloatE4M3;
+        (yyval.interm.type).setVector(3);
+    }
+#line 9132 "glslang_tab.cpp"
+    break;
+
+  case 307: /* type_specifier_nonarray: FE4M3VEC4  */
+#line 2255 "glslang.y"
                 {
         parseContext.floate4m3ScalarVectorCheck((yyvsp[0].lex).loc, "fe4m3 vector", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloatE4M3;
         (yyval.interm.type).setVector(4);
     }
-#line 9077 "glslang_tab.cpp"
-    break;
-
-  case 303: /* type_specifier_nonarray: FE2M1VEC2  */
-#line 2225 "glslang.y"
-                {
-        parseContext.floate2m1ScalarVectorCheck((yyvsp[0].lex).loc, "fe2m1 vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloatE2M1;
-        (yyval.interm.type).setVector(2);
-    }
-#line 9088 "glslang_tab.cpp"
-    break;
-
-  case 304: /* type_specifier_nonarray: FE2M1VEC3  */
-#line 2231 "glslang.y"
-                {
-        parseContext.floate2m1ScalarVectorCheck((yyvsp[0].lex).loc, "fe2m1 vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloatE2M1;
-        (yyval.interm.type).setVector(3);
-    }
-#line 9099 "glslang_tab.cpp"
-    break;
-
-  case 305: /* type_specifier_nonarray: FE2M1VEC4  */
-#line 2237 "glslang.y"
-                {
-        parseContext.floate2m1ScalarVectorCheck((yyvsp[0].lex).loc, "fe2m1 vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloatE2M1;
-        (yyval.interm.type).setVector(4);
-    }
-#line 9110 "glslang_tab.cpp"
-    break;
-
-  case 306: /* type_specifier_nonarray: FE3M2VEC2  */
-#line 2243 "glslang.y"
-                {
-        parseContext.floate3m2ScalarVectorCheck((yyvsp[0].lex).loc, "fe3m2 vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloatE3M2;
-        (yyval.interm.type).setVector(2);
-    }
-#line 9121 "glslang_tab.cpp"
-    break;
-
-  case 307: /* type_specifier_nonarray: FE3M2VEC3  */
-#line 2249 "glslang.y"
-                {
-        parseContext.floate3m2ScalarVectorCheck((yyvsp[0].lex).loc, "fe3m2 vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloatE3M2;
-        (yyval.interm.type).setVector(3);
-    }
-#line 9132 "glslang_tab.cpp"
-    break;
-
-  case 308: /* type_specifier_nonarray: FE3M2VEC4  */
-#line 2255 "glslang.y"
-                {
-        parseContext.floate3m2ScalarVectorCheck((yyvsp[0].lex).loc, "fe3m2 vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloatE3M2;
-        (yyval.interm.type).setVector(4);
-    }
 #line 9143 "glslang_tab.cpp"
     break;
 
-  case 309: /* type_specifier_nonarray: FE2M3VEC2  */
+  case 308: /* type_specifier_nonarray: FE2M1VEC2  */
 #line 2261 "glslang.y"
                 {
-        parseContext.floate2m3ScalarVectorCheck((yyvsp[0].lex).loc, "fe2m3 vector", parseContext.symbolTable.atBuiltInLevel());
+        parseContext.floate2m1ScalarVectorCheck((yyvsp[0].lex).loc, "fe2m1 vector", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloatE2M3;
+        (yyval.interm.type).basicType = EbtFloatE2M1;
         (yyval.interm.type).setVector(2);
     }
 #line 9154 "glslang_tab.cpp"
     break;
 
-  case 310: /* type_specifier_nonarray: FE2M3VEC3  */
+  case 309: /* type_specifier_nonarray: FE2M1VEC3  */
 #line 2267 "glslang.y"
                 {
-        parseContext.floate2m3ScalarVectorCheck((yyvsp[0].lex).loc, "fe2m3 vector", parseContext.symbolTable.atBuiltInLevel());
+        parseContext.floate2m1ScalarVectorCheck((yyvsp[0].lex).loc, "fe2m1 vector", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloatE2M3;
+        (yyval.interm.type).basicType = EbtFloatE2M1;
         (yyval.interm.type).setVector(3);
     }
 #line 9165 "glslang_tab.cpp"
     break;
 
-  case 311: /* type_specifier_nonarray: FE2M3VEC4  */
+  case 310: /* type_specifier_nonarray: FE2M1VEC4  */
 #line 2273 "glslang.y"
+                {
+        parseContext.floate2m1ScalarVectorCheck((yyvsp[0].lex).loc, "fe2m1 vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloatE2M1;
+        (yyval.interm.type).setVector(4);
+    }
+#line 9176 "glslang_tab.cpp"
+    break;
+
+  case 311: /* type_specifier_nonarray: FE3M2VEC2  */
+#line 2279 "glslang.y"
+                {
+        parseContext.floate3m2ScalarVectorCheck((yyvsp[0].lex).loc, "fe3m2 vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloatE3M2;
+        (yyval.interm.type).setVector(2);
+    }
+#line 9187 "glslang_tab.cpp"
+    break;
+
+  case 312: /* type_specifier_nonarray: FE3M2VEC3  */
+#line 2285 "glslang.y"
+                {
+        parseContext.floate3m2ScalarVectorCheck((yyvsp[0].lex).loc, "fe3m2 vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloatE3M2;
+        (yyval.interm.type).setVector(3);
+    }
+#line 9198 "glslang_tab.cpp"
+    break;
+
+  case 313: /* type_specifier_nonarray: FE3M2VEC4  */
+#line 2291 "glslang.y"
+                {
+        parseContext.floate3m2ScalarVectorCheck((yyvsp[0].lex).loc, "fe3m2 vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloatE3M2;
+        (yyval.interm.type).setVector(4);
+    }
+#line 9209 "glslang_tab.cpp"
+    break;
+
+  case 314: /* type_specifier_nonarray: FE2M3VEC2  */
+#line 2297 "glslang.y"
+                {
+        parseContext.floate2m3ScalarVectorCheck((yyvsp[0].lex).loc, "fe2m3 vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloatE2M3;
+        (yyval.interm.type).setVector(2);
+    }
+#line 9220 "glslang_tab.cpp"
+    break;
+
+  case 315: /* type_specifier_nonarray: FE2M3VEC3  */
+#line 2303 "glslang.y"
+                {
+        parseContext.floate2m3ScalarVectorCheck((yyvsp[0].lex).loc, "fe2m3 vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloatE2M3;
+        (yyval.interm.type).setVector(3);
+    }
+#line 9231 "glslang_tab.cpp"
+    break;
+
+  case 316: /* type_specifier_nonarray: FE2M3VEC4  */
+#line 2309 "glslang.y"
                 {
         parseContext.floate2m3ScalarVectorCheck((yyvsp[0].lex).loc, "fe2m3 vector", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloatE2M3;
         (yyval.interm.type).setVector(4);
     }
-#line 9176 "glslang_tab.cpp"
-    break;
-
-  case 312: /* type_specifier_nonarray: FUE8M0VEC2  */
-#line 2279 "glslang.y"
-                 {
-        parseContext.floatue8m0ScalarVectorCheck((yyvsp[0].lex).loc, "fue8m0 vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloatUE8M0;
-        (yyval.interm.type).setVector(2);
-    }
-#line 9187 "glslang_tab.cpp"
-    break;
-
-  case 313: /* type_specifier_nonarray: FUE8M0VEC3  */
-#line 2285 "glslang.y"
-                 {
-        parseContext.floatue8m0ScalarVectorCheck((yyvsp[0].lex).loc, "fue8m0 vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloatUE8M0;
-        (yyval.interm.type).setVector(3);
-    }
-#line 9198 "glslang_tab.cpp"
-    break;
-
-  case 314: /* type_specifier_nonarray: FUE8M0VEC4  */
-#line 2291 "glslang.y"
-                 {
-        parseContext.floatue8m0ScalarVectorCheck((yyvsp[0].lex).loc, "fue8m0 vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloatUE8M0;
-        (yyval.interm.type).setVector(4);
-    }
-#line 9209 "glslang_tab.cpp"
-    break;
-
-  case 315: /* type_specifier_nonarray: FMXINT8VEC2  */
-#line 2297 "glslang.y"
-                  {
-        parseContext.floatmxint8ScalarVectorCheck((yyvsp[0].lex).loc, "fmxint8 vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloatMXINT8;
-        (yyval.interm.type).setVector(2);
-    }
-#line 9220 "glslang_tab.cpp"
-    break;
-
-  case 316: /* type_specifier_nonarray: FMXINT8VEC3  */
-#line 2303 "glslang.y"
-                  {
-        parseContext.floatmxint8ScalarVectorCheck((yyvsp[0].lex).loc, "fmxint8 vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloatMXINT8;
-        (yyval.interm.type).setVector(3);
-    }
-#line 9231 "glslang_tab.cpp"
-    break;
-
-  case 317: /* type_specifier_nonarray: FMXINT8VEC4  */
-#line 2309 "glslang.y"
-                  {
-        parseContext.floatmxint8ScalarVectorCheck((yyvsp[0].lex).loc, "fmxint8 vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloatMXINT8;
-        (yyval.interm.type).setVector(4);
-    }
 #line 9242 "glslang_tab.cpp"
     break;
 
-  case 318: /* type_specifier_nonarray: F16VEC2  */
+  case 317: /* type_specifier_nonarray: FUE8M0VEC2  */
 #line 2315 "glslang.y"
-              {
-        parseContext.float16ScalarVectorCheck((yyvsp[0].lex).loc, "half float vector", parseContext.symbolTable.atBuiltInLevel());
+                 {
+        parseContext.floatue8m0ScalarVectorCheck((yyvsp[0].lex).loc, "fue8m0 vector", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloat16;
+        (yyval.interm.type).basicType = EbtFloatUE8M0;
         (yyval.interm.type).setVector(2);
     }
 #line 9253 "glslang_tab.cpp"
     break;
 
-  case 319: /* type_specifier_nonarray: F16VEC3  */
+  case 318: /* type_specifier_nonarray: FUE8M0VEC3  */
 #line 2321 "glslang.y"
-              {
-        parseContext.float16ScalarVectorCheck((yyvsp[0].lex).loc, "half float vector", parseContext.symbolTable.atBuiltInLevel());
+                 {
+        parseContext.floatue8m0ScalarVectorCheck((yyvsp[0].lex).loc, "fue8m0 vector", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloat16;
+        (yyval.interm.type).basicType = EbtFloatUE8M0;
         (yyval.interm.type).setVector(3);
     }
 #line 9264 "glslang_tab.cpp"
     break;
 
-  case 320: /* type_specifier_nonarray: F16VEC4  */
+  case 319: /* type_specifier_nonarray: FUE8M0VEC4  */
 #line 2327 "glslang.y"
+                 {
+        parseContext.floatue8m0ScalarVectorCheck((yyvsp[0].lex).loc, "fue8m0 vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloatUE8M0;
+        (yyval.interm.type).setVector(4);
+    }
+#line 9275 "glslang_tab.cpp"
+    break;
+
+  case 320: /* type_specifier_nonarray: FMXINT8VEC2  */
+#line 2333 "glslang.y"
+                  {
+        parseContext.floatmxint8ScalarVectorCheck((yyvsp[0].lex).loc, "fmxint8 vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloatMXINT8;
+        (yyval.interm.type).setVector(2);
+    }
+#line 9286 "glslang_tab.cpp"
+    break;
+
+  case 321: /* type_specifier_nonarray: FMXINT8VEC3  */
+#line 2339 "glslang.y"
+                  {
+        parseContext.floatmxint8ScalarVectorCheck((yyvsp[0].lex).loc, "fmxint8 vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloatMXINT8;
+        (yyval.interm.type).setVector(3);
+    }
+#line 9297 "glslang_tab.cpp"
+    break;
+
+  case 322: /* type_specifier_nonarray: FMXINT8VEC4  */
+#line 2345 "glslang.y"
+                  {
+        parseContext.floatmxint8ScalarVectorCheck((yyvsp[0].lex).loc, "fmxint8 vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloatMXINT8;
+        (yyval.interm.type).setVector(4);
+    }
+#line 9308 "glslang_tab.cpp"
+    break;
+
+  case 323: /* type_specifier_nonarray: F16VEC2  */
+#line 2351 "glslang.y"
+              {
+        parseContext.float16ScalarVectorCheck((yyvsp[0].lex).loc, "half float vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloat16;
+        (yyval.interm.type).setVector(2);
+    }
+#line 9319 "glslang_tab.cpp"
+    break;
+
+  case 324: /* type_specifier_nonarray: F16VEC3  */
+#line 2357 "glslang.y"
+              {
+        parseContext.float16ScalarVectorCheck((yyvsp[0].lex).loc, "half float vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloat16;
+        (yyval.interm.type).setVector(3);
+    }
+#line 9330 "glslang_tab.cpp"
+    break;
+
+  case 325: /* type_specifier_nonarray: F16VEC4  */
+#line 2363 "glslang.y"
               {
         parseContext.float16ScalarVectorCheck((yyvsp[0].lex).loc, "half float vector", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat16;
         (yyval.interm.type).setVector(4);
     }
-#line 9275 "glslang_tab.cpp"
-    break;
-
-  case 321: /* type_specifier_nonarray: F32VEC2  */
-#line 2333 "glslang.y"
-              {
-        parseContext.explicitFloat32Check((yyvsp[0].lex).loc, "float32_t vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloat;
-        (yyval.interm.type).setVector(2);
-    }
-#line 9286 "glslang_tab.cpp"
-    break;
-
-  case 322: /* type_specifier_nonarray: F32VEC3  */
-#line 2339 "glslang.y"
-              {
-        parseContext.explicitFloat32Check((yyvsp[0].lex).loc, "float32_t vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloat;
-        (yyval.interm.type).setVector(3);
-    }
-#line 9297 "glslang_tab.cpp"
-    break;
-
-  case 323: /* type_specifier_nonarray: F32VEC4  */
-#line 2345 "glslang.y"
-              {
-        parseContext.explicitFloat32Check((yyvsp[0].lex).loc, "float32_t vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloat;
-        (yyval.interm.type).setVector(4);
-    }
-#line 9308 "glslang_tab.cpp"
-    break;
-
-  case 324: /* type_specifier_nonarray: F64VEC2  */
-#line 2351 "glslang.y"
-              {
-        parseContext.explicitFloat64Check((yyvsp[0].lex).loc, "float64_t vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtDouble;
-        (yyval.interm.type).setVector(2);
-    }
-#line 9319 "glslang_tab.cpp"
-    break;
-
-  case 325: /* type_specifier_nonarray: F64VEC3  */
-#line 2357 "glslang.y"
-              {
-        parseContext.explicitFloat64Check((yyvsp[0].lex).loc, "float64_t vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtDouble;
-        (yyval.interm.type).setVector(3);
-    }
-#line 9330 "glslang_tab.cpp"
-    break;
-
-  case 326: /* type_specifier_nonarray: F64VEC4  */
-#line 2363 "glslang.y"
-              {
-        parseContext.explicitFloat64Check((yyvsp[0].lex).loc, "float64_t vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtDouble;
-        (yyval.interm.type).setVector(4);
-    }
 #line 9341 "glslang_tab.cpp"
     break;
 
-  case 327: /* type_specifier_nonarray: I8VEC2  */
+  case 326: /* type_specifier_nonarray: F32VEC2  */
 #line 2369 "glslang.y"
-             {
-        parseContext.int8ScalarVectorCheck((yyvsp[0].lex).loc, "8-bit signed integer vector", parseContext.symbolTable.atBuiltInLevel());
+              {
+        parseContext.explicitFloat32Check((yyvsp[0].lex).loc, "float32_t vector", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtInt8;
+        (yyval.interm.type).basicType = EbtFloat;
         (yyval.interm.type).setVector(2);
     }
 #line 9352 "glslang_tab.cpp"
     break;
 
-  case 328: /* type_specifier_nonarray: I8VEC3  */
+  case 327: /* type_specifier_nonarray: F32VEC3  */
 #line 2375 "glslang.y"
-             {
-        parseContext.int8ScalarVectorCheck((yyvsp[0].lex).loc, "8-bit signed integer vector", parseContext.symbolTable.atBuiltInLevel());
+              {
+        parseContext.explicitFloat32Check((yyvsp[0].lex).loc, "float32_t vector", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtInt8;
+        (yyval.interm.type).basicType = EbtFloat;
         (yyval.interm.type).setVector(3);
     }
 #line 9363 "glslang_tab.cpp"
     break;
 
-  case 329: /* type_specifier_nonarray: I8VEC4  */
+  case 328: /* type_specifier_nonarray: F32VEC4  */
 #line 2381 "glslang.y"
+              {
+        parseContext.explicitFloat32Check((yyvsp[0].lex).loc, "float32_t vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloat;
+        (yyval.interm.type).setVector(4);
+    }
+#line 9374 "glslang_tab.cpp"
+    break;
+
+  case 329: /* type_specifier_nonarray: F64VEC2  */
+#line 2387 "glslang.y"
+              {
+        parseContext.explicitFloat64Check((yyvsp[0].lex).loc, "float64_t vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtDouble;
+        (yyval.interm.type).setVector(2);
+    }
+#line 9385 "glslang_tab.cpp"
+    break;
+
+  case 330: /* type_specifier_nonarray: F64VEC3  */
+#line 2393 "glslang.y"
+              {
+        parseContext.explicitFloat64Check((yyvsp[0].lex).loc, "float64_t vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtDouble;
+        (yyval.interm.type).setVector(3);
+    }
+#line 9396 "glslang_tab.cpp"
+    break;
+
+  case 331: /* type_specifier_nonarray: F64VEC4  */
+#line 2399 "glslang.y"
+              {
+        parseContext.explicitFloat64Check((yyvsp[0].lex).loc, "float64_t vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtDouble;
+        (yyval.interm.type).setVector(4);
+    }
+#line 9407 "glslang_tab.cpp"
+    break;
+
+  case 332: /* type_specifier_nonarray: I8VEC2  */
+#line 2405 "glslang.y"
+             {
+        parseContext.int8ScalarVectorCheck((yyvsp[0].lex).loc, "8-bit signed integer vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtInt8;
+        (yyval.interm.type).setVector(2);
+    }
+#line 9418 "glslang_tab.cpp"
+    break;
+
+  case 333: /* type_specifier_nonarray: I8VEC3  */
+#line 2411 "glslang.y"
+             {
+        parseContext.int8ScalarVectorCheck((yyvsp[0].lex).loc, "8-bit signed integer vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtInt8;
+        (yyval.interm.type).setVector(3);
+    }
+#line 9429 "glslang_tab.cpp"
+    break;
+
+  case 334: /* type_specifier_nonarray: I8VEC4  */
+#line 2417 "glslang.y"
              {
         parseContext.int8ScalarVectorCheck((yyvsp[0].lex).loc, "8-bit signed integer vector", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtInt8;
         (yyval.interm.type).setVector(4);
     }
-#line 9374 "glslang_tab.cpp"
-    break;
-
-  case 330: /* type_specifier_nonarray: I16VEC2  */
-#line 2387 "glslang.y"
-              {
-        parseContext.int16ScalarVectorCheck((yyvsp[0].lex).loc, "16-bit signed integer vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtInt16;
-        (yyval.interm.type).setVector(2);
-    }
-#line 9385 "glslang_tab.cpp"
-    break;
-
-  case 331: /* type_specifier_nonarray: I16VEC3  */
-#line 2393 "glslang.y"
-              {
-        parseContext.int16ScalarVectorCheck((yyvsp[0].lex).loc, "16-bit signed integer vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtInt16;
-        (yyval.interm.type).setVector(3);
-    }
-#line 9396 "glslang_tab.cpp"
-    break;
-
-  case 332: /* type_specifier_nonarray: I16VEC4  */
-#line 2399 "glslang.y"
-              {
-        parseContext.int16ScalarVectorCheck((yyvsp[0].lex).loc, "16-bit signed integer vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtInt16;
-        (yyval.interm.type).setVector(4);
-    }
-#line 9407 "glslang_tab.cpp"
-    break;
-
-  case 333: /* type_specifier_nonarray: I32VEC2  */
-#line 2405 "glslang.y"
-              {
-        parseContext.explicitInt32Check((yyvsp[0].lex).loc, "32-bit signed integer vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtInt;
-        (yyval.interm.type).setVector(2);
-    }
-#line 9418 "glslang_tab.cpp"
-    break;
-
-  case 334: /* type_specifier_nonarray: I32VEC3  */
-#line 2411 "glslang.y"
-              {
-        parseContext.explicitInt32Check((yyvsp[0].lex).loc, "32-bit signed integer vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtInt;
-        (yyval.interm.type).setVector(3);
-    }
-#line 9429 "glslang_tab.cpp"
-    break;
-
-  case 335: /* type_specifier_nonarray: I32VEC4  */
-#line 2417 "glslang.y"
-              {
-        parseContext.explicitInt32Check((yyvsp[0].lex).loc, "32-bit signed integer vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtInt;
-        (yyval.interm.type).setVector(4);
-    }
 #line 9440 "glslang_tab.cpp"
     break;
 
-  case 336: /* type_specifier_nonarray: I64VEC2  */
+  case 335: /* type_specifier_nonarray: I16VEC2  */
 #line 2423 "glslang.y"
               {
-        parseContext.int64Check((yyvsp[0].lex).loc, "64-bit integer vector", parseContext.symbolTable.atBuiltInLevel());
+        parseContext.int16ScalarVectorCheck((yyvsp[0].lex).loc, "16-bit signed integer vector", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtInt64;
+        (yyval.interm.type).basicType = EbtInt16;
         (yyval.interm.type).setVector(2);
     }
 #line 9451 "glslang_tab.cpp"
     break;
 
-  case 337: /* type_specifier_nonarray: I64VEC3  */
+  case 336: /* type_specifier_nonarray: I16VEC3  */
 #line 2429 "glslang.y"
               {
-        parseContext.int64Check((yyvsp[0].lex).loc, "64-bit integer vector", parseContext.symbolTable.atBuiltInLevel());
+        parseContext.int16ScalarVectorCheck((yyvsp[0].lex).loc, "16-bit signed integer vector", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtInt64;
+        (yyval.interm.type).basicType = EbtInt16;
         (yyval.interm.type).setVector(3);
     }
 #line 9462 "glslang_tab.cpp"
     break;
 
-  case 338: /* type_specifier_nonarray: I64VEC4  */
+  case 337: /* type_specifier_nonarray: I16VEC4  */
 #line 2435 "glslang.y"
+              {
+        parseContext.int16ScalarVectorCheck((yyvsp[0].lex).loc, "16-bit signed integer vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtInt16;
+        (yyval.interm.type).setVector(4);
+    }
+#line 9473 "glslang_tab.cpp"
+    break;
+
+  case 338: /* type_specifier_nonarray: I32VEC2  */
+#line 2441 "glslang.y"
+              {
+        parseContext.explicitInt32Check((yyvsp[0].lex).loc, "32-bit signed integer vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtInt;
+        (yyval.interm.type).setVector(2);
+    }
+#line 9484 "glslang_tab.cpp"
+    break;
+
+  case 339: /* type_specifier_nonarray: I32VEC3  */
+#line 2447 "glslang.y"
+              {
+        parseContext.explicitInt32Check((yyvsp[0].lex).loc, "32-bit signed integer vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtInt;
+        (yyval.interm.type).setVector(3);
+    }
+#line 9495 "glslang_tab.cpp"
+    break;
+
+  case 340: /* type_specifier_nonarray: I32VEC4  */
+#line 2453 "glslang.y"
+              {
+        parseContext.explicitInt32Check((yyvsp[0].lex).loc, "32-bit signed integer vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtInt;
+        (yyval.interm.type).setVector(4);
+    }
+#line 9506 "glslang_tab.cpp"
+    break;
+
+  case 341: /* type_specifier_nonarray: I64VEC2  */
+#line 2459 "glslang.y"
+              {
+        parseContext.int64Check((yyvsp[0].lex).loc, "64-bit integer vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtInt64;
+        (yyval.interm.type).setVector(2);
+    }
+#line 9517 "glslang_tab.cpp"
+    break;
+
+  case 342: /* type_specifier_nonarray: I64VEC3  */
+#line 2465 "glslang.y"
+              {
+        parseContext.int64Check((yyvsp[0].lex).loc, "64-bit integer vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtInt64;
+        (yyval.interm.type).setVector(3);
+    }
+#line 9528 "glslang_tab.cpp"
+    break;
+
+  case 343: /* type_specifier_nonarray: I64VEC4  */
+#line 2471 "glslang.y"
               {
         parseContext.int64Check((yyvsp[0].lex).loc, "64-bit integer vector", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtInt64;
         (yyval.interm.type).setVector(4);
     }
-#line 9473 "glslang_tab.cpp"
-    break;
-
-  case 339: /* type_specifier_nonarray: U8VEC2  */
-#line 2441 "glslang.y"
-             {
-        parseContext.int8ScalarVectorCheck((yyvsp[0].lex).loc, "8-bit unsigned integer vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtUint8;
-        (yyval.interm.type).setVector(2);
-    }
-#line 9484 "glslang_tab.cpp"
-    break;
-
-  case 340: /* type_specifier_nonarray: U8VEC3  */
-#line 2447 "glslang.y"
-             {
-        parseContext.int8ScalarVectorCheck((yyvsp[0].lex).loc, "8-bit unsigned integer vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtUint8;
-        (yyval.interm.type).setVector(3);
-    }
-#line 9495 "glslang_tab.cpp"
-    break;
-
-  case 341: /* type_specifier_nonarray: U8VEC4  */
-#line 2453 "glslang.y"
-             {
-        parseContext.int8ScalarVectorCheck((yyvsp[0].lex).loc, "8-bit unsigned integer vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtUint8;
-        (yyval.interm.type).setVector(4);
-    }
-#line 9506 "glslang_tab.cpp"
-    break;
-
-  case 342: /* type_specifier_nonarray: U16VEC2  */
-#line 2459 "glslang.y"
-              {
-        parseContext.int16ScalarVectorCheck((yyvsp[0].lex).loc, "16-bit unsigned integer vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtUint16;
-        (yyval.interm.type).setVector(2);
-    }
-#line 9517 "glslang_tab.cpp"
-    break;
-
-  case 343: /* type_specifier_nonarray: U16VEC3  */
-#line 2465 "glslang.y"
-              {
-        parseContext.int16ScalarVectorCheck((yyvsp[0].lex).loc, "16-bit unsigned integer vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtUint16;
-        (yyval.interm.type).setVector(3);
-    }
-#line 9528 "glslang_tab.cpp"
-    break;
-
-  case 344: /* type_specifier_nonarray: U16VEC4  */
-#line 2471 "glslang.y"
-              {
-        parseContext.int16ScalarVectorCheck((yyvsp[0].lex).loc, "16-bit unsigned integer vector", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtUint16;
-        (yyval.interm.type).setVector(4);
-    }
 #line 9539 "glslang_tab.cpp"
     break;
 
-  case 345: /* type_specifier_nonarray: U32VEC2  */
+  case 344: /* type_specifier_nonarray: U8VEC2  */
 #line 2477 "glslang.y"
-              {
-        parseContext.explicitInt32Check((yyvsp[0].lex).loc, "32-bit unsigned integer vector", parseContext.symbolTable.atBuiltInLevel());
+             {
+        parseContext.int8ScalarVectorCheck((yyvsp[0].lex).loc, "8-bit unsigned integer vector", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtUint;
+        (yyval.interm.type).basicType = EbtUint8;
         (yyval.interm.type).setVector(2);
     }
 #line 9550 "glslang_tab.cpp"
     break;
 
-  case 346: /* type_specifier_nonarray: U32VEC3  */
+  case 345: /* type_specifier_nonarray: U8VEC3  */
 #line 2483 "glslang.y"
+             {
+        parseContext.int8ScalarVectorCheck((yyvsp[0].lex).loc, "8-bit unsigned integer vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtUint8;
+        (yyval.interm.type).setVector(3);
+    }
+#line 9561 "glslang_tab.cpp"
+    break;
+
+  case 346: /* type_specifier_nonarray: U8VEC4  */
+#line 2489 "glslang.y"
+             {
+        parseContext.int8ScalarVectorCheck((yyvsp[0].lex).loc, "8-bit unsigned integer vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtUint8;
+        (yyval.interm.type).setVector(4);
+    }
+#line 9572 "glslang_tab.cpp"
+    break;
+
+  case 347: /* type_specifier_nonarray: U16VEC2  */
+#line 2495 "glslang.y"
+              {
+        parseContext.int16ScalarVectorCheck((yyvsp[0].lex).loc, "16-bit unsigned integer vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtUint16;
+        (yyval.interm.type).setVector(2);
+    }
+#line 9583 "glslang_tab.cpp"
+    break;
+
+  case 348: /* type_specifier_nonarray: U16VEC3  */
+#line 2501 "glslang.y"
+              {
+        parseContext.int16ScalarVectorCheck((yyvsp[0].lex).loc, "16-bit unsigned integer vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtUint16;
+        (yyval.interm.type).setVector(3);
+    }
+#line 9594 "glslang_tab.cpp"
+    break;
+
+  case 349: /* type_specifier_nonarray: U16VEC4  */
+#line 2507 "glslang.y"
+              {
+        parseContext.int16ScalarVectorCheck((yyvsp[0].lex).loc, "16-bit unsigned integer vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtUint16;
+        (yyval.interm.type).setVector(4);
+    }
+#line 9605 "glslang_tab.cpp"
+    break;
+
+  case 350: /* type_specifier_nonarray: U32VEC2  */
+#line 2513 "glslang.y"
+              {
+        parseContext.explicitInt32Check((yyvsp[0].lex).loc, "32-bit unsigned integer vector", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtUint;
+        (yyval.interm.type).setVector(2);
+    }
+#line 9616 "glslang_tab.cpp"
+    break;
+
+  case 351: /* type_specifier_nonarray: U32VEC3  */
+#line 2519 "glslang.y"
               {
         parseContext.explicitInt32Check((yyvsp[0].lex).loc, "32-bit unsigned integer vector", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtUint;
         (yyval.interm.type).setVector(3);
     }
-#line 9561 "glslang_tab.cpp"
+#line 9627 "glslang_tab.cpp"
     break;
 
-  case 347: /* type_specifier_nonarray: U32VEC4  */
-#line 2489 "glslang.y"
+  case 352: /* type_specifier_nonarray: U32VEC4  */
+#line 2525 "glslang.y"
               {
         parseContext.explicitInt32Check((yyvsp[0].lex).loc, "32-bit unsigned integer vector", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtUint;
         (yyval.interm.type).setVector(4);
     }
-#line 9572 "glslang_tab.cpp"
+#line 9638 "glslang_tab.cpp"
     break;
 
-  case 348: /* type_specifier_nonarray: U64VEC2  */
-#line 2495 "glslang.y"
+  case 353: /* type_specifier_nonarray: U64VEC2  */
+#line 2531 "glslang.y"
               {
         parseContext.int64Check((yyvsp[0].lex).loc, "64-bit unsigned integer vector", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtUint64;
         (yyval.interm.type).setVector(2);
     }
-#line 9583 "glslang_tab.cpp"
+#line 9649 "glslang_tab.cpp"
     break;
 
-  case 349: /* type_specifier_nonarray: U64VEC3  */
-#line 2501 "glslang.y"
+  case 354: /* type_specifier_nonarray: U64VEC3  */
+#line 2537 "glslang.y"
               {
         parseContext.int64Check((yyvsp[0].lex).loc, "64-bit unsigned integer vector", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtUint64;
         (yyval.interm.type).setVector(3);
     }
-#line 9594 "glslang_tab.cpp"
+#line 9660 "glslang_tab.cpp"
     break;
 
-  case 350: /* type_specifier_nonarray: U64VEC4  */
-#line 2507 "glslang.y"
+  case 355: /* type_specifier_nonarray: U64VEC4  */
+#line 2543 "glslang.y"
               {
         parseContext.int64Check((yyvsp[0].lex).loc, "64-bit unsigned integer vector", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtUint64;
         (yyval.interm.type).setVector(4);
     }
-#line 9605 "glslang_tab.cpp"
+#line 9671 "glslang_tab.cpp"
     break;
 
-  case 351: /* type_specifier_nonarray: DMAT2  */
-#line 2513 "glslang.y"
+  case 356: /* type_specifier_nonarray: DMAT2  */
+#line 2549 "glslang.y"
             {
         parseContext.requireProfile((yyvsp[0].lex).loc, ECoreProfile | ECompatibilityProfile, "double matrix");
         if (! parseContext.symbolTable.atBuiltInLevel())
@@ -9614,11 +9680,11 @@ yyreduce:
         (yyval.interm.type).basicType = EbtDouble;
         (yyval.interm.type).setMatrix(2, 2);
     }
-#line 9618 "glslang_tab.cpp"
+#line 9684 "glslang_tab.cpp"
     break;
 
-  case 352: /* type_specifier_nonarray: DMAT3  */
-#line 2521 "glslang.y"
+  case 357: /* type_specifier_nonarray: DMAT3  */
+#line 2557 "glslang.y"
             {
         parseContext.requireProfile((yyvsp[0].lex).loc, ECoreProfile | ECompatibilityProfile, "double matrix");
         if (! parseContext.symbolTable.atBuiltInLevel())
@@ -9627,11 +9693,11 @@ yyreduce:
         (yyval.interm.type).basicType = EbtDouble;
         (yyval.interm.type).setMatrix(3, 3);
     }
-#line 9631 "glslang_tab.cpp"
+#line 9697 "glslang_tab.cpp"
     break;
 
-  case 353: /* type_specifier_nonarray: DMAT4  */
-#line 2529 "glslang.y"
+  case 358: /* type_specifier_nonarray: DMAT4  */
+#line 2565 "glslang.y"
             {
         parseContext.requireProfile((yyvsp[0].lex).loc, ECoreProfile | ECompatibilityProfile, "double matrix");
         if (! parseContext.symbolTable.atBuiltInLevel())
@@ -9640,11 +9706,11 @@ yyreduce:
         (yyval.interm.type).basicType = EbtDouble;
         (yyval.interm.type).setMatrix(4, 4);
     }
-#line 9644 "glslang_tab.cpp"
+#line 9710 "glslang_tab.cpp"
     break;
 
-  case 354: /* type_specifier_nonarray: DMAT2X2  */
-#line 2537 "glslang.y"
+  case 359: /* type_specifier_nonarray: DMAT2X2  */
+#line 2573 "glslang.y"
               {
         parseContext.requireProfile((yyvsp[0].lex).loc, ECoreProfile | ECompatibilityProfile, "double matrix");
         if (! parseContext.symbolTable.atBuiltInLevel())
@@ -9653,11 +9719,11 @@ yyreduce:
         (yyval.interm.type).basicType = EbtDouble;
         (yyval.interm.type).setMatrix(2, 2);
     }
-#line 9657 "glslang_tab.cpp"
+#line 9723 "glslang_tab.cpp"
     break;
 
-  case 355: /* type_specifier_nonarray: DMAT2X3  */
-#line 2545 "glslang.y"
+  case 360: /* type_specifier_nonarray: DMAT2X3  */
+#line 2581 "glslang.y"
               {
         parseContext.requireProfile((yyvsp[0].lex).loc, ECoreProfile | ECompatibilityProfile, "double matrix");
         if (! parseContext.symbolTable.atBuiltInLevel())
@@ -9666,11 +9732,11 @@ yyreduce:
         (yyval.interm.type).basicType = EbtDouble;
         (yyval.interm.type).setMatrix(2, 3);
     }
-#line 9670 "glslang_tab.cpp"
+#line 9736 "glslang_tab.cpp"
     break;
 
-  case 356: /* type_specifier_nonarray: DMAT2X4  */
-#line 2553 "glslang.y"
+  case 361: /* type_specifier_nonarray: DMAT2X4  */
+#line 2589 "glslang.y"
               {
         parseContext.requireProfile((yyvsp[0].lex).loc, ECoreProfile | ECompatibilityProfile, "double matrix");
         if (! parseContext.symbolTable.atBuiltInLevel())
@@ -9679,11 +9745,11 @@ yyreduce:
         (yyval.interm.type).basicType = EbtDouble;
         (yyval.interm.type).setMatrix(2, 4);
     }
-#line 9683 "glslang_tab.cpp"
+#line 9749 "glslang_tab.cpp"
     break;
 
-  case 357: /* type_specifier_nonarray: DMAT3X2  */
-#line 2561 "glslang.y"
+  case 362: /* type_specifier_nonarray: DMAT3X2  */
+#line 2597 "glslang.y"
               {
         parseContext.requireProfile((yyvsp[0].lex).loc, ECoreProfile | ECompatibilityProfile, "double matrix");
         if (! parseContext.symbolTable.atBuiltInLevel())
@@ -9692,11 +9758,11 @@ yyreduce:
         (yyval.interm.type).basicType = EbtDouble;
         (yyval.interm.type).setMatrix(3, 2);
     }
-#line 9696 "glslang_tab.cpp"
+#line 9762 "glslang_tab.cpp"
     break;
 
-  case 358: /* type_specifier_nonarray: DMAT3X3  */
-#line 2569 "glslang.y"
+  case 363: /* type_specifier_nonarray: DMAT3X3  */
+#line 2605 "glslang.y"
               {
         parseContext.requireProfile((yyvsp[0].lex).loc, ECoreProfile | ECompatibilityProfile, "double matrix");
         if (! parseContext.symbolTable.atBuiltInLevel())
@@ -9705,11 +9771,11 @@ yyreduce:
         (yyval.interm.type).basicType = EbtDouble;
         (yyval.interm.type).setMatrix(3, 3);
     }
-#line 9709 "glslang_tab.cpp"
+#line 9775 "glslang_tab.cpp"
     break;
 
-  case 359: /* type_specifier_nonarray: DMAT3X4  */
-#line 2577 "glslang.y"
+  case 364: /* type_specifier_nonarray: DMAT3X4  */
+#line 2613 "glslang.y"
               {
         parseContext.requireProfile((yyvsp[0].lex).loc, ECoreProfile | ECompatibilityProfile, "double matrix");
         if (! parseContext.symbolTable.atBuiltInLevel())
@@ -9718,11 +9784,11 @@ yyreduce:
         (yyval.interm.type).basicType = EbtDouble;
         (yyval.interm.type).setMatrix(3, 4);
     }
-#line 9722 "glslang_tab.cpp"
+#line 9788 "glslang_tab.cpp"
     break;
 
-  case 360: /* type_specifier_nonarray: DMAT4X2  */
-#line 2585 "glslang.y"
+  case 365: /* type_specifier_nonarray: DMAT4X2  */
+#line 2621 "glslang.y"
               {
         parseContext.requireProfile((yyvsp[0].lex).loc, ECoreProfile | ECompatibilityProfile, "double matrix");
         if (! parseContext.symbolTable.atBuiltInLevel())
@@ -9731,11 +9797,11 @@ yyreduce:
         (yyval.interm.type).basicType = EbtDouble;
         (yyval.interm.type).setMatrix(4, 2);
     }
-#line 9735 "glslang_tab.cpp"
+#line 9801 "glslang_tab.cpp"
     break;
 
-  case 361: /* type_specifier_nonarray: DMAT4X3  */
-#line 2593 "glslang.y"
+  case 366: /* type_specifier_nonarray: DMAT4X3  */
+#line 2629 "glslang.y"
               {
         parseContext.requireProfile((yyvsp[0].lex).loc, ECoreProfile | ECompatibilityProfile, "double matrix");
         if (! parseContext.symbolTable.atBuiltInLevel())
@@ -9744,11 +9810,11 @@ yyreduce:
         (yyval.interm.type).basicType = EbtDouble;
         (yyval.interm.type).setMatrix(4, 3);
     }
-#line 9748 "glslang_tab.cpp"
+#line 9814 "glslang_tab.cpp"
     break;
 
-  case 362: /* type_specifier_nonarray: DMAT4X4  */
-#line 2601 "glslang.y"
+  case 367: /* type_specifier_nonarray: DMAT4X4  */
+#line 2637 "glslang.y"
               {
         parseContext.requireProfile((yyvsp[0].lex).loc, ECoreProfile | ECompatibilityProfile, "double matrix");
         if (! parseContext.symbolTable.atBuiltInLevel())
@@ -9757,89 +9823,23 @@ yyreduce:
         (yyval.interm.type).basicType = EbtDouble;
         (yyval.interm.type).setMatrix(4, 4);
     }
-#line 9761 "glslang_tab.cpp"
-    break;
-
-  case 363: /* type_specifier_nonarray: F16MAT2  */
-#line 2609 "glslang.y"
-              {
-        parseContext.float16Check((yyvsp[0].lex).loc, "half float matrix", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloat16;
-        (yyval.interm.type).setMatrix(2, 2);
-    }
-#line 9772 "glslang_tab.cpp"
-    break;
-
-  case 364: /* type_specifier_nonarray: F16MAT3  */
-#line 2615 "glslang.y"
-              {
-        parseContext.float16Check((yyvsp[0].lex).loc, "half float matrix", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloat16;
-        (yyval.interm.type).setMatrix(3, 3);
-    }
-#line 9783 "glslang_tab.cpp"
-    break;
-
-  case 365: /* type_specifier_nonarray: F16MAT4  */
-#line 2621 "glslang.y"
-              {
-        parseContext.float16Check((yyvsp[0].lex).loc, "half float matrix", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloat16;
-        (yyval.interm.type).setMatrix(4, 4);
-    }
-#line 9794 "glslang_tab.cpp"
-    break;
-
-  case 366: /* type_specifier_nonarray: F16MAT2X2  */
-#line 2627 "glslang.y"
-                {
-        parseContext.float16Check((yyvsp[0].lex).loc, "half float matrix", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloat16;
-        (yyval.interm.type).setMatrix(2, 2);
-    }
-#line 9805 "glslang_tab.cpp"
-    break;
-
-  case 367: /* type_specifier_nonarray: F16MAT2X3  */
-#line 2633 "glslang.y"
-                {
-        parseContext.float16Check((yyvsp[0].lex).loc, "half float matrix", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloat16;
-        (yyval.interm.type).setMatrix(2, 3);
-    }
-#line 9816 "glslang_tab.cpp"
-    break;
-
-  case 368: /* type_specifier_nonarray: F16MAT2X4  */
-#line 2639 "glslang.y"
-                {
-        parseContext.float16Check((yyvsp[0].lex).loc, "half float matrix", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloat16;
-        (yyval.interm.type).setMatrix(2, 4);
-    }
 #line 9827 "glslang_tab.cpp"
     break;
 
-  case 369: /* type_specifier_nonarray: F16MAT3X2  */
+  case 368: /* type_specifier_nonarray: F16MAT2  */
 #line 2645 "glslang.y"
-                {
+              {
         parseContext.float16Check((yyvsp[0].lex).loc, "half float matrix", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat16;
-        (yyval.interm.type).setMatrix(3, 2);
+        (yyval.interm.type).setMatrix(2, 2);
     }
 #line 9838 "glslang_tab.cpp"
     break;
 
-  case 370: /* type_specifier_nonarray: F16MAT3X3  */
+  case 369: /* type_specifier_nonarray: F16MAT3  */
 #line 2651 "glslang.y"
-                {
+              {
         parseContext.float16Check((yyvsp[0].lex).loc, "half float matrix", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat16;
@@ -9848,130 +9848,130 @@ yyreduce:
 #line 9849 "glslang_tab.cpp"
     break;
 
-  case 371: /* type_specifier_nonarray: F16MAT3X4  */
+  case 370: /* type_specifier_nonarray: F16MAT4  */
 #line 2657 "glslang.y"
+              {
+        parseContext.float16Check((yyvsp[0].lex).loc, "half float matrix", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloat16;
+        (yyval.interm.type).setMatrix(4, 4);
+    }
+#line 9860 "glslang_tab.cpp"
+    break;
+
+  case 371: /* type_specifier_nonarray: F16MAT2X2  */
+#line 2663 "glslang.y"
+                {
+        parseContext.float16Check((yyvsp[0].lex).loc, "half float matrix", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloat16;
+        (yyval.interm.type).setMatrix(2, 2);
+    }
+#line 9871 "glslang_tab.cpp"
+    break;
+
+  case 372: /* type_specifier_nonarray: F16MAT2X3  */
+#line 2669 "glslang.y"
+                {
+        parseContext.float16Check((yyvsp[0].lex).loc, "half float matrix", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloat16;
+        (yyval.interm.type).setMatrix(2, 3);
+    }
+#line 9882 "glslang_tab.cpp"
+    break;
+
+  case 373: /* type_specifier_nonarray: F16MAT2X4  */
+#line 2675 "glslang.y"
+                {
+        parseContext.float16Check((yyvsp[0].lex).loc, "half float matrix", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloat16;
+        (yyval.interm.type).setMatrix(2, 4);
+    }
+#line 9893 "glslang_tab.cpp"
+    break;
+
+  case 374: /* type_specifier_nonarray: F16MAT3X2  */
+#line 2681 "glslang.y"
+                {
+        parseContext.float16Check((yyvsp[0].lex).loc, "half float matrix", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloat16;
+        (yyval.interm.type).setMatrix(3, 2);
+    }
+#line 9904 "glslang_tab.cpp"
+    break;
+
+  case 375: /* type_specifier_nonarray: F16MAT3X3  */
+#line 2687 "glslang.y"
+                {
+        parseContext.float16Check((yyvsp[0].lex).loc, "half float matrix", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloat16;
+        (yyval.interm.type).setMatrix(3, 3);
+    }
+#line 9915 "glslang_tab.cpp"
+    break;
+
+  case 376: /* type_specifier_nonarray: F16MAT3X4  */
+#line 2693 "glslang.y"
                 {
         parseContext.float16Check((yyvsp[0].lex).loc, "half float matrix", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat16;
         (yyval.interm.type).setMatrix(3, 4);
     }
-#line 9860 "glslang_tab.cpp"
+#line 9926 "glslang_tab.cpp"
     break;
 
-  case 372: /* type_specifier_nonarray: F16MAT4X2  */
-#line 2663 "glslang.y"
+  case 377: /* type_specifier_nonarray: F16MAT4X2  */
+#line 2699 "glslang.y"
                 {
         parseContext.float16Check((yyvsp[0].lex).loc, "half float matrix", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat16;
         (yyval.interm.type).setMatrix(4, 2);
     }
-#line 9871 "glslang_tab.cpp"
+#line 9937 "glslang_tab.cpp"
     break;
 
-  case 373: /* type_specifier_nonarray: F16MAT4X3  */
-#line 2669 "glslang.y"
+  case 378: /* type_specifier_nonarray: F16MAT4X3  */
+#line 2705 "glslang.y"
                 {
         parseContext.float16Check((yyvsp[0].lex).loc, "half float matrix", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat16;
         (yyval.interm.type).setMatrix(4, 3);
     }
-#line 9882 "glslang_tab.cpp"
+#line 9948 "glslang_tab.cpp"
     break;
 
-  case 374: /* type_specifier_nonarray: F16MAT4X4  */
-#line 2675 "glslang.y"
+  case 379: /* type_specifier_nonarray: F16MAT4X4  */
+#line 2711 "glslang.y"
                 {
         parseContext.float16Check((yyvsp[0].lex).loc, "half float matrix", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat16;
         (yyval.interm.type).setMatrix(4, 4);
     }
-#line 9893 "glslang_tab.cpp"
-    break;
-
-  case 375: /* type_specifier_nonarray: F32MAT2  */
-#line 2681 "glslang.y"
-              {
-        parseContext.explicitFloat32Check((yyvsp[0].lex).loc, "float32_t matrix", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloat;
-        (yyval.interm.type).setMatrix(2, 2);
-    }
-#line 9904 "glslang_tab.cpp"
-    break;
-
-  case 376: /* type_specifier_nonarray: F32MAT3  */
-#line 2687 "glslang.y"
-              {
-        parseContext.explicitFloat32Check((yyvsp[0].lex).loc, "float32_t matrix", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloat;
-        (yyval.interm.type).setMatrix(3, 3);
-    }
-#line 9915 "glslang_tab.cpp"
-    break;
-
-  case 377: /* type_specifier_nonarray: F32MAT4  */
-#line 2693 "glslang.y"
-              {
-        parseContext.explicitFloat32Check((yyvsp[0].lex).loc, "float32_t matrix", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloat;
-        (yyval.interm.type).setMatrix(4, 4);
-    }
-#line 9926 "glslang_tab.cpp"
-    break;
-
-  case 378: /* type_specifier_nonarray: F32MAT2X2  */
-#line 2699 "glslang.y"
-                {
-        parseContext.explicitFloat32Check((yyvsp[0].lex).loc, "float32_t matrix", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloat;
-        (yyval.interm.type).setMatrix(2, 2);
-    }
-#line 9937 "glslang_tab.cpp"
-    break;
-
-  case 379: /* type_specifier_nonarray: F32MAT2X3  */
-#line 2705 "glslang.y"
-                {
-        parseContext.explicitFloat32Check((yyvsp[0].lex).loc, "float32_t matrix", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloat;
-        (yyval.interm.type).setMatrix(2, 3);
-    }
-#line 9948 "glslang_tab.cpp"
-    break;
-
-  case 380: /* type_specifier_nonarray: F32MAT2X4  */
-#line 2711 "glslang.y"
-                {
-        parseContext.explicitFloat32Check((yyvsp[0].lex).loc, "float32_t matrix", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtFloat;
-        (yyval.interm.type).setMatrix(2, 4);
-    }
 #line 9959 "glslang_tab.cpp"
     break;
 
-  case 381: /* type_specifier_nonarray: F32MAT3X2  */
+  case 380: /* type_specifier_nonarray: F32MAT2  */
 #line 2717 "glslang.y"
-                {
+              {
         parseContext.explicitFloat32Check((yyvsp[0].lex).loc, "float32_t matrix", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat;
-        (yyval.interm.type).setMatrix(3, 2);
+        (yyval.interm.type).setMatrix(2, 2);
     }
 #line 9970 "glslang_tab.cpp"
     break;
 
-  case 382: /* type_specifier_nonarray: F32MAT3X3  */
+  case 381: /* type_specifier_nonarray: F32MAT3  */
 #line 2723 "glslang.y"
-                {
+              {
         parseContext.explicitFloat32Check((yyvsp[0].lex).loc, "float32_t matrix", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat;
@@ -9980,130 +9980,130 @@ yyreduce:
 #line 9981 "glslang_tab.cpp"
     break;
 
-  case 383: /* type_specifier_nonarray: F32MAT3X4  */
+  case 382: /* type_specifier_nonarray: F32MAT4  */
 #line 2729 "glslang.y"
+              {
+        parseContext.explicitFloat32Check((yyvsp[0].lex).loc, "float32_t matrix", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloat;
+        (yyval.interm.type).setMatrix(4, 4);
+    }
+#line 9992 "glslang_tab.cpp"
+    break;
+
+  case 383: /* type_specifier_nonarray: F32MAT2X2  */
+#line 2735 "glslang.y"
+                {
+        parseContext.explicitFloat32Check((yyvsp[0].lex).loc, "float32_t matrix", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloat;
+        (yyval.interm.type).setMatrix(2, 2);
+    }
+#line 10003 "glslang_tab.cpp"
+    break;
+
+  case 384: /* type_specifier_nonarray: F32MAT2X3  */
+#line 2741 "glslang.y"
+                {
+        parseContext.explicitFloat32Check((yyvsp[0].lex).loc, "float32_t matrix", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloat;
+        (yyval.interm.type).setMatrix(2, 3);
+    }
+#line 10014 "glslang_tab.cpp"
+    break;
+
+  case 385: /* type_specifier_nonarray: F32MAT2X4  */
+#line 2747 "glslang.y"
+                {
+        parseContext.explicitFloat32Check((yyvsp[0].lex).loc, "float32_t matrix", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloat;
+        (yyval.interm.type).setMatrix(2, 4);
+    }
+#line 10025 "glslang_tab.cpp"
+    break;
+
+  case 386: /* type_specifier_nonarray: F32MAT3X2  */
+#line 2753 "glslang.y"
+                {
+        parseContext.explicitFloat32Check((yyvsp[0].lex).loc, "float32_t matrix", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloat;
+        (yyval.interm.type).setMatrix(3, 2);
+    }
+#line 10036 "glslang_tab.cpp"
+    break;
+
+  case 387: /* type_specifier_nonarray: F32MAT3X3  */
+#line 2759 "glslang.y"
+                {
+        parseContext.explicitFloat32Check((yyvsp[0].lex).loc, "float32_t matrix", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtFloat;
+        (yyval.interm.type).setMatrix(3, 3);
+    }
+#line 10047 "glslang_tab.cpp"
+    break;
+
+  case 388: /* type_specifier_nonarray: F32MAT3X4  */
+#line 2765 "glslang.y"
                 {
         parseContext.explicitFloat32Check((yyvsp[0].lex).loc, "float32_t matrix", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat;
         (yyval.interm.type).setMatrix(3, 4);
     }
-#line 9992 "glslang_tab.cpp"
+#line 10058 "glslang_tab.cpp"
     break;
 
-  case 384: /* type_specifier_nonarray: F32MAT4X2  */
-#line 2735 "glslang.y"
+  case 389: /* type_specifier_nonarray: F32MAT4X2  */
+#line 2771 "glslang.y"
                 {
         parseContext.explicitFloat32Check((yyvsp[0].lex).loc, "float32_t matrix", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat;
         (yyval.interm.type).setMatrix(4, 2);
     }
-#line 10003 "glslang_tab.cpp"
+#line 10069 "glslang_tab.cpp"
     break;
 
-  case 385: /* type_specifier_nonarray: F32MAT4X3  */
-#line 2741 "glslang.y"
+  case 390: /* type_specifier_nonarray: F32MAT4X3  */
+#line 2777 "glslang.y"
                 {
         parseContext.explicitFloat32Check((yyvsp[0].lex).loc, "float32_t matrix", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat;
         (yyval.interm.type).setMatrix(4, 3);
     }
-#line 10014 "glslang_tab.cpp"
+#line 10080 "glslang_tab.cpp"
     break;
 
-  case 386: /* type_specifier_nonarray: F32MAT4X4  */
-#line 2747 "glslang.y"
+  case 391: /* type_specifier_nonarray: F32MAT4X4  */
+#line 2783 "glslang.y"
                 {
         parseContext.explicitFloat32Check((yyvsp[0].lex).loc, "float32_t matrix", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtFloat;
         (yyval.interm.type).setMatrix(4, 4);
     }
-#line 10025 "glslang_tab.cpp"
-    break;
-
-  case 387: /* type_specifier_nonarray: F64MAT2  */
-#line 2753 "glslang.y"
-              {
-        parseContext.explicitFloat64Check((yyvsp[0].lex).loc, "float64_t matrix", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtDouble;
-        (yyval.interm.type).setMatrix(2, 2);
-    }
-#line 10036 "glslang_tab.cpp"
-    break;
-
-  case 388: /* type_specifier_nonarray: F64MAT3  */
-#line 2759 "glslang.y"
-              {
-        parseContext.explicitFloat64Check((yyvsp[0].lex).loc, "float64_t matrix", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtDouble;
-        (yyval.interm.type).setMatrix(3, 3);
-    }
-#line 10047 "glslang_tab.cpp"
-    break;
-
-  case 389: /* type_specifier_nonarray: F64MAT4  */
-#line 2765 "glslang.y"
-              {
-        parseContext.explicitFloat64Check((yyvsp[0].lex).loc, "float64_t matrix", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtDouble;
-        (yyval.interm.type).setMatrix(4, 4);
-    }
-#line 10058 "glslang_tab.cpp"
-    break;
-
-  case 390: /* type_specifier_nonarray: F64MAT2X2  */
-#line 2771 "glslang.y"
-                {
-        parseContext.explicitFloat64Check((yyvsp[0].lex).loc, "float64_t matrix", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtDouble;
-        (yyval.interm.type).setMatrix(2, 2);
-    }
-#line 10069 "glslang_tab.cpp"
-    break;
-
-  case 391: /* type_specifier_nonarray: F64MAT2X3  */
-#line 2777 "glslang.y"
-                {
-        parseContext.explicitFloat64Check((yyvsp[0].lex).loc, "float64_t matrix", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtDouble;
-        (yyval.interm.type).setMatrix(2, 3);
-    }
-#line 10080 "glslang_tab.cpp"
-    break;
-
-  case 392: /* type_specifier_nonarray: F64MAT2X4  */
-#line 2783 "glslang.y"
-                {
-        parseContext.explicitFloat64Check((yyvsp[0].lex).loc, "float64_t matrix", parseContext.symbolTable.atBuiltInLevel());
-        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
-        (yyval.interm.type).basicType = EbtDouble;
-        (yyval.interm.type).setMatrix(2, 4);
-    }
 #line 10091 "glslang_tab.cpp"
     break;
 
-  case 393: /* type_specifier_nonarray: F64MAT3X2  */
+  case 392: /* type_specifier_nonarray: F64MAT2  */
 #line 2789 "glslang.y"
-                {
+              {
         parseContext.explicitFloat64Check((yyvsp[0].lex).loc, "float64_t matrix", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtDouble;
-        (yyval.interm.type).setMatrix(3, 2);
+        (yyval.interm.type).setMatrix(2, 2);
     }
 #line 10102 "glslang_tab.cpp"
     break;
 
-  case 394: /* type_specifier_nonarray: F64MAT3X3  */
+  case 393: /* type_specifier_nonarray: F64MAT3  */
 #line 2795 "glslang.y"
-                {
+              {
         parseContext.explicitFloat64Check((yyvsp[0].lex).loc, "float64_t matrix", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtDouble;
@@ -10112,1906 +10112,1972 @@ yyreduce:
 #line 10113 "glslang_tab.cpp"
     break;
 
-  case 395: /* type_specifier_nonarray: F64MAT3X4  */
+  case 394: /* type_specifier_nonarray: F64MAT4  */
 #line 2801 "glslang.y"
+              {
+        parseContext.explicitFloat64Check((yyvsp[0].lex).loc, "float64_t matrix", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtDouble;
+        (yyval.interm.type).setMatrix(4, 4);
+    }
+#line 10124 "glslang_tab.cpp"
+    break;
+
+  case 395: /* type_specifier_nonarray: F64MAT2X2  */
+#line 2807 "glslang.y"
+                {
+        parseContext.explicitFloat64Check((yyvsp[0].lex).loc, "float64_t matrix", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtDouble;
+        (yyval.interm.type).setMatrix(2, 2);
+    }
+#line 10135 "glslang_tab.cpp"
+    break;
+
+  case 396: /* type_specifier_nonarray: F64MAT2X3  */
+#line 2813 "glslang.y"
+                {
+        parseContext.explicitFloat64Check((yyvsp[0].lex).loc, "float64_t matrix", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtDouble;
+        (yyval.interm.type).setMatrix(2, 3);
+    }
+#line 10146 "glslang_tab.cpp"
+    break;
+
+  case 397: /* type_specifier_nonarray: F64MAT2X4  */
+#line 2819 "glslang.y"
+                {
+        parseContext.explicitFloat64Check((yyvsp[0].lex).loc, "float64_t matrix", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtDouble;
+        (yyval.interm.type).setMatrix(2, 4);
+    }
+#line 10157 "glslang_tab.cpp"
+    break;
+
+  case 398: /* type_specifier_nonarray: F64MAT3X2  */
+#line 2825 "glslang.y"
+                {
+        parseContext.explicitFloat64Check((yyvsp[0].lex).loc, "float64_t matrix", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtDouble;
+        (yyval.interm.type).setMatrix(3, 2);
+    }
+#line 10168 "glslang_tab.cpp"
+    break;
+
+  case 399: /* type_specifier_nonarray: F64MAT3X3  */
+#line 2831 "glslang.y"
+                {
+        parseContext.explicitFloat64Check((yyvsp[0].lex).loc, "float64_t matrix", parseContext.symbolTable.atBuiltInLevel());
+        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
+        (yyval.interm.type).basicType = EbtDouble;
+        (yyval.interm.type).setMatrix(3, 3);
+    }
+#line 10179 "glslang_tab.cpp"
+    break;
+
+  case 400: /* type_specifier_nonarray: F64MAT3X4  */
+#line 2837 "glslang.y"
                 {
         parseContext.explicitFloat64Check((yyvsp[0].lex).loc, "float64_t matrix", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtDouble;
         (yyval.interm.type).setMatrix(3, 4);
     }
-#line 10124 "glslang_tab.cpp"
+#line 10190 "glslang_tab.cpp"
     break;
 
-  case 396: /* type_specifier_nonarray: F64MAT4X2  */
-#line 2807 "glslang.y"
+  case 401: /* type_specifier_nonarray: F64MAT4X2  */
+#line 2843 "glslang.y"
                 {
         parseContext.explicitFloat64Check((yyvsp[0].lex).loc, "float64_t matrix", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtDouble;
         (yyval.interm.type).setMatrix(4, 2);
     }
-#line 10135 "glslang_tab.cpp"
+#line 10201 "glslang_tab.cpp"
     break;
 
-  case 397: /* type_specifier_nonarray: F64MAT4X3  */
-#line 2813 "glslang.y"
+  case 402: /* type_specifier_nonarray: F64MAT4X3  */
+#line 2849 "glslang.y"
                 {
         parseContext.explicitFloat64Check((yyvsp[0].lex).loc, "float64_t matrix", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtDouble;
         (yyval.interm.type).setMatrix(4, 3);
     }
-#line 10146 "glslang_tab.cpp"
+#line 10212 "glslang_tab.cpp"
     break;
 
-  case 398: /* type_specifier_nonarray: F64MAT4X4  */
-#line 2819 "glslang.y"
+  case 403: /* type_specifier_nonarray: F64MAT4X4  */
+#line 2855 "glslang.y"
                 {
         parseContext.explicitFloat64Check((yyvsp[0].lex).loc, "float64_t matrix", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtDouble;
         (yyval.interm.type).setMatrix(4, 4);
     }
-#line 10157 "glslang_tab.cpp"
+#line 10223 "glslang_tab.cpp"
     break;
 
-  case 399: /* type_specifier_nonarray: ACCSTRUCTNV  */
-#line 2825 "glslang.y"
+  case 404: /* type_specifier_nonarray: ACCSTRUCTNV  */
+#line 2861 "glslang.y"
                   {
        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
        (yyval.interm.type).basicType = EbtAccStruct;
     }
-#line 10166 "glslang_tab.cpp"
+#line 10232 "glslang_tab.cpp"
     break;
 
-  case 400: /* type_specifier_nonarray: ACCSTRUCTEXT  */
-#line 2829 "glslang.y"
+  case 405: /* type_specifier_nonarray: ACCSTRUCTEXT  */
+#line 2865 "glslang.y"
                    {
        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
        (yyval.interm.type).basicType = EbtAccStruct;
     }
-#line 10175 "glslang_tab.cpp"
+#line 10241 "glslang_tab.cpp"
     break;
 
-  case 401: /* type_specifier_nonarray: RAYQUERYEXT  */
-#line 2833 "glslang.y"
+  case 406: /* type_specifier_nonarray: RAYQUERYEXT  */
+#line 2869 "glslang.y"
                   {
        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
        (yyval.interm.type).basicType = EbtRayQuery;
     }
-#line 10184 "glslang_tab.cpp"
+#line 10250 "glslang_tab.cpp"
     break;
 
-  case 402: /* type_specifier_nonarray: ATOMIC_UINT  */
-#line 2837 "glslang.y"
+  case 407: /* type_specifier_nonarray: ATOMIC_UINT  */
+#line 2873 "glslang.y"
                   {
         parseContext.vulkanRemoved((yyvsp[0].lex).loc, "atomic counter types");
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtAtomicUint;
     }
-#line 10194 "glslang_tab.cpp"
+#line 10260 "glslang_tab.cpp"
     break;
 
-  case 403: /* type_specifier_nonarray: SAMPLER1D  */
-#line 2842 "glslang.y"
+  case 408: /* type_specifier_nonarray: SAMPLER1D  */
+#line 2878 "glslang.y"
                 {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat, Esd1D);
     }
-#line 10204 "glslang_tab.cpp"
+#line 10270 "glslang_tab.cpp"
     break;
 
-  case 404: /* type_specifier_nonarray: SAMPLER2D  */
-#line 2847 "glslang.y"
+  case 409: /* type_specifier_nonarray: SAMPLER2D  */
+#line 2883 "glslang.y"
                 {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat, Esd2D);
     }
-#line 10214 "glslang_tab.cpp"
+#line 10280 "glslang_tab.cpp"
     break;
 
-  case 405: /* type_specifier_nonarray: SAMPLER3D  */
-#line 2852 "glslang.y"
+  case 410: /* type_specifier_nonarray: SAMPLER3D  */
+#line 2888 "glslang.y"
                 {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat, Esd3D);
     }
-#line 10224 "glslang_tab.cpp"
+#line 10290 "glslang_tab.cpp"
     break;
 
-  case 406: /* type_specifier_nonarray: SAMPLERCUBE  */
-#line 2857 "glslang.y"
+  case 411: /* type_specifier_nonarray: SAMPLERCUBE  */
+#line 2893 "glslang.y"
                   {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat, EsdCube);
     }
-#line 10234 "glslang_tab.cpp"
+#line 10300 "glslang_tab.cpp"
     break;
 
-  case 407: /* type_specifier_nonarray: SAMPLER2DSHADOW  */
-#line 2862 "glslang.y"
+  case 412: /* type_specifier_nonarray: SAMPLER2DSHADOW  */
+#line 2898 "glslang.y"
                       {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat, Esd2D, false, true);
     }
-#line 10244 "glslang_tab.cpp"
+#line 10310 "glslang_tab.cpp"
     break;
 
-  case 408: /* type_specifier_nonarray: SAMPLERCUBESHADOW  */
-#line 2867 "glslang.y"
+  case 413: /* type_specifier_nonarray: SAMPLERCUBESHADOW  */
+#line 2903 "glslang.y"
                         {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat, EsdCube, false, true);
     }
-#line 10254 "glslang_tab.cpp"
+#line 10320 "glslang_tab.cpp"
     break;
 
-  case 409: /* type_specifier_nonarray: SAMPLER2DARRAY  */
-#line 2872 "glslang.y"
+  case 414: /* type_specifier_nonarray: SAMPLER2DARRAY  */
+#line 2908 "glslang.y"
                      {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat, Esd2D, true);
     }
-#line 10264 "glslang_tab.cpp"
+#line 10330 "glslang_tab.cpp"
     break;
 
-  case 410: /* type_specifier_nonarray: SAMPLER2DARRAYSHADOW  */
-#line 2877 "glslang.y"
+  case 415: /* type_specifier_nonarray: SAMPLER2DARRAYSHADOW  */
+#line 2913 "glslang.y"
                            {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat, Esd2D, true, true);
     }
-#line 10274 "glslang_tab.cpp"
+#line 10340 "glslang_tab.cpp"
     break;
 
-  case 411: /* type_specifier_nonarray: SAMPLER1DSHADOW  */
-#line 2882 "glslang.y"
+  case 416: /* type_specifier_nonarray: SAMPLER1DSHADOW  */
+#line 2918 "glslang.y"
                       {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat, Esd1D, false, true);
     }
-#line 10284 "glslang_tab.cpp"
+#line 10350 "glslang_tab.cpp"
     break;
 
-  case 412: /* type_specifier_nonarray: SAMPLER1DARRAY  */
-#line 2887 "glslang.y"
+  case 417: /* type_specifier_nonarray: SAMPLER1DARRAY  */
+#line 2923 "glslang.y"
                      {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat, Esd1D, true);
     }
-#line 10294 "glslang_tab.cpp"
+#line 10360 "glslang_tab.cpp"
     break;
 
-  case 413: /* type_specifier_nonarray: SAMPLER1DARRAYSHADOW  */
-#line 2892 "glslang.y"
+  case 418: /* type_specifier_nonarray: SAMPLER1DARRAYSHADOW  */
+#line 2928 "glslang.y"
                            {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat, Esd1D, true, true);
     }
-#line 10304 "glslang_tab.cpp"
+#line 10370 "glslang_tab.cpp"
     break;
 
-  case 414: /* type_specifier_nonarray: SAMPLERCUBEARRAY  */
-#line 2897 "glslang.y"
+  case 419: /* type_specifier_nonarray: SAMPLERCUBEARRAY  */
+#line 2933 "glslang.y"
                        {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat, EsdCube, true);
     }
-#line 10314 "glslang_tab.cpp"
+#line 10380 "glslang_tab.cpp"
     break;
 
-  case 415: /* type_specifier_nonarray: SAMPLERCUBEARRAYSHADOW  */
-#line 2902 "glslang.y"
+  case 420: /* type_specifier_nonarray: SAMPLERCUBEARRAYSHADOW  */
+#line 2938 "glslang.y"
                              {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat, EsdCube, true, true);
     }
-#line 10324 "glslang_tab.cpp"
+#line 10390 "glslang_tab.cpp"
     break;
 
-  case 416: /* type_specifier_nonarray: F16SAMPLER1D  */
-#line 2907 "glslang.y"
+  case 421: /* type_specifier_nonarray: F16SAMPLER1D  */
+#line 2943 "glslang.y"
                    {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float sampler", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat16, Esd1D);
     }
-#line 10335 "glslang_tab.cpp"
+#line 10401 "glslang_tab.cpp"
     break;
 
-  case 417: /* type_specifier_nonarray: F16SAMPLER2D  */
-#line 2913 "glslang.y"
+  case 422: /* type_specifier_nonarray: F16SAMPLER2D  */
+#line 2949 "glslang.y"
                    {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float sampler", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat16, Esd2D);
     }
-#line 10346 "glslang_tab.cpp"
+#line 10412 "glslang_tab.cpp"
     break;
 
-  case 418: /* type_specifier_nonarray: F16SAMPLER3D  */
-#line 2919 "glslang.y"
+  case 423: /* type_specifier_nonarray: F16SAMPLER3D  */
+#line 2955 "glslang.y"
                    {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float sampler", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat16, Esd3D);
     }
-#line 10357 "glslang_tab.cpp"
+#line 10423 "glslang_tab.cpp"
     break;
 
-  case 419: /* type_specifier_nonarray: F16SAMPLERCUBE  */
-#line 2925 "glslang.y"
+  case 424: /* type_specifier_nonarray: F16SAMPLERCUBE  */
+#line 2961 "glslang.y"
                      {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float sampler", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat16, EsdCube);
     }
-#line 10368 "glslang_tab.cpp"
+#line 10434 "glslang_tab.cpp"
     break;
 
-  case 420: /* type_specifier_nonarray: F16SAMPLER1DSHADOW  */
-#line 2931 "glslang.y"
+  case 425: /* type_specifier_nonarray: F16SAMPLER1DSHADOW  */
+#line 2967 "glslang.y"
                          {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float sampler", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat16, Esd1D, false, true);
     }
-#line 10379 "glslang_tab.cpp"
+#line 10445 "glslang_tab.cpp"
     break;
 
-  case 421: /* type_specifier_nonarray: F16SAMPLER2DSHADOW  */
-#line 2937 "glslang.y"
+  case 426: /* type_specifier_nonarray: F16SAMPLER2DSHADOW  */
+#line 2973 "glslang.y"
                          {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float sampler", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat16, Esd2D, false, true);
     }
-#line 10390 "glslang_tab.cpp"
+#line 10456 "glslang_tab.cpp"
     break;
 
-  case 422: /* type_specifier_nonarray: F16SAMPLERCUBESHADOW  */
-#line 2943 "glslang.y"
+  case 427: /* type_specifier_nonarray: F16SAMPLERCUBESHADOW  */
+#line 2979 "glslang.y"
                            {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float sampler", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat16, EsdCube, false, true);
     }
-#line 10401 "glslang_tab.cpp"
+#line 10467 "glslang_tab.cpp"
     break;
 
-  case 423: /* type_specifier_nonarray: F16SAMPLER1DARRAY  */
-#line 2949 "glslang.y"
+  case 428: /* type_specifier_nonarray: F16SAMPLER1DARRAY  */
+#line 2985 "glslang.y"
                         {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float sampler", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat16, Esd1D, true);
     }
-#line 10412 "glslang_tab.cpp"
+#line 10478 "glslang_tab.cpp"
     break;
 
-  case 424: /* type_specifier_nonarray: F16SAMPLER2DARRAY  */
-#line 2955 "glslang.y"
+  case 429: /* type_specifier_nonarray: F16SAMPLER2DARRAY  */
+#line 2991 "glslang.y"
                         {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float sampler", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat16, Esd2D, true);
     }
-#line 10423 "glslang_tab.cpp"
+#line 10489 "glslang_tab.cpp"
     break;
 
-  case 425: /* type_specifier_nonarray: F16SAMPLER1DARRAYSHADOW  */
-#line 2961 "glslang.y"
+  case 430: /* type_specifier_nonarray: F16SAMPLER1DARRAYSHADOW  */
+#line 2997 "glslang.y"
                               {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float sampler", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat16, Esd1D, true, true);
     }
-#line 10434 "glslang_tab.cpp"
+#line 10500 "glslang_tab.cpp"
     break;
 
-  case 426: /* type_specifier_nonarray: F16SAMPLER2DARRAYSHADOW  */
-#line 2967 "glslang.y"
+  case 431: /* type_specifier_nonarray: F16SAMPLER2DARRAYSHADOW  */
+#line 3003 "glslang.y"
                               {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float sampler", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat16, Esd2D, true, true);
     }
-#line 10445 "glslang_tab.cpp"
+#line 10511 "glslang_tab.cpp"
     break;
 
-  case 427: /* type_specifier_nonarray: F16SAMPLERCUBEARRAY  */
-#line 2973 "glslang.y"
+  case 432: /* type_specifier_nonarray: F16SAMPLERCUBEARRAY  */
+#line 3009 "glslang.y"
                           {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float sampler", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat16, EsdCube, true);
     }
-#line 10456 "glslang_tab.cpp"
+#line 10522 "glslang_tab.cpp"
     break;
 
-  case 428: /* type_specifier_nonarray: F16SAMPLERCUBEARRAYSHADOW  */
-#line 2979 "glslang.y"
+  case 433: /* type_specifier_nonarray: F16SAMPLERCUBEARRAYSHADOW  */
+#line 3015 "glslang.y"
                                 {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float sampler", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat16, EsdCube, true, true);
     }
-#line 10467 "glslang_tab.cpp"
+#line 10533 "glslang_tab.cpp"
     break;
 
-  case 429: /* type_specifier_nonarray: ISAMPLER1D  */
-#line 2985 "glslang.y"
+  case 434: /* type_specifier_nonarray: ISAMPLER1D  */
+#line 3021 "glslang.y"
                  {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtInt, Esd1D);
     }
-#line 10477 "glslang_tab.cpp"
+#line 10543 "glslang_tab.cpp"
     break;
 
-  case 430: /* type_specifier_nonarray: ISAMPLER2D  */
-#line 2990 "glslang.y"
+  case 435: /* type_specifier_nonarray: ISAMPLER2D  */
+#line 3026 "glslang.y"
                  {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtInt, Esd2D);
     }
-#line 10487 "glslang_tab.cpp"
+#line 10553 "glslang_tab.cpp"
     break;
 
-  case 431: /* type_specifier_nonarray: ISAMPLER3D  */
-#line 2995 "glslang.y"
+  case 436: /* type_specifier_nonarray: ISAMPLER3D  */
+#line 3031 "glslang.y"
                  {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtInt, Esd3D);
     }
-#line 10497 "glslang_tab.cpp"
+#line 10563 "glslang_tab.cpp"
     break;
 
-  case 432: /* type_specifier_nonarray: ISAMPLERCUBE  */
-#line 3000 "glslang.y"
+  case 437: /* type_specifier_nonarray: ISAMPLERCUBE  */
+#line 3036 "glslang.y"
                    {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtInt, EsdCube);
     }
-#line 10507 "glslang_tab.cpp"
+#line 10573 "glslang_tab.cpp"
     break;
 
-  case 433: /* type_specifier_nonarray: ISAMPLER2DARRAY  */
-#line 3005 "glslang.y"
+  case 438: /* type_specifier_nonarray: ISAMPLER2DARRAY  */
+#line 3041 "glslang.y"
                       {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtInt, Esd2D, true);
     }
-#line 10517 "glslang_tab.cpp"
+#line 10583 "glslang_tab.cpp"
     break;
 
-  case 434: /* type_specifier_nonarray: USAMPLER2D  */
-#line 3010 "glslang.y"
+  case 439: /* type_specifier_nonarray: USAMPLER2D  */
+#line 3046 "glslang.y"
                  {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtUint, Esd2D);
     }
-#line 10527 "glslang_tab.cpp"
+#line 10593 "glslang_tab.cpp"
     break;
 
-  case 435: /* type_specifier_nonarray: USAMPLER3D  */
-#line 3015 "glslang.y"
+  case 440: /* type_specifier_nonarray: USAMPLER3D  */
+#line 3051 "glslang.y"
                  {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtUint, Esd3D);
     }
-#line 10537 "glslang_tab.cpp"
+#line 10603 "glslang_tab.cpp"
     break;
 
-  case 436: /* type_specifier_nonarray: USAMPLERCUBE  */
-#line 3020 "glslang.y"
+  case 441: /* type_specifier_nonarray: USAMPLERCUBE  */
+#line 3056 "glslang.y"
                    {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtUint, EsdCube);
     }
-#line 10547 "glslang_tab.cpp"
+#line 10613 "glslang_tab.cpp"
     break;
 
-  case 437: /* type_specifier_nonarray: ISAMPLER1DARRAY  */
-#line 3025 "glslang.y"
+  case 442: /* type_specifier_nonarray: ISAMPLER1DARRAY  */
+#line 3061 "glslang.y"
                       {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtInt, Esd1D, true);
     }
-#line 10557 "glslang_tab.cpp"
+#line 10623 "glslang_tab.cpp"
     break;
 
-  case 438: /* type_specifier_nonarray: ISAMPLERCUBEARRAY  */
-#line 3030 "glslang.y"
+  case 443: /* type_specifier_nonarray: ISAMPLERCUBEARRAY  */
+#line 3066 "glslang.y"
                         {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtInt, EsdCube, true);
     }
-#line 10567 "glslang_tab.cpp"
+#line 10633 "glslang_tab.cpp"
     break;
 
-  case 439: /* type_specifier_nonarray: USAMPLER1D  */
-#line 3035 "glslang.y"
+  case 444: /* type_specifier_nonarray: USAMPLER1D  */
+#line 3071 "glslang.y"
                  {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtUint, Esd1D);
     }
-#line 10577 "glslang_tab.cpp"
+#line 10643 "glslang_tab.cpp"
     break;
 
-  case 440: /* type_specifier_nonarray: USAMPLER1DARRAY  */
-#line 3040 "glslang.y"
+  case 445: /* type_specifier_nonarray: USAMPLER1DARRAY  */
+#line 3076 "glslang.y"
                       {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtUint, Esd1D, true);
     }
-#line 10587 "glslang_tab.cpp"
+#line 10653 "glslang_tab.cpp"
     break;
 
-  case 441: /* type_specifier_nonarray: USAMPLERCUBEARRAY  */
-#line 3045 "glslang.y"
+  case 446: /* type_specifier_nonarray: USAMPLERCUBEARRAY  */
+#line 3081 "glslang.y"
                         {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtUint, EsdCube, true);
     }
-#line 10597 "glslang_tab.cpp"
+#line 10663 "glslang_tab.cpp"
     break;
 
-  case 442: /* type_specifier_nonarray: TEXTURECUBEARRAY  */
-#line 3050 "glslang.y"
+  case 447: /* type_specifier_nonarray: TEXTURECUBEARRAY  */
+#line 3086 "glslang.y"
                        {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtFloat, EsdCube, true);
     }
-#line 10607 "glslang_tab.cpp"
+#line 10673 "glslang_tab.cpp"
     break;
 
-  case 443: /* type_specifier_nonarray: ITEXTURECUBEARRAY  */
-#line 3055 "glslang.y"
+  case 448: /* type_specifier_nonarray: ITEXTURECUBEARRAY  */
+#line 3091 "glslang.y"
                         {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtInt, EsdCube, true);
     }
-#line 10617 "glslang_tab.cpp"
+#line 10683 "glslang_tab.cpp"
     break;
 
-  case 444: /* type_specifier_nonarray: UTEXTURECUBEARRAY  */
-#line 3060 "glslang.y"
+  case 449: /* type_specifier_nonarray: UTEXTURECUBEARRAY  */
+#line 3096 "glslang.y"
                         {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtUint, EsdCube, true);
     }
-#line 10627 "glslang_tab.cpp"
+#line 10693 "glslang_tab.cpp"
     break;
 
-  case 445: /* type_specifier_nonarray: USAMPLER2DARRAY  */
-#line 3065 "glslang.y"
+  case 450: /* type_specifier_nonarray: USAMPLER2DARRAY  */
+#line 3101 "glslang.y"
                       {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtUint, Esd2D, true);
     }
-#line 10637 "glslang_tab.cpp"
+#line 10703 "glslang_tab.cpp"
     break;
 
-  case 446: /* type_specifier_nonarray: TEXTURE2D  */
-#line 3070 "glslang.y"
+  case 451: /* type_specifier_nonarray: TEXTURE2D  */
+#line 3106 "glslang.y"
                 {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtFloat, Esd2D);
     }
-#line 10647 "glslang_tab.cpp"
+#line 10713 "glslang_tab.cpp"
     break;
 
-  case 447: /* type_specifier_nonarray: TEXTURE3D  */
-#line 3075 "glslang.y"
+  case 452: /* type_specifier_nonarray: TEXTURE3D  */
+#line 3111 "glslang.y"
                 {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtFloat, Esd3D);
     }
-#line 10657 "glslang_tab.cpp"
+#line 10723 "glslang_tab.cpp"
     break;
 
-  case 448: /* type_specifier_nonarray: TEXTURE2DARRAY  */
-#line 3080 "glslang.y"
+  case 453: /* type_specifier_nonarray: TEXTURE2DARRAY  */
+#line 3116 "glslang.y"
                      {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtFloat, Esd2D, true);
     }
-#line 10667 "glslang_tab.cpp"
+#line 10733 "glslang_tab.cpp"
     break;
 
-  case 449: /* type_specifier_nonarray: TEXTURECUBE  */
-#line 3085 "glslang.y"
+  case 454: /* type_specifier_nonarray: TEXTURECUBE  */
+#line 3121 "glslang.y"
                   {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtFloat, EsdCube);
     }
-#line 10677 "glslang_tab.cpp"
+#line 10743 "glslang_tab.cpp"
     break;
 
-  case 450: /* type_specifier_nonarray: ITEXTURE2D  */
-#line 3090 "glslang.y"
+  case 455: /* type_specifier_nonarray: ITEXTURE2D  */
+#line 3126 "glslang.y"
                  {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtInt, Esd2D);
     }
-#line 10687 "glslang_tab.cpp"
+#line 10753 "glslang_tab.cpp"
     break;
 
-  case 451: /* type_specifier_nonarray: ITEXTURE3D  */
-#line 3095 "glslang.y"
+  case 456: /* type_specifier_nonarray: ITEXTURE3D  */
+#line 3131 "glslang.y"
                  {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtInt, Esd3D);
     }
-#line 10697 "glslang_tab.cpp"
+#line 10763 "glslang_tab.cpp"
     break;
 
-  case 452: /* type_specifier_nonarray: ITEXTURECUBE  */
-#line 3100 "glslang.y"
+  case 457: /* type_specifier_nonarray: ITEXTURECUBE  */
+#line 3136 "glslang.y"
                    {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtInt, EsdCube);
     }
-#line 10707 "glslang_tab.cpp"
+#line 10773 "glslang_tab.cpp"
     break;
 
-  case 453: /* type_specifier_nonarray: ITEXTURE2DARRAY  */
-#line 3105 "glslang.y"
+  case 458: /* type_specifier_nonarray: ITEXTURE2DARRAY  */
+#line 3141 "glslang.y"
                       {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtInt, Esd2D, true);
     }
-#line 10717 "glslang_tab.cpp"
+#line 10783 "glslang_tab.cpp"
     break;
 
-  case 454: /* type_specifier_nonarray: UTEXTURE2D  */
-#line 3110 "glslang.y"
+  case 459: /* type_specifier_nonarray: UTEXTURE2D  */
+#line 3146 "glslang.y"
                  {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtUint, Esd2D);
     }
-#line 10727 "glslang_tab.cpp"
+#line 10793 "glslang_tab.cpp"
     break;
 
-  case 455: /* type_specifier_nonarray: UTEXTURE3D  */
-#line 3115 "glslang.y"
+  case 460: /* type_specifier_nonarray: UTEXTURE3D  */
+#line 3151 "glslang.y"
                  {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtUint, Esd3D);
     }
-#line 10737 "glslang_tab.cpp"
+#line 10803 "glslang_tab.cpp"
     break;
 
-  case 456: /* type_specifier_nonarray: UTEXTURECUBE  */
-#line 3120 "glslang.y"
+  case 461: /* type_specifier_nonarray: UTEXTURECUBE  */
+#line 3156 "glslang.y"
                    {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtUint, EsdCube);
     }
-#line 10747 "glslang_tab.cpp"
+#line 10813 "glslang_tab.cpp"
     break;
 
-  case 457: /* type_specifier_nonarray: UTEXTURE2DARRAY  */
-#line 3125 "glslang.y"
+  case 462: /* type_specifier_nonarray: UTEXTURE2DARRAY  */
+#line 3161 "glslang.y"
                       {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtUint, Esd2D, true);
     }
-#line 10757 "glslang_tab.cpp"
+#line 10823 "glslang_tab.cpp"
     break;
 
-  case 458: /* type_specifier_nonarray: SAMPLER  */
-#line 3130 "glslang.y"
+  case 463: /* type_specifier_nonarray: SAMPLER  */
+#line 3166 "glslang.y"
               {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setPureSampler(false);
     }
-#line 10767 "glslang_tab.cpp"
+#line 10833 "glslang_tab.cpp"
     break;
 
-  case 459: /* type_specifier_nonarray: SAMPLERSHADOW  */
-#line 3135 "glslang.y"
+  case 464: /* type_specifier_nonarray: SAMPLERSHADOW  */
+#line 3171 "glslang.y"
                     {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setPureSampler(true);
     }
-#line 10777 "glslang_tab.cpp"
+#line 10843 "glslang_tab.cpp"
     break;
 
-  case 460: /* type_specifier_nonarray: SAMPLER2DRECT  */
-#line 3140 "glslang.y"
+  case 465: /* type_specifier_nonarray: SAMPLER2DRECT  */
+#line 3176 "glslang.y"
                     {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat, EsdRect);
     }
-#line 10787 "glslang_tab.cpp"
+#line 10853 "glslang_tab.cpp"
     break;
 
-  case 461: /* type_specifier_nonarray: SAMPLER2DRECTSHADOW  */
-#line 3145 "glslang.y"
+  case 466: /* type_specifier_nonarray: SAMPLER2DRECTSHADOW  */
+#line 3181 "glslang.y"
                           {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat, EsdRect, false, true);
     }
-#line 10797 "glslang_tab.cpp"
+#line 10863 "glslang_tab.cpp"
     break;
 
-  case 462: /* type_specifier_nonarray: F16SAMPLER2DRECT  */
-#line 3150 "glslang.y"
+  case 467: /* type_specifier_nonarray: F16SAMPLER2DRECT  */
+#line 3186 "glslang.y"
                        {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float sampler", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat16, EsdRect);
     }
-#line 10808 "glslang_tab.cpp"
+#line 10874 "glslang_tab.cpp"
     break;
 
-  case 463: /* type_specifier_nonarray: F16SAMPLER2DRECTSHADOW  */
-#line 3156 "glslang.y"
+  case 468: /* type_specifier_nonarray: F16SAMPLER2DRECTSHADOW  */
+#line 3192 "glslang.y"
                              {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float sampler", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat16, EsdRect, false, true);
     }
-#line 10819 "glslang_tab.cpp"
+#line 10885 "glslang_tab.cpp"
     break;
 
-  case 464: /* type_specifier_nonarray: ISAMPLER2DRECT  */
-#line 3162 "glslang.y"
+  case 469: /* type_specifier_nonarray: ISAMPLER2DRECT  */
+#line 3198 "glslang.y"
                      {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtInt, EsdRect);
     }
-#line 10829 "glslang_tab.cpp"
+#line 10895 "glslang_tab.cpp"
     break;
 
-  case 465: /* type_specifier_nonarray: USAMPLER2DRECT  */
-#line 3167 "glslang.y"
+  case 470: /* type_specifier_nonarray: USAMPLER2DRECT  */
+#line 3203 "glslang.y"
                      {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtUint, EsdRect);
     }
-#line 10839 "glslang_tab.cpp"
+#line 10905 "glslang_tab.cpp"
     break;
 
-  case 466: /* type_specifier_nonarray: SAMPLERBUFFER  */
-#line 3172 "glslang.y"
+  case 471: /* type_specifier_nonarray: SAMPLERBUFFER  */
+#line 3208 "glslang.y"
                     {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat, EsdBuffer);
     }
-#line 10849 "glslang_tab.cpp"
+#line 10915 "glslang_tab.cpp"
     break;
 
-  case 467: /* type_specifier_nonarray: F16SAMPLERBUFFER  */
-#line 3177 "glslang.y"
+  case 472: /* type_specifier_nonarray: F16SAMPLERBUFFER  */
+#line 3213 "glslang.y"
                        {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float sampler", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat16, EsdBuffer);
     }
-#line 10860 "glslang_tab.cpp"
+#line 10926 "glslang_tab.cpp"
     break;
 
-  case 468: /* type_specifier_nonarray: ISAMPLERBUFFER  */
-#line 3183 "glslang.y"
+  case 473: /* type_specifier_nonarray: ISAMPLERBUFFER  */
+#line 3219 "glslang.y"
                      {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtInt, EsdBuffer);
     }
-#line 10870 "glslang_tab.cpp"
+#line 10936 "glslang_tab.cpp"
     break;
 
-  case 469: /* type_specifier_nonarray: USAMPLERBUFFER  */
-#line 3188 "glslang.y"
+  case 474: /* type_specifier_nonarray: USAMPLERBUFFER  */
+#line 3224 "glslang.y"
                      {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtUint, EsdBuffer);
     }
-#line 10880 "glslang_tab.cpp"
+#line 10946 "glslang_tab.cpp"
     break;
 
-  case 470: /* type_specifier_nonarray: SAMPLER2DMS  */
-#line 3193 "glslang.y"
+  case 475: /* type_specifier_nonarray: SAMPLER2DMS  */
+#line 3229 "glslang.y"
                   {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat, Esd2D, false, false, true);
     }
-#line 10890 "glslang_tab.cpp"
+#line 10956 "glslang_tab.cpp"
     break;
 
-  case 471: /* type_specifier_nonarray: F16SAMPLER2DMS  */
-#line 3198 "glslang.y"
+  case 476: /* type_specifier_nonarray: F16SAMPLER2DMS  */
+#line 3234 "glslang.y"
                      {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float sampler", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat16, Esd2D, false, false, true);
     }
-#line 10901 "glslang_tab.cpp"
+#line 10967 "glslang_tab.cpp"
     break;
 
-  case 472: /* type_specifier_nonarray: ISAMPLER2DMS  */
-#line 3204 "glslang.y"
+  case 477: /* type_specifier_nonarray: ISAMPLER2DMS  */
+#line 3240 "glslang.y"
                    {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtInt, Esd2D, false, false, true);
     }
-#line 10911 "glslang_tab.cpp"
+#line 10977 "glslang_tab.cpp"
     break;
 
-  case 473: /* type_specifier_nonarray: USAMPLER2DMS  */
-#line 3209 "glslang.y"
+  case 478: /* type_specifier_nonarray: USAMPLER2DMS  */
+#line 3245 "glslang.y"
                    {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtUint, Esd2D, false, false, true);
     }
-#line 10921 "glslang_tab.cpp"
+#line 10987 "glslang_tab.cpp"
     break;
 
-  case 474: /* type_specifier_nonarray: SAMPLER2DMSARRAY  */
-#line 3214 "glslang.y"
+  case 479: /* type_specifier_nonarray: SAMPLER2DMSARRAY  */
+#line 3250 "glslang.y"
                        {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat, Esd2D, true, false, true);
     }
-#line 10931 "glslang_tab.cpp"
+#line 10997 "glslang_tab.cpp"
     break;
 
-  case 475: /* type_specifier_nonarray: F16SAMPLER2DMSARRAY  */
-#line 3219 "glslang.y"
+  case 480: /* type_specifier_nonarray: F16SAMPLER2DMSARRAY  */
+#line 3255 "glslang.y"
                           {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float sampler", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat16, Esd2D, true, false, true);
     }
-#line 10942 "glslang_tab.cpp"
+#line 11008 "glslang_tab.cpp"
     break;
 
-  case 476: /* type_specifier_nonarray: ISAMPLER2DMSARRAY  */
-#line 3225 "glslang.y"
+  case 481: /* type_specifier_nonarray: ISAMPLER2DMSARRAY  */
+#line 3261 "glslang.y"
                         {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtInt, Esd2D, true, false, true);
     }
-#line 10952 "glslang_tab.cpp"
+#line 11018 "glslang_tab.cpp"
     break;
 
-  case 477: /* type_specifier_nonarray: USAMPLER2DMSARRAY  */
-#line 3230 "glslang.y"
+  case 482: /* type_specifier_nonarray: USAMPLER2DMSARRAY  */
+#line 3266 "glslang.y"
                         {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtUint, Esd2D, true, false, true);
     }
-#line 10962 "glslang_tab.cpp"
+#line 11028 "glslang_tab.cpp"
     break;
 
-  case 478: /* type_specifier_nonarray: TEXTURE1D  */
-#line 3235 "glslang.y"
+  case 483: /* type_specifier_nonarray: TEXTURE1D  */
+#line 3271 "glslang.y"
                 {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtFloat, Esd1D);
     }
-#line 10972 "glslang_tab.cpp"
+#line 11038 "glslang_tab.cpp"
     break;
 
-  case 479: /* type_specifier_nonarray: F16TEXTURE1D  */
-#line 3240 "glslang.y"
+  case 484: /* type_specifier_nonarray: F16TEXTURE1D  */
+#line 3276 "glslang.y"
                    {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float texture", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtFloat16, Esd1D);
     }
-#line 10983 "glslang_tab.cpp"
+#line 11049 "glslang_tab.cpp"
     break;
 
-  case 480: /* type_specifier_nonarray: F16TEXTURE2D  */
-#line 3246 "glslang.y"
+  case 485: /* type_specifier_nonarray: F16TEXTURE2D  */
+#line 3282 "glslang.y"
                    {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float texture", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtFloat16, Esd2D);
     }
-#line 10994 "glslang_tab.cpp"
+#line 11060 "glslang_tab.cpp"
     break;
 
-  case 481: /* type_specifier_nonarray: F16TEXTURE3D  */
-#line 3252 "glslang.y"
+  case 486: /* type_specifier_nonarray: F16TEXTURE3D  */
+#line 3288 "glslang.y"
                    {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float texture", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtFloat16, Esd3D);
     }
-#line 11005 "glslang_tab.cpp"
+#line 11071 "glslang_tab.cpp"
     break;
 
-  case 482: /* type_specifier_nonarray: F16TEXTURECUBE  */
-#line 3258 "glslang.y"
+  case 487: /* type_specifier_nonarray: F16TEXTURECUBE  */
+#line 3294 "glslang.y"
                      {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float texture", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtFloat16, EsdCube);
     }
-#line 11016 "glslang_tab.cpp"
+#line 11082 "glslang_tab.cpp"
     break;
 
-  case 483: /* type_specifier_nonarray: TEXTURE1DARRAY  */
-#line 3264 "glslang.y"
+  case 488: /* type_specifier_nonarray: TEXTURE1DARRAY  */
+#line 3300 "glslang.y"
                      {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtFloat, Esd1D, true);
     }
-#line 11026 "glslang_tab.cpp"
+#line 11092 "glslang_tab.cpp"
     break;
 
-  case 484: /* type_specifier_nonarray: F16TEXTURE1DARRAY  */
-#line 3269 "glslang.y"
+  case 489: /* type_specifier_nonarray: F16TEXTURE1DARRAY  */
+#line 3305 "glslang.y"
                         {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float texture", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtFloat16, Esd1D, true);
     }
-#line 11037 "glslang_tab.cpp"
+#line 11103 "glslang_tab.cpp"
     break;
 
-  case 485: /* type_specifier_nonarray: F16TEXTURE2DARRAY  */
-#line 3275 "glslang.y"
+  case 490: /* type_specifier_nonarray: F16TEXTURE2DARRAY  */
+#line 3311 "glslang.y"
                         {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float texture", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtFloat16, Esd2D, true);
     }
-#line 11048 "glslang_tab.cpp"
+#line 11114 "glslang_tab.cpp"
     break;
 
-  case 486: /* type_specifier_nonarray: F16TEXTURECUBEARRAY  */
-#line 3281 "glslang.y"
+  case 491: /* type_specifier_nonarray: F16TEXTURECUBEARRAY  */
+#line 3317 "glslang.y"
                           {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float texture", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtFloat16, EsdCube, true);
     }
-#line 11059 "glslang_tab.cpp"
+#line 11125 "glslang_tab.cpp"
     break;
 
-  case 487: /* type_specifier_nonarray: ITEXTURE1D  */
-#line 3287 "glslang.y"
+  case 492: /* type_specifier_nonarray: ITEXTURE1D  */
+#line 3323 "glslang.y"
                  {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtInt, Esd1D);
     }
-#line 11069 "glslang_tab.cpp"
+#line 11135 "glslang_tab.cpp"
     break;
 
-  case 488: /* type_specifier_nonarray: ITEXTURE1DARRAY  */
-#line 3292 "glslang.y"
+  case 493: /* type_specifier_nonarray: ITEXTURE1DARRAY  */
+#line 3328 "glslang.y"
                       {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtInt, Esd1D, true);
     }
-#line 11079 "glslang_tab.cpp"
+#line 11145 "glslang_tab.cpp"
     break;
 
-  case 489: /* type_specifier_nonarray: UTEXTURE1D  */
-#line 3297 "glslang.y"
+  case 494: /* type_specifier_nonarray: UTEXTURE1D  */
+#line 3333 "glslang.y"
                  {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtUint, Esd1D);
     }
-#line 11089 "glslang_tab.cpp"
+#line 11155 "glslang_tab.cpp"
     break;
 
-  case 490: /* type_specifier_nonarray: UTEXTURE1DARRAY  */
-#line 3302 "glslang.y"
+  case 495: /* type_specifier_nonarray: UTEXTURE1DARRAY  */
+#line 3338 "glslang.y"
                       {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtUint, Esd1D, true);
     }
-#line 11099 "glslang_tab.cpp"
+#line 11165 "glslang_tab.cpp"
     break;
 
-  case 491: /* type_specifier_nonarray: TEXTURE2DRECT  */
-#line 3307 "glslang.y"
+  case 496: /* type_specifier_nonarray: TEXTURE2DRECT  */
+#line 3343 "glslang.y"
                     {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtFloat, EsdRect);
     }
-#line 11109 "glslang_tab.cpp"
+#line 11175 "glslang_tab.cpp"
     break;
 
-  case 492: /* type_specifier_nonarray: F16TEXTURE2DRECT  */
-#line 3312 "glslang.y"
+  case 497: /* type_specifier_nonarray: F16TEXTURE2DRECT  */
+#line 3348 "glslang.y"
                        {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float texture", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtFloat16, EsdRect);
     }
-#line 11120 "glslang_tab.cpp"
+#line 11186 "glslang_tab.cpp"
     break;
 
-  case 493: /* type_specifier_nonarray: ITEXTURE2DRECT  */
-#line 3318 "glslang.y"
+  case 498: /* type_specifier_nonarray: ITEXTURE2DRECT  */
+#line 3354 "glslang.y"
                      {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtInt, EsdRect);
     }
-#line 11130 "glslang_tab.cpp"
+#line 11196 "glslang_tab.cpp"
     break;
 
-  case 494: /* type_specifier_nonarray: UTEXTURE2DRECT  */
-#line 3323 "glslang.y"
+  case 499: /* type_specifier_nonarray: UTEXTURE2DRECT  */
+#line 3359 "glslang.y"
                      {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtUint, EsdRect);
     }
-#line 11140 "glslang_tab.cpp"
+#line 11206 "glslang_tab.cpp"
     break;
 
-  case 495: /* type_specifier_nonarray: TEXTUREBUFFER  */
-#line 3328 "glslang.y"
+  case 500: /* type_specifier_nonarray: TEXTUREBUFFER  */
+#line 3364 "glslang.y"
                     {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtFloat, EsdBuffer);
     }
-#line 11150 "glslang_tab.cpp"
+#line 11216 "glslang_tab.cpp"
     break;
 
-  case 496: /* type_specifier_nonarray: F16TEXTUREBUFFER  */
-#line 3333 "glslang.y"
+  case 501: /* type_specifier_nonarray: F16TEXTUREBUFFER  */
+#line 3369 "glslang.y"
                        {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float texture", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtFloat16, EsdBuffer);
     }
-#line 11161 "glslang_tab.cpp"
+#line 11227 "glslang_tab.cpp"
     break;
 
-  case 497: /* type_specifier_nonarray: ITEXTUREBUFFER  */
-#line 3339 "glslang.y"
+  case 502: /* type_specifier_nonarray: ITEXTUREBUFFER  */
+#line 3375 "glslang.y"
                      {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtInt, EsdBuffer);
     }
-#line 11171 "glslang_tab.cpp"
+#line 11237 "glslang_tab.cpp"
     break;
 
-  case 498: /* type_specifier_nonarray: UTEXTUREBUFFER  */
-#line 3344 "glslang.y"
+  case 503: /* type_specifier_nonarray: UTEXTUREBUFFER  */
+#line 3380 "glslang.y"
                      {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtUint, EsdBuffer);
     }
-#line 11181 "glslang_tab.cpp"
+#line 11247 "glslang_tab.cpp"
     break;
 
-  case 499: /* type_specifier_nonarray: TEXTURE2DMS  */
-#line 3349 "glslang.y"
+  case 504: /* type_specifier_nonarray: TEXTURE2DMS  */
+#line 3385 "glslang.y"
                   {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtFloat, Esd2D, false, false, true);
     }
-#line 11191 "glslang_tab.cpp"
+#line 11257 "glslang_tab.cpp"
     break;
 
-  case 500: /* type_specifier_nonarray: F16TEXTURE2DMS  */
-#line 3354 "glslang.y"
+  case 505: /* type_specifier_nonarray: F16TEXTURE2DMS  */
+#line 3390 "glslang.y"
                      {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float texture", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtFloat16, Esd2D, false, false, true);
     }
-#line 11202 "glslang_tab.cpp"
+#line 11268 "glslang_tab.cpp"
     break;
 
-  case 501: /* type_specifier_nonarray: ITEXTURE2DMS  */
-#line 3360 "glslang.y"
+  case 506: /* type_specifier_nonarray: ITEXTURE2DMS  */
+#line 3396 "glslang.y"
                    {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtInt, Esd2D, false, false, true);
     }
-#line 11212 "glslang_tab.cpp"
+#line 11278 "glslang_tab.cpp"
     break;
 
-  case 502: /* type_specifier_nonarray: UTEXTURE2DMS  */
-#line 3365 "glslang.y"
+  case 507: /* type_specifier_nonarray: UTEXTURE2DMS  */
+#line 3401 "glslang.y"
                    {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtUint, Esd2D, false, false, true);
     }
-#line 11222 "glslang_tab.cpp"
+#line 11288 "glslang_tab.cpp"
     break;
 
-  case 503: /* type_specifier_nonarray: TEXTURE2DMSARRAY  */
-#line 3370 "glslang.y"
+  case 508: /* type_specifier_nonarray: TEXTURE2DMSARRAY  */
+#line 3406 "glslang.y"
                        {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtFloat, Esd2D, true, false, true);
     }
-#line 11232 "glslang_tab.cpp"
+#line 11298 "glslang_tab.cpp"
     break;
 
-  case 504: /* type_specifier_nonarray: F16TEXTURE2DMSARRAY  */
-#line 3375 "glslang.y"
+  case 509: /* type_specifier_nonarray: F16TEXTURE2DMSARRAY  */
+#line 3411 "glslang.y"
                           {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float texture", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtFloat16, Esd2D, true, false, true);
     }
-#line 11243 "glslang_tab.cpp"
+#line 11309 "glslang_tab.cpp"
     break;
 
-  case 505: /* type_specifier_nonarray: ITEXTURE2DMSARRAY  */
-#line 3381 "glslang.y"
+  case 510: /* type_specifier_nonarray: ITEXTURE2DMSARRAY  */
+#line 3417 "glslang.y"
                         {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtInt, Esd2D, true, false, true);
     }
-#line 11253 "glslang_tab.cpp"
+#line 11319 "glslang_tab.cpp"
     break;
 
-  case 506: /* type_specifier_nonarray: UTEXTURE2DMSARRAY  */
-#line 3386 "glslang.y"
+  case 511: /* type_specifier_nonarray: UTEXTURE2DMSARRAY  */
+#line 3422 "glslang.y"
                         {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setTexture(EbtUint, Esd2D, true, false, true);
     }
-#line 11263 "glslang_tab.cpp"
+#line 11329 "glslang_tab.cpp"
     break;
 
-  case 507: /* type_specifier_nonarray: IMAGE1D  */
-#line 3391 "glslang.y"
+  case 512: /* type_specifier_nonarray: IMAGE1D  */
+#line 3427 "glslang.y"
               {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtFloat, Esd1D);
     }
-#line 11273 "glslang_tab.cpp"
+#line 11339 "glslang_tab.cpp"
     break;
 
-  case 508: /* type_specifier_nonarray: F16IMAGE1D  */
-#line 3396 "glslang.y"
+  case 513: /* type_specifier_nonarray: F16IMAGE1D  */
+#line 3432 "glslang.y"
                  {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float image", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtFloat16, Esd1D);
     }
-#line 11284 "glslang_tab.cpp"
+#line 11350 "glslang_tab.cpp"
     break;
 
-  case 509: /* type_specifier_nonarray: IIMAGE1D  */
-#line 3402 "glslang.y"
+  case 514: /* type_specifier_nonarray: IIMAGE1D  */
+#line 3438 "glslang.y"
                {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtInt, Esd1D);
     }
-#line 11294 "glslang_tab.cpp"
+#line 11360 "glslang_tab.cpp"
     break;
 
-  case 510: /* type_specifier_nonarray: UIMAGE1D  */
-#line 3407 "glslang.y"
+  case 515: /* type_specifier_nonarray: UIMAGE1D  */
+#line 3443 "glslang.y"
                {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtUint, Esd1D);
     }
-#line 11304 "glslang_tab.cpp"
+#line 11370 "glslang_tab.cpp"
     break;
 
-  case 511: /* type_specifier_nonarray: IMAGE2D  */
-#line 3412 "glslang.y"
+  case 516: /* type_specifier_nonarray: IMAGE2D  */
+#line 3448 "glslang.y"
               {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtFloat, Esd2D);
     }
-#line 11314 "glslang_tab.cpp"
+#line 11380 "glslang_tab.cpp"
     break;
 
-  case 512: /* type_specifier_nonarray: F16IMAGE2D  */
-#line 3417 "glslang.y"
+  case 517: /* type_specifier_nonarray: F16IMAGE2D  */
+#line 3453 "glslang.y"
                  {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float image", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtFloat16, Esd2D);
     }
-#line 11325 "glslang_tab.cpp"
+#line 11391 "glslang_tab.cpp"
     break;
 
-  case 513: /* type_specifier_nonarray: IIMAGE2D  */
-#line 3423 "glslang.y"
+  case 518: /* type_specifier_nonarray: IIMAGE2D  */
+#line 3459 "glslang.y"
                {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtInt, Esd2D);
     }
-#line 11335 "glslang_tab.cpp"
+#line 11401 "glslang_tab.cpp"
     break;
 
-  case 514: /* type_specifier_nonarray: UIMAGE2D  */
-#line 3428 "glslang.y"
+  case 519: /* type_specifier_nonarray: UIMAGE2D  */
+#line 3464 "glslang.y"
                {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtUint, Esd2D);
     }
-#line 11345 "glslang_tab.cpp"
+#line 11411 "glslang_tab.cpp"
     break;
 
-  case 515: /* type_specifier_nonarray: IMAGE3D  */
-#line 3433 "glslang.y"
+  case 520: /* type_specifier_nonarray: IMAGE3D  */
+#line 3469 "glslang.y"
               {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtFloat, Esd3D);
     }
-#line 11355 "glslang_tab.cpp"
+#line 11421 "glslang_tab.cpp"
     break;
 
-  case 516: /* type_specifier_nonarray: F16IMAGE3D  */
-#line 3438 "glslang.y"
+  case 521: /* type_specifier_nonarray: F16IMAGE3D  */
+#line 3474 "glslang.y"
                  {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float image", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtFloat16, Esd3D);
     }
-#line 11366 "glslang_tab.cpp"
+#line 11432 "glslang_tab.cpp"
     break;
 
-  case 517: /* type_specifier_nonarray: IIMAGE3D  */
-#line 3444 "glslang.y"
+  case 522: /* type_specifier_nonarray: IIMAGE3D  */
+#line 3480 "glslang.y"
                {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtInt, Esd3D);
     }
-#line 11376 "glslang_tab.cpp"
+#line 11442 "glslang_tab.cpp"
     break;
 
-  case 518: /* type_specifier_nonarray: UIMAGE3D  */
-#line 3449 "glslang.y"
+  case 523: /* type_specifier_nonarray: UIMAGE3D  */
+#line 3485 "glslang.y"
                {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtUint, Esd3D);
     }
-#line 11386 "glslang_tab.cpp"
+#line 11452 "glslang_tab.cpp"
     break;
 
-  case 519: /* type_specifier_nonarray: IMAGE2DRECT  */
-#line 3454 "glslang.y"
+  case 524: /* type_specifier_nonarray: IMAGE2DRECT  */
+#line 3490 "glslang.y"
                   {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtFloat, EsdRect);
     }
-#line 11396 "glslang_tab.cpp"
+#line 11462 "glslang_tab.cpp"
     break;
 
-  case 520: /* type_specifier_nonarray: F16IMAGE2DRECT  */
-#line 3459 "glslang.y"
+  case 525: /* type_specifier_nonarray: F16IMAGE2DRECT  */
+#line 3495 "glslang.y"
                      {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float image", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtFloat16, EsdRect);
     }
-#line 11407 "glslang_tab.cpp"
+#line 11473 "glslang_tab.cpp"
     break;
 
-  case 521: /* type_specifier_nonarray: IIMAGE2DRECT  */
-#line 3465 "glslang.y"
+  case 526: /* type_specifier_nonarray: IIMAGE2DRECT  */
+#line 3501 "glslang.y"
                    {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtInt, EsdRect);
     }
-#line 11417 "glslang_tab.cpp"
+#line 11483 "glslang_tab.cpp"
     break;
 
-  case 522: /* type_specifier_nonarray: UIMAGE2DRECT  */
-#line 3470 "glslang.y"
+  case 527: /* type_specifier_nonarray: UIMAGE2DRECT  */
+#line 3506 "glslang.y"
                    {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtUint, EsdRect);
     }
-#line 11427 "glslang_tab.cpp"
+#line 11493 "glslang_tab.cpp"
     break;
 
-  case 523: /* type_specifier_nonarray: IMAGECUBE  */
-#line 3475 "glslang.y"
+  case 528: /* type_specifier_nonarray: IMAGECUBE  */
+#line 3511 "glslang.y"
                 {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtFloat, EsdCube);
     }
-#line 11437 "glslang_tab.cpp"
+#line 11503 "glslang_tab.cpp"
     break;
 
-  case 524: /* type_specifier_nonarray: F16IMAGECUBE  */
-#line 3480 "glslang.y"
+  case 529: /* type_specifier_nonarray: F16IMAGECUBE  */
+#line 3516 "glslang.y"
                    {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float image", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtFloat16, EsdCube);
     }
-#line 11448 "glslang_tab.cpp"
+#line 11514 "glslang_tab.cpp"
     break;
 
-  case 525: /* type_specifier_nonarray: IIMAGECUBE  */
-#line 3486 "glslang.y"
+  case 530: /* type_specifier_nonarray: IIMAGECUBE  */
+#line 3522 "glslang.y"
                  {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtInt, EsdCube);
     }
-#line 11458 "glslang_tab.cpp"
+#line 11524 "glslang_tab.cpp"
     break;
 
-  case 526: /* type_specifier_nonarray: UIMAGECUBE  */
-#line 3491 "glslang.y"
+  case 531: /* type_specifier_nonarray: UIMAGECUBE  */
+#line 3527 "glslang.y"
                  {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtUint, EsdCube);
     }
-#line 11468 "glslang_tab.cpp"
+#line 11534 "glslang_tab.cpp"
     break;
 
-  case 527: /* type_specifier_nonarray: IMAGEBUFFER  */
-#line 3496 "glslang.y"
+  case 532: /* type_specifier_nonarray: IMAGEBUFFER  */
+#line 3532 "glslang.y"
                   {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtFloat, EsdBuffer);
     }
-#line 11478 "glslang_tab.cpp"
+#line 11544 "glslang_tab.cpp"
     break;
 
-  case 528: /* type_specifier_nonarray: F16IMAGEBUFFER  */
-#line 3501 "glslang.y"
+  case 533: /* type_specifier_nonarray: F16IMAGEBUFFER  */
+#line 3537 "glslang.y"
                      {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float image", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtFloat16, EsdBuffer);
     }
-#line 11489 "glslang_tab.cpp"
+#line 11555 "glslang_tab.cpp"
     break;
 
-  case 529: /* type_specifier_nonarray: IIMAGEBUFFER  */
-#line 3507 "glslang.y"
+  case 534: /* type_specifier_nonarray: IIMAGEBUFFER  */
+#line 3543 "glslang.y"
                    {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtInt, EsdBuffer);
     }
-#line 11499 "glslang_tab.cpp"
+#line 11565 "glslang_tab.cpp"
     break;
 
-  case 530: /* type_specifier_nonarray: UIMAGEBUFFER  */
-#line 3512 "glslang.y"
+  case 535: /* type_specifier_nonarray: UIMAGEBUFFER  */
+#line 3548 "glslang.y"
                    {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtUint, EsdBuffer);
     }
-#line 11509 "glslang_tab.cpp"
+#line 11575 "glslang_tab.cpp"
     break;
 
-  case 531: /* type_specifier_nonarray: IMAGE1DARRAY  */
-#line 3517 "glslang.y"
+  case 536: /* type_specifier_nonarray: IMAGE1DARRAY  */
+#line 3553 "glslang.y"
                    {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtFloat, Esd1D, true);
     }
-#line 11519 "glslang_tab.cpp"
+#line 11585 "glslang_tab.cpp"
     break;
 
-  case 532: /* type_specifier_nonarray: F16IMAGE1DARRAY  */
-#line 3522 "glslang.y"
+  case 537: /* type_specifier_nonarray: F16IMAGE1DARRAY  */
+#line 3558 "glslang.y"
                       {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float image", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtFloat16, Esd1D, true);
     }
-#line 11530 "glslang_tab.cpp"
+#line 11596 "glslang_tab.cpp"
     break;
 
-  case 533: /* type_specifier_nonarray: IIMAGE1DARRAY  */
-#line 3528 "glslang.y"
+  case 538: /* type_specifier_nonarray: IIMAGE1DARRAY  */
+#line 3564 "glslang.y"
                     {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtInt, Esd1D, true);
     }
-#line 11540 "glslang_tab.cpp"
+#line 11606 "glslang_tab.cpp"
     break;
 
-  case 534: /* type_specifier_nonarray: UIMAGE1DARRAY  */
-#line 3533 "glslang.y"
+  case 539: /* type_specifier_nonarray: UIMAGE1DARRAY  */
+#line 3569 "glslang.y"
                     {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtUint, Esd1D, true);
     }
-#line 11550 "glslang_tab.cpp"
+#line 11616 "glslang_tab.cpp"
     break;
 
-  case 535: /* type_specifier_nonarray: IMAGE2DARRAY  */
-#line 3538 "glslang.y"
+  case 540: /* type_specifier_nonarray: IMAGE2DARRAY  */
+#line 3574 "glslang.y"
                    {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtFloat, Esd2D, true);
     }
-#line 11560 "glslang_tab.cpp"
+#line 11626 "glslang_tab.cpp"
     break;
 
-  case 536: /* type_specifier_nonarray: F16IMAGE2DARRAY  */
-#line 3543 "glslang.y"
+  case 541: /* type_specifier_nonarray: F16IMAGE2DARRAY  */
+#line 3579 "glslang.y"
                       {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float image", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtFloat16, Esd2D, true);
     }
-#line 11571 "glslang_tab.cpp"
+#line 11637 "glslang_tab.cpp"
     break;
 
-  case 537: /* type_specifier_nonarray: IIMAGE2DARRAY  */
-#line 3549 "glslang.y"
+  case 542: /* type_specifier_nonarray: IIMAGE2DARRAY  */
+#line 3585 "glslang.y"
                     {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtInt, Esd2D, true);
     }
-#line 11581 "glslang_tab.cpp"
+#line 11647 "glslang_tab.cpp"
     break;
 
-  case 538: /* type_specifier_nonarray: UIMAGE2DARRAY  */
-#line 3554 "glslang.y"
+  case 543: /* type_specifier_nonarray: UIMAGE2DARRAY  */
+#line 3590 "glslang.y"
                     {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtUint, Esd2D, true);
     }
-#line 11591 "glslang_tab.cpp"
+#line 11657 "glslang_tab.cpp"
     break;
 
-  case 539: /* type_specifier_nonarray: IMAGECUBEARRAY  */
-#line 3559 "glslang.y"
+  case 544: /* type_specifier_nonarray: IMAGECUBEARRAY  */
+#line 3595 "glslang.y"
                      {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtFloat, EsdCube, true);
     }
-#line 11601 "glslang_tab.cpp"
+#line 11667 "glslang_tab.cpp"
     break;
 
-  case 540: /* type_specifier_nonarray: F16IMAGECUBEARRAY  */
-#line 3564 "glslang.y"
+  case 545: /* type_specifier_nonarray: F16IMAGECUBEARRAY  */
+#line 3600 "glslang.y"
                         {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float image", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtFloat16, EsdCube, true);
     }
-#line 11612 "glslang_tab.cpp"
+#line 11678 "glslang_tab.cpp"
     break;
 
-  case 541: /* type_specifier_nonarray: IIMAGECUBEARRAY  */
-#line 3570 "glslang.y"
+  case 546: /* type_specifier_nonarray: IIMAGECUBEARRAY  */
+#line 3606 "glslang.y"
                       {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtInt, EsdCube, true);
     }
-#line 11622 "glslang_tab.cpp"
+#line 11688 "glslang_tab.cpp"
     break;
 
-  case 542: /* type_specifier_nonarray: UIMAGECUBEARRAY  */
-#line 3575 "glslang.y"
+  case 547: /* type_specifier_nonarray: UIMAGECUBEARRAY  */
+#line 3611 "glslang.y"
                       {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtUint, EsdCube, true);
     }
-#line 11632 "glslang_tab.cpp"
+#line 11698 "glslang_tab.cpp"
     break;
 
-  case 543: /* type_specifier_nonarray: IMAGE2DMS  */
-#line 3580 "glslang.y"
+  case 548: /* type_specifier_nonarray: IMAGE2DMS  */
+#line 3616 "glslang.y"
                 {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtFloat, Esd2D, false, false, true);
     }
-#line 11642 "glslang_tab.cpp"
+#line 11708 "glslang_tab.cpp"
     break;
 
-  case 544: /* type_specifier_nonarray: F16IMAGE2DMS  */
-#line 3585 "glslang.y"
+  case 549: /* type_specifier_nonarray: F16IMAGE2DMS  */
+#line 3621 "glslang.y"
                    {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float image", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtFloat16, Esd2D, false, false, true);
     }
-#line 11653 "glslang_tab.cpp"
+#line 11719 "glslang_tab.cpp"
     break;
 
-  case 545: /* type_specifier_nonarray: IIMAGE2DMS  */
-#line 3591 "glslang.y"
+  case 550: /* type_specifier_nonarray: IIMAGE2DMS  */
+#line 3627 "glslang.y"
                  {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtInt, Esd2D, false, false, true);
     }
-#line 11663 "glslang_tab.cpp"
+#line 11729 "glslang_tab.cpp"
     break;
 
-  case 546: /* type_specifier_nonarray: UIMAGE2DMS  */
-#line 3596 "glslang.y"
+  case 551: /* type_specifier_nonarray: UIMAGE2DMS  */
+#line 3632 "glslang.y"
                  {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtUint, Esd2D, false, false, true);
     }
-#line 11673 "glslang_tab.cpp"
+#line 11739 "glslang_tab.cpp"
     break;
 
-  case 547: /* type_specifier_nonarray: IMAGE2DMSARRAY  */
-#line 3601 "glslang.y"
+  case 552: /* type_specifier_nonarray: IMAGE2DMSARRAY  */
+#line 3637 "glslang.y"
                      {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtFloat, Esd2D, true, false, true);
     }
-#line 11683 "glslang_tab.cpp"
+#line 11749 "glslang_tab.cpp"
     break;
 
-  case 548: /* type_specifier_nonarray: F16IMAGE2DMSARRAY  */
-#line 3606 "glslang.y"
+  case 553: /* type_specifier_nonarray: F16IMAGE2DMSARRAY  */
+#line 3642 "glslang.y"
                         {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float image", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtFloat16, Esd2D, true, false, true);
     }
-#line 11694 "glslang_tab.cpp"
+#line 11760 "glslang_tab.cpp"
     break;
 
-  case 549: /* type_specifier_nonarray: IIMAGE2DMSARRAY  */
-#line 3612 "glslang.y"
+  case 554: /* type_specifier_nonarray: IIMAGE2DMSARRAY  */
+#line 3648 "glslang.y"
                       {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtInt, Esd2D, true, false, true);
     }
-#line 11704 "glslang_tab.cpp"
+#line 11770 "glslang_tab.cpp"
     break;
 
-  case 550: /* type_specifier_nonarray: UIMAGE2DMSARRAY  */
-#line 3617 "glslang.y"
+  case 555: /* type_specifier_nonarray: UIMAGE2DMSARRAY  */
+#line 3653 "glslang.y"
                       {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtUint, Esd2D, true, false, true);
     }
-#line 11714 "glslang_tab.cpp"
+#line 11780 "glslang_tab.cpp"
     break;
 
-  case 551: /* type_specifier_nonarray: I64IMAGE1D  */
-#line 3622 "glslang.y"
+  case 556: /* type_specifier_nonarray: I64IMAGE1D  */
+#line 3658 "glslang.y"
                  {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtInt64, Esd1D);
     }
-#line 11724 "glslang_tab.cpp"
+#line 11790 "glslang_tab.cpp"
     break;
 
-  case 552: /* type_specifier_nonarray: U64IMAGE1D  */
-#line 3627 "glslang.y"
+  case 557: /* type_specifier_nonarray: U64IMAGE1D  */
+#line 3663 "glslang.y"
                  {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtUint64, Esd1D);
     }
-#line 11734 "glslang_tab.cpp"
+#line 11800 "glslang_tab.cpp"
     break;
 
-  case 553: /* type_specifier_nonarray: I64IMAGE2D  */
-#line 3632 "glslang.y"
+  case 558: /* type_specifier_nonarray: I64IMAGE2D  */
+#line 3668 "glslang.y"
                  {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtInt64, Esd2D);
     }
-#line 11744 "glslang_tab.cpp"
+#line 11810 "glslang_tab.cpp"
     break;
 
-  case 554: /* type_specifier_nonarray: U64IMAGE2D  */
-#line 3637 "glslang.y"
+  case 559: /* type_specifier_nonarray: U64IMAGE2D  */
+#line 3673 "glslang.y"
                  {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtUint64, Esd2D);
     }
-#line 11754 "glslang_tab.cpp"
+#line 11820 "glslang_tab.cpp"
     break;
 
-  case 555: /* type_specifier_nonarray: I64IMAGE3D  */
-#line 3642 "glslang.y"
+  case 560: /* type_specifier_nonarray: I64IMAGE3D  */
+#line 3678 "glslang.y"
                  {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtInt64, Esd3D);
     }
-#line 11764 "glslang_tab.cpp"
+#line 11830 "glslang_tab.cpp"
     break;
 
-  case 556: /* type_specifier_nonarray: U64IMAGE3D  */
-#line 3647 "glslang.y"
+  case 561: /* type_specifier_nonarray: U64IMAGE3D  */
+#line 3683 "glslang.y"
                  {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtUint64, Esd3D);
     }
-#line 11774 "glslang_tab.cpp"
+#line 11840 "glslang_tab.cpp"
     break;
 
-  case 557: /* type_specifier_nonarray: I64IMAGE2DRECT  */
-#line 3652 "glslang.y"
+  case 562: /* type_specifier_nonarray: I64IMAGE2DRECT  */
+#line 3688 "glslang.y"
                      {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtInt64, EsdRect);
     }
-#line 11784 "glslang_tab.cpp"
+#line 11850 "glslang_tab.cpp"
     break;
 
-  case 558: /* type_specifier_nonarray: U64IMAGE2DRECT  */
-#line 3657 "glslang.y"
+  case 563: /* type_specifier_nonarray: U64IMAGE2DRECT  */
+#line 3693 "glslang.y"
                      {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtUint64, EsdRect);
     }
-#line 11794 "glslang_tab.cpp"
+#line 11860 "glslang_tab.cpp"
     break;
 
-  case 559: /* type_specifier_nonarray: I64IMAGECUBE  */
-#line 3662 "glslang.y"
+  case 564: /* type_specifier_nonarray: I64IMAGECUBE  */
+#line 3698 "glslang.y"
                    {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtInt64, EsdCube);
     }
-#line 11804 "glslang_tab.cpp"
+#line 11870 "glslang_tab.cpp"
     break;
 
-  case 560: /* type_specifier_nonarray: U64IMAGECUBE  */
-#line 3667 "glslang.y"
+  case 565: /* type_specifier_nonarray: U64IMAGECUBE  */
+#line 3703 "glslang.y"
                    {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtUint64, EsdCube);
     }
-#line 11814 "glslang_tab.cpp"
+#line 11880 "glslang_tab.cpp"
     break;
 
-  case 561: /* type_specifier_nonarray: I64IMAGEBUFFER  */
-#line 3672 "glslang.y"
+  case 566: /* type_specifier_nonarray: I64IMAGEBUFFER  */
+#line 3708 "glslang.y"
                      {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtInt64, EsdBuffer);
     }
-#line 11824 "glslang_tab.cpp"
+#line 11890 "glslang_tab.cpp"
     break;
 
-  case 562: /* type_specifier_nonarray: U64IMAGEBUFFER  */
-#line 3677 "glslang.y"
+  case 567: /* type_specifier_nonarray: U64IMAGEBUFFER  */
+#line 3713 "glslang.y"
                      {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtUint64, EsdBuffer);
     }
-#line 11834 "glslang_tab.cpp"
+#line 11900 "glslang_tab.cpp"
     break;
 
-  case 563: /* type_specifier_nonarray: I64IMAGE1DARRAY  */
-#line 3682 "glslang.y"
+  case 568: /* type_specifier_nonarray: I64IMAGE1DARRAY  */
+#line 3718 "glslang.y"
                       {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtInt64, Esd1D, true);
     }
-#line 11844 "glslang_tab.cpp"
+#line 11910 "glslang_tab.cpp"
     break;
 
-  case 564: /* type_specifier_nonarray: U64IMAGE1DARRAY  */
-#line 3687 "glslang.y"
+  case 569: /* type_specifier_nonarray: U64IMAGE1DARRAY  */
+#line 3723 "glslang.y"
                       {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtUint64, Esd1D, true);
     }
-#line 11854 "glslang_tab.cpp"
+#line 11920 "glslang_tab.cpp"
     break;
 
-  case 565: /* type_specifier_nonarray: I64IMAGE2DARRAY  */
-#line 3692 "glslang.y"
+  case 570: /* type_specifier_nonarray: I64IMAGE2DARRAY  */
+#line 3728 "glslang.y"
                       {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtInt64, Esd2D, true);
     }
-#line 11864 "glslang_tab.cpp"
+#line 11930 "glslang_tab.cpp"
     break;
 
-  case 566: /* type_specifier_nonarray: U64IMAGE2DARRAY  */
-#line 3697 "glslang.y"
+  case 571: /* type_specifier_nonarray: U64IMAGE2DARRAY  */
+#line 3733 "glslang.y"
                       {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtUint64, Esd2D, true);
     }
-#line 11874 "glslang_tab.cpp"
+#line 11940 "glslang_tab.cpp"
     break;
 
-  case 567: /* type_specifier_nonarray: I64IMAGECUBEARRAY  */
-#line 3702 "glslang.y"
+  case 572: /* type_specifier_nonarray: I64IMAGECUBEARRAY  */
+#line 3738 "glslang.y"
                         {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtInt64, EsdCube, true);
     }
-#line 11884 "glslang_tab.cpp"
+#line 11950 "glslang_tab.cpp"
     break;
 
-  case 568: /* type_specifier_nonarray: U64IMAGECUBEARRAY  */
-#line 3707 "glslang.y"
+  case 573: /* type_specifier_nonarray: U64IMAGECUBEARRAY  */
+#line 3743 "glslang.y"
                         {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtUint64, EsdCube, true);
     }
-#line 11894 "glslang_tab.cpp"
+#line 11960 "glslang_tab.cpp"
     break;
 
-  case 569: /* type_specifier_nonarray: I64IMAGE2DMS  */
-#line 3712 "glslang.y"
+  case 574: /* type_specifier_nonarray: I64IMAGE2DMS  */
+#line 3748 "glslang.y"
                    {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtInt64, Esd2D, false, false, true);
     }
-#line 11904 "glslang_tab.cpp"
+#line 11970 "glslang_tab.cpp"
     break;
 
-  case 570: /* type_specifier_nonarray: U64IMAGE2DMS  */
-#line 3717 "glslang.y"
+  case 575: /* type_specifier_nonarray: U64IMAGE2DMS  */
+#line 3753 "glslang.y"
                    {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtUint64, Esd2D, false, false, true);
     }
-#line 11914 "glslang_tab.cpp"
+#line 11980 "glslang_tab.cpp"
     break;
 
-  case 571: /* type_specifier_nonarray: I64IMAGE2DMSARRAY  */
-#line 3722 "glslang.y"
+  case 576: /* type_specifier_nonarray: I64IMAGE2DMSARRAY  */
+#line 3758 "glslang.y"
                         {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtInt64, Esd2D, true, false, true);
     }
-#line 11924 "glslang_tab.cpp"
+#line 11990 "glslang_tab.cpp"
     break;
 
-  case 572: /* type_specifier_nonarray: U64IMAGE2DMSARRAY  */
-#line 3727 "glslang.y"
+  case 577: /* type_specifier_nonarray: U64IMAGE2DMSARRAY  */
+#line 3763 "glslang.y"
                         {
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setImage(EbtUint64, Esd2D, true, false, true);
     }
-#line 11934 "glslang_tab.cpp"
+#line 12000 "glslang_tab.cpp"
     break;
 
-  case 573: /* type_specifier_nonarray: SAMPLEREXTERNALOES  */
-#line 3732 "glslang.y"
+  case 578: /* type_specifier_nonarray: SAMPLEREXTERNALOES  */
+#line 3768 "glslang.y"
                          {  // GL_OES_EGL_image_external
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat, Esd2D);
         (yyval.interm.type).sampler.external = true;
     }
-#line 11945 "glslang_tab.cpp"
+#line 12011 "glslang_tab.cpp"
     break;
 
-  case 574: /* type_specifier_nonarray: SAMPLEREXTERNAL2DY2YEXT  */
-#line 3738 "glslang.y"
+  case 579: /* type_specifier_nonarray: SAMPLEREXTERNAL2DY2YEXT  */
+#line 3774 "glslang.y"
                               { // GL_EXT_YUV_target
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.set(EbtFloat, Esd2D);
         (yyval.interm.type).sampler.yuv = true;
     }
-#line 11956 "glslang_tab.cpp"
+#line 12022 "glslang_tab.cpp"
     break;
 
-  case 575: /* type_specifier_nonarray: ATTACHMENTEXT  */
-#line 3744 "glslang.y"
+  case 580: /* type_specifier_nonarray: ATTACHMENTEXT  */
+#line 3780 "glslang.y"
                     {
         parseContext.requireStage((yyvsp[0].lex).loc, EShLangFragment, "attachmentEXT input");
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setAttachmentEXT(EbtFloat);
     }
-#line 11967 "glslang_tab.cpp"
+#line 12033 "glslang_tab.cpp"
     break;
 
-  case 576: /* type_specifier_nonarray: IATTACHMENTEXT  */
-#line 3750 "glslang.y"
+  case 581: /* type_specifier_nonarray: IATTACHMENTEXT  */
+#line 3786 "glslang.y"
                      {
         parseContext.requireStage((yyvsp[0].lex).loc, EShLangFragment, "attachmentEXT input");
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setAttachmentEXT(EbtInt);
     }
-#line 11978 "glslang_tab.cpp"
+#line 12044 "glslang_tab.cpp"
     break;
 
-  case 577: /* type_specifier_nonarray: UATTACHMENTEXT  */
-#line 3756 "glslang.y"
+  case 582: /* type_specifier_nonarray: UATTACHMENTEXT  */
+#line 3792 "glslang.y"
                      {
         parseContext.requireStage((yyvsp[0].lex).loc, EShLangFragment, "attachmentEXT input");
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setAttachmentEXT(EbtUint);
     }
-#line 11989 "glslang_tab.cpp"
+#line 12055 "glslang_tab.cpp"
     break;
 
-  case 578: /* type_specifier_nonarray: SUBPASSINPUT  */
-#line 3762 "glslang.y"
+  case 583: /* type_specifier_nonarray: SUBPASSINPUT  */
+#line 3798 "glslang.y"
                    {
         parseContext.requireStage((yyvsp[0].lex).loc, EShLangFragment, "subpass input");
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setSubpass(EbtFloat);
     }
-#line 12000 "glslang_tab.cpp"
+#line 12066 "glslang_tab.cpp"
     break;
 
-  case 579: /* type_specifier_nonarray: SUBPASSINPUTMS  */
-#line 3768 "glslang.y"
+  case 584: /* type_specifier_nonarray: SUBPASSINPUTMS  */
+#line 3804 "glslang.y"
                      {
         parseContext.requireStage((yyvsp[0].lex).loc, EShLangFragment, "subpass input");
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setSubpass(EbtFloat, true);
     }
-#line 12011 "glslang_tab.cpp"
+#line 12077 "glslang_tab.cpp"
     break;
 
-  case 580: /* type_specifier_nonarray: F16SUBPASSINPUT  */
-#line 3774 "glslang.y"
+  case 585: /* type_specifier_nonarray: F16SUBPASSINPUT  */
+#line 3810 "glslang.y"
                       {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float subpass input", parseContext.symbolTable.atBuiltInLevel());
         parseContext.requireStage((yyvsp[0].lex).loc, EShLangFragment, "subpass input");
@@ -12019,11 +12085,11 @@ yyreduce:
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setSubpass(EbtFloat16);
     }
-#line 12023 "glslang_tab.cpp"
+#line 12089 "glslang_tab.cpp"
     break;
 
-  case 581: /* type_specifier_nonarray: F16SUBPASSINPUTMS  */
-#line 3781 "glslang.y"
+  case 586: /* type_specifier_nonarray: F16SUBPASSINPUTMS  */
+#line 3817 "glslang.y"
                         {
         parseContext.float16OpaqueCheck((yyvsp[0].lex).loc, "half float subpass input", parseContext.symbolTable.atBuiltInLevel());
         parseContext.requireStage((yyvsp[0].lex).loc, EShLangFragment, "subpass input");
@@ -12031,55 +12097,55 @@ yyreduce:
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setSubpass(EbtFloat16, true);
     }
-#line 12035 "glslang_tab.cpp"
+#line 12101 "glslang_tab.cpp"
     break;
 
-  case 582: /* type_specifier_nonarray: ISUBPASSINPUT  */
-#line 3788 "glslang.y"
+  case 587: /* type_specifier_nonarray: ISUBPASSINPUT  */
+#line 3824 "glslang.y"
                     {
         parseContext.requireStage((yyvsp[0].lex).loc, EShLangFragment, "subpass input");
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setSubpass(EbtInt);
     }
-#line 12046 "glslang_tab.cpp"
+#line 12112 "glslang_tab.cpp"
     break;
 
-  case 583: /* type_specifier_nonarray: ISUBPASSINPUTMS  */
-#line 3794 "glslang.y"
+  case 588: /* type_specifier_nonarray: ISUBPASSINPUTMS  */
+#line 3830 "glslang.y"
                       {
         parseContext.requireStage((yyvsp[0].lex).loc, EShLangFragment, "subpass input");
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setSubpass(EbtInt, true);
     }
-#line 12057 "glslang_tab.cpp"
+#line 12123 "glslang_tab.cpp"
     break;
 
-  case 584: /* type_specifier_nonarray: USUBPASSINPUT  */
-#line 3800 "glslang.y"
+  case 589: /* type_specifier_nonarray: USUBPASSINPUT  */
+#line 3836 "glslang.y"
                     {
         parseContext.requireStage((yyvsp[0].lex).loc, EShLangFragment, "subpass input");
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setSubpass(EbtUint);
     }
-#line 12068 "glslang_tab.cpp"
+#line 12134 "glslang_tab.cpp"
     break;
 
-  case 585: /* type_specifier_nonarray: USUBPASSINPUTMS  */
-#line 3806 "glslang.y"
+  case 590: /* type_specifier_nonarray: USUBPASSINPUTMS  */
+#line 3842 "glslang.y"
                       {
         parseContext.requireStage((yyvsp[0].lex).loc, EShLangFragment, "subpass input");
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtSampler;
         (yyval.interm.type).sampler.setSubpass(EbtUint, true);
     }
-#line 12079 "glslang_tab.cpp"
+#line 12145 "glslang_tab.cpp"
     break;
 
-  case 586: /* type_specifier_nonarray: FCOOPMATNV  */
-#line 3812 "glslang.y"
+  case 591: /* type_specifier_nonarray: FCOOPMATNV  */
+#line 3848 "glslang.y"
                  {
         parseContext.fcoopmatCheckNV((yyvsp[0].lex).loc, "fcoopmatNV", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
@@ -12087,11 +12153,11 @@ yyreduce:
         (yyval.interm.type).coopmatNV = true;
         (yyval.interm.type).coopmatKHR = false;
     }
-#line 12091 "glslang_tab.cpp"
+#line 12157 "glslang_tab.cpp"
     break;
 
-  case 587: /* type_specifier_nonarray: ICOOPMATNV  */
-#line 3819 "glslang.y"
+  case 592: /* type_specifier_nonarray: ICOOPMATNV  */
+#line 3855 "glslang.y"
                  {
         parseContext.intcoopmatCheckNV((yyvsp[0].lex).loc, "icoopmatNV", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
@@ -12099,11 +12165,11 @@ yyreduce:
         (yyval.interm.type).coopmatNV = true;
         (yyval.interm.type).coopmatKHR = false;
     }
-#line 12103 "glslang_tab.cpp"
+#line 12169 "glslang_tab.cpp"
     break;
 
-  case 588: /* type_specifier_nonarray: UCOOPMATNV  */
-#line 3826 "glslang.y"
+  case 593: /* type_specifier_nonarray: UCOOPMATNV  */
+#line 3862 "glslang.y"
                  {
         parseContext.intcoopmatCheckNV((yyvsp[0].lex).loc, "ucoopmatNV", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
@@ -12111,11 +12177,11 @@ yyreduce:
         (yyval.interm.type).coopmatNV = true;
         (yyval.interm.type).coopmatKHR = false;
     }
-#line 12115 "glslang_tab.cpp"
+#line 12181 "glslang_tab.cpp"
     break;
 
-  case 589: /* type_specifier_nonarray: COOPMAT  */
-#line 3833 "glslang.y"
+  case 594: /* type_specifier_nonarray: COOPMAT  */
+#line 3869 "glslang.y"
               {
         parseContext.coopmatCheck((yyvsp[0].lex).loc, "coopmat", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
@@ -12123,110 +12189,110 @@ yyreduce:
         (yyval.interm.type).coopmatNV = false;
         (yyval.interm.type).coopmatKHR = true;
     }
-#line 12127 "glslang_tab.cpp"
+#line 12193 "glslang_tab.cpp"
     break;
 
-  case 590: /* type_specifier_nonarray: TENSORLAYOUTNV  */
-#line 3840 "glslang.y"
+  case 595: /* type_specifier_nonarray: TENSORLAYOUTNV  */
+#line 3876 "glslang.y"
                      {
         parseContext.tensorLayoutViewCheck((yyvsp[0].lex).loc, "tensorLayoutNV", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtTensorLayoutNV;
     }
-#line 12137 "glslang_tab.cpp"
+#line 12203 "glslang_tab.cpp"
     break;
 
-  case 591: /* type_specifier_nonarray: TENSORVIEWNV  */
-#line 3845 "glslang.y"
+  case 596: /* type_specifier_nonarray: TENSORVIEWNV  */
+#line 3881 "glslang.y"
                    {
         parseContext.tensorLayoutViewCheck((yyvsp[0].lex).loc, "tensorViewNV", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtTensorViewNV;
     }
-#line 12147 "glslang_tab.cpp"
+#line 12213 "glslang_tab.cpp"
     break;
 
-  case 592: /* type_specifier_nonarray: FUNCTION  */
-#line 3850 "glslang.y"
+  case 597: /* type_specifier_nonarray: FUNCTION  */
+#line 3886 "glslang.y"
                {
         (yyval.interm.type).init((yyvsp[0].lex).loc);
         (yyval.interm.type).basicType = EbtFunction;
     }
-#line 12156 "glslang_tab.cpp"
+#line 12222 "glslang_tab.cpp"
     break;
 
-  case 593: /* type_specifier_nonarray: COOPVECNV  */
-#line 3854 "glslang.y"
+  case 598: /* type_specifier_nonarray: COOPVECNV  */
+#line 3890 "glslang.y"
                 {
         parseContext.coopvecCheck((yyvsp[0].lex).loc, "coopvecNV", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtCoopvecNV;
         (yyval.interm.type).coopvecNV = true;
     }
-#line 12167 "glslang_tab.cpp"
+#line 12233 "glslang_tab.cpp"
     break;
 
-  case 594: /* type_specifier_nonarray: TENSORARM  */
-#line 3860 "glslang.y"
+  case 599: /* type_specifier_nonarray: TENSORARM  */
+#line 3896 "glslang.y"
                 {
         parseContext.tensorCheckARM((yyvsp[0].lex).loc, "tensorARM", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).tensorRankARM = 1; // placeholder value
         (yyval.interm.type).basicType = EbtTensorARM;
     }
-#line 12178 "glslang_tab.cpp"
+#line 12244 "glslang_tab.cpp"
     break;
 
-  case 595: /* type_specifier_nonarray: VECTOR  */
-#line 3866 "glslang.y"
+  case 600: /* type_specifier_nonarray: VECTOR  */
+#line 3902 "glslang.y"
              {
         parseContext.longVectorCheck((yyvsp[0].lex).loc, "vector", parseContext.symbolTable.atBuiltInLevel());
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).basicType = EbtLongVector;
         (yyval.interm.type).longVector = true;
     }
-#line 12189 "glslang_tab.cpp"
+#line 12255 "glslang_tab.cpp"
     break;
 
-  case 596: /* type_specifier_nonarray: spirv_type_specifier  */
-#line 3872 "glslang.y"
+  case 601: /* type_specifier_nonarray: spirv_type_specifier  */
+#line 3908 "glslang.y"
                            {
         parseContext.requireExtensions((yyvsp[0].interm.type).loc, 1, &E_GL_EXT_spirv_intrinsics, "SPIR-V type specifier");
         (yyval.interm.type) = (yyvsp[0].interm.type);
     }
-#line 12198 "glslang_tab.cpp"
+#line 12264 "glslang_tab.cpp"
     break;
 
-  case 597: /* type_specifier_nonarray: HITOBJECTNV  */
-#line 3876 "glslang.y"
+  case 602: /* type_specifier_nonarray: HITOBJECTNV  */
+#line 3912 "glslang.y"
                   {
        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
        (yyval.interm.type).basicType = EbtHitObjectNV;
     }
-#line 12207 "glslang_tab.cpp"
+#line 12273 "glslang_tab.cpp"
     break;
 
-  case 598: /* type_specifier_nonarray: HITOBJECTEXT  */
-#line 3880 "glslang.y"
+  case 603: /* type_specifier_nonarray: HITOBJECTEXT  */
+#line 3916 "glslang.y"
                    {
        (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
        (yyval.interm.type).basicType = EbtHitObjectEXT;
     }
-#line 12216 "glslang_tab.cpp"
+#line 12282 "glslang_tab.cpp"
     break;
 
-  case 599: /* type_specifier_nonarray: struct_specifier  */
-#line 3884 "glslang.y"
+  case 604: /* type_specifier_nonarray: struct_specifier  */
+#line 3920 "glslang.y"
                        {
         (yyval.interm.type) = (yyvsp[0].interm.type);
         (yyval.interm.type).qualifier.storage = parseContext.symbolTable.atGlobalLevel() ? EvqGlobal : EvqTemporary;
         parseContext.structTypeCheck((yyval.interm.type).loc, (yyval.interm.type));
     }
-#line 12226 "glslang_tab.cpp"
+#line 12292 "glslang_tab.cpp"
     break;
 
-  case 600: /* type_specifier_nonarray: TYPE_NAME  */
-#line 3889 "glslang.y"
+  case 605: /* type_specifier_nonarray: TYPE_NAME  */
+#line 3925 "glslang.y"
                 {
         //
         // This is for user defined type names.  The lexical phase looked up the
@@ -12242,47 +12308,47 @@ yyreduce:
         } else
             parseContext.error((yyvsp[0].lex).loc, "expected type name", (yyvsp[0].lex).string->c_str(), "");
     }
-#line 12246 "glslang_tab.cpp"
+#line 12312 "glslang_tab.cpp"
     break;
 
-  case 601: /* precision_qualifier: HIGH_PRECISION  */
-#line 3907 "glslang.y"
+  case 606: /* precision_qualifier: HIGH_PRECISION  */
+#line 3943 "glslang.y"
                      {
         parseContext.profileRequires((yyvsp[0].lex).loc, ENoProfile, 130, 0, "highp precision qualifier");
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         parseContext.handlePrecisionQualifier((yyvsp[0].lex).loc, (yyval.interm.type).qualifier, EpqHigh);
     }
-#line 12256 "glslang_tab.cpp"
+#line 12322 "glslang_tab.cpp"
     break;
 
-  case 602: /* precision_qualifier: MEDIUM_PRECISION  */
-#line 3912 "glslang.y"
+  case 607: /* precision_qualifier: MEDIUM_PRECISION  */
+#line 3948 "glslang.y"
                        {
         parseContext.profileRequires((yyvsp[0].lex).loc, ENoProfile, 130, 0, "mediump precision qualifier");
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         parseContext.handlePrecisionQualifier((yyvsp[0].lex).loc, (yyval.interm.type).qualifier, EpqMedium);
     }
-#line 12266 "glslang_tab.cpp"
+#line 12332 "glslang_tab.cpp"
     break;
 
-  case 603: /* precision_qualifier: LOW_PRECISION  */
-#line 3917 "glslang.y"
+  case 608: /* precision_qualifier: LOW_PRECISION  */
+#line 3953 "glslang.y"
                     {
         parseContext.profileRequires((yyvsp[0].lex).loc, ENoProfile, 130, 0, "lowp precision qualifier");
         (yyval.interm.type).init((yyvsp[0].lex).loc, parseContext.symbolTable.atGlobalLevel());
         parseContext.handlePrecisionQualifier((yyvsp[0].lex).loc, (yyval.interm.type).qualifier, EpqLow);
     }
-#line 12276 "glslang_tab.cpp"
+#line 12342 "glslang_tab.cpp"
     break;
 
-  case 604: /* $@3: %empty  */
-#line 3925 "glslang.y"
+  case 609: /* $@3: %empty  */
+#line 3961 "glslang.y"
                                    { parseContext.nestedStructCheck((yyvsp[-2].lex).loc); }
-#line 12282 "glslang_tab.cpp"
+#line 12348 "glslang_tab.cpp"
     break;
 
-  case 605: /* struct_specifier: STRUCT IDENTIFIER LEFT_BRACE $@3 struct_declaration_list RIGHT_BRACE  */
-#line 3925 "glslang.y"
+  case 610: /* struct_specifier: STRUCT IDENTIFIER LEFT_BRACE $@3 struct_declaration_list RIGHT_BRACE  */
+#line 3961 "glslang.y"
                                                                                                                    {
         TType* structure = new TType((yyvsp[-1].interm.typeList), *(yyvsp[-4].lex).string);
         parseContext.structArrayCheck((yyvsp[-4].lex).loc, *structure);
@@ -12299,17 +12365,17 @@ yyreduce:
         (yyval.interm.type).userDef = structure;
         --parseContext.structNestingLevel;
     }
-#line 12303 "glslang_tab.cpp"
+#line 12369 "glslang_tab.cpp"
     break;
 
-  case 606: /* $@4: %empty  */
-#line 3941 "glslang.y"
+  case 611: /* $@4: %empty  */
+#line 3977 "glslang.y"
                         { parseContext.nestedStructCheck((yyvsp[-1].lex).loc); }
-#line 12309 "glslang_tab.cpp"
+#line 12375 "glslang_tab.cpp"
     break;
 
-  case 607: /* struct_specifier: STRUCT LEFT_BRACE $@4 struct_declaration_list RIGHT_BRACE  */
-#line 3941 "glslang.y"
+  case 612: /* struct_specifier: STRUCT LEFT_BRACE $@4 struct_declaration_list RIGHT_BRACE  */
+#line 3977 "glslang.y"
                                                                                                         {
         TType* structure = new TType((yyvsp[-1].interm.typeList), TString(""));
         (yyval.interm.type).init((yyvsp[-4].lex).loc);
@@ -12317,19 +12383,19 @@ yyreduce:
         (yyval.interm.type).userDef = structure;
         --parseContext.structNestingLevel;
     }
-#line 12321 "glslang_tab.cpp"
+#line 12387 "glslang_tab.cpp"
     break;
 
-  case 608: /* struct_declaration_list: struct_declaration  */
-#line 3951 "glslang.y"
+  case 613: /* struct_declaration_list: struct_declaration  */
+#line 3987 "glslang.y"
                          {
         (yyval.interm.typeList) = (yyvsp[0].interm.typeList);
     }
-#line 12329 "glslang_tab.cpp"
+#line 12395 "glslang_tab.cpp"
     break;
 
-  case 609: /* struct_declaration_list: struct_declaration_list struct_declaration  */
-#line 3954 "glslang.y"
+  case 614: /* struct_declaration_list: struct_declaration_list struct_declaration  */
+#line 3990 "glslang.y"
                                                  {
         (yyval.interm.typeList) = (yyvsp[-1].interm.typeList);
         for (unsigned int i = 0; i < (yyvsp[0].interm.typeList)->size(); ++i) {
@@ -12340,19 +12406,19 @@ yyreduce:
             (yyval.interm.typeList)->push_back((*(yyvsp[0].interm.typeList))[i]);
         }
     }
-#line 12344 "glslang_tab.cpp"
+#line 12410 "glslang_tab.cpp"
     break;
 
-  case 610: /* struct_declaration: struct_declaration_no_inline_block  */
-#line 3967 "glslang.y"
+  case 615: /* struct_declaration: struct_declaration_no_inline_block  */
+#line 4003 "glslang.y"
                                          {
         (yyval.interm.typeList) = (yyvsp[0].interm.typeList);
     }
-#line 12352 "glslang_tab.cpp"
+#line 12418 "glslang_tab.cpp"
     break;
 
-  case 611: /* struct_declaration: block_heap_inner_structure struct_declarator_list SEMICOLON  */
-#line 3970 "glslang.y"
+  case 616: /* struct_declaration: block_heap_inner_structure struct_declarator_list SEMICOLON  */
+#line 4006 "glslang.y"
                                                                   {
         (yyval.interm.typeList) = (yyvsp[-1].interm.typeList);
         parseContext.voidErrorCheck((yyvsp[-2].interm.type).loc, (*(yyvsp[-1].interm.typeList))[0].type->getFieldName(), (yyvsp[-2].interm.type).basicType);
@@ -12367,17 +12433,17 @@ yyreduce:
             (*(yyval.interm.typeList))[i].type->shallowCopy(type);
         }
     }
-#line 12371 "glslang_tab.cpp"
+#line 12437 "glslang_tab.cpp"
     break;
 
-  case 612: /* $@5: %empty  */
-#line 3987 "glslang.y"
+  case 617: /* $@5: %empty  */
+#line 4023 "glslang.y"
                                 { parseContext.nestedBlockCheck((yyvsp[-1].interm.type).loc, true); }
-#line 12377 "glslang_tab.cpp"
+#line 12443 "glslang_tab.cpp"
     break;
 
-  case 613: /* block_heap_inner_structure: type_qualifier LEFT_BRACE $@5 struct_declaration_no_inline_block_list RIGHT_BRACE  */
-#line 3987 "glslang.y"
+  case 618: /* block_heap_inner_structure: type_qualifier LEFT_BRACE $@5 struct_declaration_no_inline_block_list RIGHT_BRACE  */
+#line 4023 "glslang.y"
                                                                                                                                      {
         --parseContext.blockNestingLevel;
         parseContext.globalQualifierFixCheck((yyvsp[-4].interm.type).loc, (yyvsp[-4].interm.type).qualifier);
@@ -12391,19 +12457,19 @@ yyreduce:
         (yyval.interm.type).userDef = referenceType;
         (yyval.interm.type).qualifier.layoutDescriptorHeap = true;
     }
-#line 12395 "glslang_tab.cpp"
+#line 12461 "glslang_tab.cpp"
     break;
 
-  case 614: /* struct_declaration_no_inline_block_list: struct_declaration_no_inline_block  */
-#line 4003 "glslang.y"
+  case 619: /* struct_declaration_no_inline_block_list: struct_declaration_no_inline_block  */
+#line 4039 "glslang.y"
                                          {
         (yyval.interm.typeList) = (yyvsp[0].interm.typeList);
     }
-#line 12403 "glslang_tab.cpp"
+#line 12469 "glslang_tab.cpp"
     break;
 
-  case 615: /* struct_declaration_no_inline_block_list: struct_declaration_no_inline_block_list struct_declaration_no_inline_block  */
-#line 4006 "glslang.y"
+  case 620: /* struct_declaration_no_inline_block_list: struct_declaration_no_inline_block_list struct_declaration_no_inline_block  */
+#line 4042 "glslang.y"
                                                                                  {
         (yyval.interm.typeList) = (yyvsp[-1].interm.typeList);
         for (unsigned int i = 0; i < (yyvsp[0].interm.typeList)->size(); ++i) {
@@ -12414,11 +12480,11 @@ yyreduce:
             (yyval.interm.typeList)->push_back((*(yyvsp[0].interm.typeList))[i]);
         }
     }
-#line 12418 "glslang_tab.cpp"
+#line 12484 "glslang_tab.cpp"
     break;
 
-  case 616: /* struct_declaration_no_inline_block: type_specifier struct_declarator_list SEMICOLON  */
-#line 4019 "glslang.y"
+  case 621: /* struct_declaration_no_inline_block: type_specifier struct_declarator_list SEMICOLON  */
+#line 4055 "glslang.y"
                                                       {
         if ((yyvsp[-2].interm.type).arraySizes) {
             parseContext.profileRequires((yyvsp[-2].interm.type).loc, ENoProfile, 120, E_GL_3DL_array_objects, "arrayed type");
@@ -12441,11 +12507,11 @@ yyreduce:
             (*(yyval.interm.typeList))[i].type->shallowCopy(type);
         }
     }
-#line 12445 "glslang_tab.cpp"
+#line 12511 "glslang_tab.cpp"
     break;
 
-  case 617: /* struct_declaration_no_inline_block: type_qualifier type_specifier struct_declarator_list SEMICOLON  */
-#line 4041 "glslang.y"
+  case 622: /* struct_declaration_no_inline_block: type_qualifier type_specifier struct_declarator_list SEMICOLON  */
+#line 4077 "glslang.y"
                                                                      {
         if ((yyvsp[-2].interm.type).arraySizes) {
             parseContext.profileRequires((yyvsp[-2].interm.type).loc, ENoProfile, 120, E_GL_3DL_array_objects, "arrayed type");
@@ -12471,38 +12537,38 @@ yyreduce:
             (*(yyval.interm.typeList))[i].type->shallowCopy(type);
         }
     }
-#line 12475 "glslang_tab.cpp"
+#line 12541 "glslang_tab.cpp"
     break;
 
-  case 618: /* struct_declarator_list: struct_declarator  */
-#line 4069 "glslang.y"
+  case 623: /* struct_declarator_list: struct_declarator  */
+#line 4105 "glslang.y"
                         {
         (yyval.interm.typeList) = new TTypeList;
         (yyval.interm.typeList)->push_back((yyvsp[0].interm.typeLine));
     }
-#line 12484 "glslang_tab.cpp"
+#line 12550 "glslang_tab.cpp"
     break;
 
-  case 619: /* struct_declarator_list: struct_declarator_list COMMA struct_declarator  */
-#line 4073 "glslang.y"
+  case 624: /* struct_declarator_list: struct_declarator_list COMMA struct_declarator  */
+#line 4109 "glslang.y"
                                                      {
         (yyval.interm.typeList)->push_back((yyvsp[0].interm.typeLine));
     }
-#line 12492 "glslang_tab.cpp"
+#line 12558 "glslang_tab.cpp"
     break;
 
-  case 620: /* struct_declarator: IDENTIFIER  */
-#line 4079 "glslang.y"
+  case 625: /* struct_declarator: IDENTIFIER  */
+#line 4115 "glslang.y"
                  {
         (yyval.interm.typeLine).type = new TType(EbtVoid);
         (yyval.interm.typeLine).loc = (yyvsp[0].lex).loc;
         (yyval.interm.typeLine).type->setFieldName(*(yyvsp[0].lex).string);
     }
-#line 12502 "glslang_tab.cpp"
+#line 12568 "glslang_tab.cpp"
     break;
 
-  case 621: /* struct_declarator: IDENTIFIER array_specifier  */
-#line 4084 "glslang.y"
+  case 626: /* struct_declarator: IDENTIFIER array_specifier  */
+#line 4120 "glslang.y"
                                  {
         parseContext.arrayOfArrayVersionCheck((yyvsp[-1].lex).loc, (yyvsp[0].interm).arraySizes);
 
@@ -12511,168 +12577,168 @@ yyreduce:
         (yyval.interm.typeLine).type->setFieldName(*(yyvsp[-1].lex).string);
         (yyval.interm.typeLine).type->transferArraySizes((yyvsp[0].interm).arraySizes);
     }
-#line 12515 "glslang_tab.cpp"
+#line 12581 "glslang_tab.cpp"
     break;
 
-  case 622: /* initializer: assignment_expression  */
-#line 4095 "glslang.y"
+  case 627: /* initializer: assignment_expression  */
+#line 4131 "glslang.y"
                             {
         (yyval.interm.intermTypedNode) = (yyvsp[0].interm.intermTypedNode);
     }
-#line 12523 "glslang_tab.cpp"
+#line 12589 "glslang_tab.cpp"
     break;
 
-  case 623: /* initializer: LEFT_BRACE initializer_list RIGHT_BRACE  */
-#line 4098 "glslang.y"
+  case 628: /* initializer: LEFT_BRACE initializer_list RIGHT_BRACE  */
+#line 4134 "glslang.y"
                                               {
         const char* initFeature = "{ } style initializers";
         parseContext.requireProfile((yyvsp[-2].lex).loc, ~EEsProfile, initFeature);
         parseContext.profileRequires((yyvsp[-2].lex).loc, ~EEsProfile, 420, E_GL_ARB_shading_language_420pack, initFeature);
         (yyval.interm.intermTypedNode) = (yyvsp[-1].interm.intermTypedNode);
     }
-#line 12534 "glslang_tab.cpp"
+#line 12600 "glslang_tab.cpp"
     break;
 
-  case 624: /* initializer: LEFT_BRACE initializer_list COMMA RIGHT_BRACE  */
-#line 4104 "glslang.y"
+  case 629: /* initializer: LEFT_BRACE initializer_list COMMA RIGHT_BRACE  */
+#line 4140 "glslang.y"
                                                     {
         const char* initFeature = "{ } style initializers";
         parseContext.requireProfile((yyvsp[-3].lex).loc, ~EEsProfile, initFeature);
         parseContext.profileRequires((yyvsp[-3].lex).loc, ~EEsProfile, 420, E_GL_ARB_shading_language_420pack, initFeature);
         (yyval.interm.intermTypedNode) = (yyvsp[-2].interm.intermTypedNode);
     }
-#line 12545 "glslang_tab.cpp"
+#line 12611 "glslang_tab.cpp"
     break;
 
-  case 625: /* initializer: LEFT_BRACE RIGHT_BRACE  */
-#line 4110 "glslang.y"
+  case 630: /* initializer: LEFT_BRACE RIGHT_BRACE  */
+#line 4146 "glslang.y"
                              {
         const char* initFeature = "empty { } initializer";
         parseContext.profileRequires((yyvsp[-1].lex).loc, EEsProfile, 0, E_GL_EXT_null_initializer, initFeature);
         parseContext.profileRequires((yyvsp[-1].lex).loc, ~EEsProfile, 0, E_GL_EXT_null_initializer, initFeature);
         (yyval.interm.intermTypedNode) = parseContext.intermediate.makeAggregate((yyvsp[-1].lex).loc);
     }
-#line 12556 "glslang_tab.cpp"
+#line 12622 "glslang_tab.cpp"
     break;
 
-  case 626: /* initializer_list: initializer  */
-#line 4119 "glslang.y"
+  case 631: /* initializer_list: initializer  */
+#line 4155 "glslang.y"
                   {
         (yyval.interm.intermTypedNode) = parseContext.intermediate.growAggregate(0, (yyvsp[0].interm.intermTypedNode), (yyvsp[0].interm.intermTypedNode)->getLoc());
     }
-#line 12564 "glslang_tab.cpp"
+#line 12630 "glslang_tab.cpp"
     break;
 
-  case 627: /* initializer_list: initializer_list COMMA initializer  */
-#line 4122 "glslang.y"
+  case 632: /* initializer_list: initializer_list COMMA initializer  */
+#line 4158 "glslang.y"
                                          {
         (yyval.interm.intermTypedNode) = parseContext.intermediate.growAggregate((yyvsp[-2].interm.intermTypedNode), (yyvsp[0].interm.intermTypedNode));
     }
-#line 12572 "glslang_tab.cpp"
-    break;
-
-  case 628: /* declaration_statement: declaration  */
-#line 4128 "glslang.y"
-                  { (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode); }
-#line 12578 "glslang_tab.cpp"
-    break;
-
-  case 629: /* statement: compound_statement  */
-#line 4132 "glslang.y"
-                          { (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode); }
-#line 12584 "glslang_tab.cpp"
-    break;
-
-  case 630: /* statement: simple_statement  */
-#line 4133 "glslang.y"
-                          { (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode); }
-#line 12590 "glslang_tab.cpp"
-    break;
-
-  case 631: /* simple_statement: declaration_statement  */
-#line 4139 "glslang.y"
-                            { (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode); }
-#line 12596 "glslang_tab.cpp"
-    break;
-
-  case 632: /* simple_statement: expression_statement  */
-#line 4140 "glslang.y"
-                            { (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode); }
-#line 12602 "glslang_tab.cpp"
-    break;
-
-  case 633: /* simple_statement: selection_statement  */
-#line 4141 "glslang.y"
-                            { (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode); }
-#line 12608 "glslang_tab.cpp"
-    break;
-
-  case 634: /* simple_statement: switch_statement  */
-#line 4142 "glslang.y"
-                            { (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode); }
-#line 12614 "glslang_tab.cpp"
-    break;
-
-  case 635: /* simple_statement: case_label  */
-#line 4143 "glslang.y"
-                            { (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode); }
-#line 12620 "glslang_tab.cpp"
-    break;
-
-  case 636: /* simple_statement: iteration_statement  */
-#line 4144 "glslang.y"
-                            { (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode); }
-#line 12626 "glslang_tab.cpp"
-    break;
-
-  case 637: /* simple_statement: jump_statement  */
-#line 4145 "glslang.y"
-                            { (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode); }
-#line 12632 "glslang_tab.cpp"
-    break;
-
-  case 638: /* simple_statement: demote_statement  */
-#line 4146 "glslang.y"
-                            { (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode); }
 #line 12638 "glslang_tab.cpp"
     break;
 
-  case 639: /* demote_statement: DEMOTE SEMICOLON  */
-#line 4150 "glslang.y"
+  case 633: /* declaration_statement: declaration  */
+#line 4164 "glslang.y"
+                  { (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode); }
+#line 12644 "glslang_tab.cpp"
+    break;
+
+  case 634: /* statement: compound_statement  */
+#line 4168 "glslang.y"
+                          { (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode); }
+#line 12650 "glslang_tab.cpp"
+    break;
+
+  case 635: /* statement: simple_statement  */
+#line 4169 "glslang.y"
+                          { (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode); }
+#line 12656 "glslang_tab.cpp"
+    break;
+
+  case 636: /* simple_statement: declaration_statement  */
+#line 4175 "glslang.y"
+                            { (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode); }
+#line 12662 "glslang_tab.cpp"
+    break;
+
+  case 637: /* simple_statement: expression_statement  */
+#line 4176 "glslang.y"
+                            { (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode); }
+#line 12668 "glslang_tab.cpp"
+    break;
+
+  case 638: /* simple_statement: selection_statement  */
+#line 4177 "glslang.y"
+                            { (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode); }
+#line 12674 "glslang_tab.cpp"
+    break;
+
+  case 639: /* simple_statement: switch_statement  */
+#line 4178 "glslang.y"
+                            { (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode); }
+#line 12680 "glslang_tab.cpp"
+    break;
+
+  case 640: /* simple_statement: case_label  */
+#line 4179 "glslang.y"
+                            { (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode); }
+#line 12686 "glslang_tab.cpp"
+    break;
+
+  case 641: /* simple_statement: iteration_statement  */
+#line 4180 "glslang.y"
+                            { (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode); }
+#line 12692 "glslang_tab.cpp"
+    break;
+
+  case 642: /* simple_statement: jump_statement  */
+#line 4181 "glslang.y"
+                            { (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode); }
+#line 12698 "glslang_tab.cpp"
+    break;
+
+  case 643: /* simple_statement: demote_statement  */
+#line 4182 "glslang.y"
+                            { (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode); }
+#line 12704 "glslang_tab.cpp"
+    break;
+
+  case 644: /* demote_statement: DEMOTE SEMICOLON  */
+#line 4186 "glslang.y"
                        {
         parseContext.requireStage((yyvsp[-1].lex).loc, EShLangFragment, "demote");
         parseContext.requireExtensions((yyvsp[-1].lex).loc, 1, &E_GL_EXT_demote_to_helper_invocation, "demote");
         (yyval.interm.intermNode) = parseContext.intermediate.addBranch(EOpDemote, (yyvsp[-1].lex).loc);
     }
-#line 12648 "glslang_tab.cpp"
+#line 12714 "glslang_tab.cpp"
     break;
 
-  case 640: /* compound_statement: LEFT_BRACE RIGHT_BRACE  */
-#line 4158 "glslang.y"
+  case 645: /* compound_statement: LEFT_BRACE RIGHT_BRACE  */
+#line 4194 "glslang.y"
                              { (yyval.interm.intermNode) = 0; }
-#line 12654 "glslang_tab.cpp"
+#line 12720 "glslang_tab.cpp"
     break;
 
-  case 641: /* $@6: %empty  */
-#line 4159 "glslang.y"
+  case 646: /* $@6: %empty  */
+#line 4195 "glslang.y"
                  {
         parseContext.symbolTable.push();
         ++parseContext.statementNestingLevel;
     }
-#line 12663 "glslang_tab.cpp"
+#line 12729 "glslang_tab.cpp"
     break;
 
-  case 642: /* $@7: %empty  */
-#line 4163 "glslang.y"
+  case 647: /* $@7: %empty  */
+#line 4199 "glslang.y"
                      {
         parseContext.symbolTable.pop(&parseContext.defaultPrecision[0]);
         --parseContext.statementNestingLevel;
     }
-#line 12672 "glslang_tab.cpp"
+#line 12738 "glslang_tab.cpp"
     break;
 
-  case 643: /* compound_statement: LEFT_BRACE $@6 statement_list $@7 RIGHT_BRACE  */
-#line 4167 "glslang.y"
+  case 648: /* compound_statement: LEFT_BRACE $@6 statement_list $@7 RIGHT_BRACE  */
+#line 4203 "glslang.y"
                   {
         if ((yyvsp[-2].interm.intermNode) && (yyvsp[-2].interm.intermNode)->getAsAggregate()) {
             (yyvsp[-2].interm.intermNode)->getAsAggregate()->setOperator(parseContext.intermediate.getDebugInfo() ? EOpScope : EOpSequence);
@@ -12680,69 +12746,69 @@ yyreduce:
         }
         (yyval.interm.intermNode) = (yyvsp[-2].interm.intermNode);
     }
-#line 12684 "glslang_tab.cpp"
+#line 12750 "glslang_tab.cpp"
     break;
 
-  case 644: /* statement_no_new_scope: compound_statement_no_new_scope  */
-#line 4177 "glslang.y"
+  case 649: /* statement_no_new_scope: compound_statement_no_new_scope  */
+#line 4213 "glslang.y"
                                       { (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode); }
-#line 12690 "glslang_tab.cpp"
+#line 12756 "glslang_tab.cpp"
     break;
 
-  case 645: /* statement_no_new_scope: simple_statement  */
-#line 4178 "glslang.y"
+  case 650: /* statement_no_new_scope: simple_statement  */
+#line 4214 "glslang.y"
                                       { (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode); }
-#line 12696 "glslang_tab.cpp"
+#line 12762 "glslang_tab.cpp"
     break;
 
-  case 646: /* $@8: %empty  */
-#line 4182 "glslang.y"
+  case 651: /* $@8: %empty  */
+#line 4218 "glslang.y"
       {
         ++parseContext.controlFlowNestingLevel;
     }
-#line 12704 "glslang_tab.cpp"
+#line 12770 "glslang_tab.cpp"
     break;
 
-  case 647: /* statement_scoped: $@8 compound_statement  */
-#line 4185 "glslang.y"
+  case 652: /* statement_scoped: $@8 compound_statement  */
+#line 4221 "glslang.y"
                           {
         --parseContext.controlFlowNestingLevel;
         (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode);
     }
-#line 12713 "glslang_tab.cpp"
+#line 12779 "glslang_tab.cpp"
     break;
 
-  case 648: /* $@9: %empty  */
-#line 4189 "glslang.y"
+  case 653: /* $@9: %empty  */
+#line 4225 "glslang.y"
       {
         parseContext.symbolTable.push();
         ++parseContext.statementNestingLevel;
         ++parseContext.controlFlowNestingLevel;
     }
-#line 12723 "glslang_tab.cpp"
+#line 12789 "glslang_tab.cpp"
     break;
 
-  case 649: /* statement_scoped: $@9 simple_statement  */
-#line 4194 "glslang.y"
+  case 654: /* statement_scoped: $@9 simple_statement  */
+#line 4230 "glslang.y"
                        {
         parseContext.symbolTable.pop(&parseContext.defaultPrecision[0]);
         --parseContext.statementNestingLevel;
         --parseContext.controlFlowNestingLevel;
         (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode);
     }
-#line 12734 "glslang_tab.cpp"
+#line 12800 "glslang_tab.cpp"
     break;
 
-  case 650: /* compound_statement_no_new_scope: LEFT_BRACE RIGHT_BRACE  */
-#line 4203 "glslang.y"
+  case 655: /* compound_statement_no_new_scope: LEFT_BRACE RIGHT_BRACE  */
+#line 4239 "glslang.y"
                              {
         (yyval.interm.intermNode) = 0;
     }
-#line 12742 "glslang_tab.cpp"
+#line 12808 "glslang_tab.cpp"
     break;
 
-  case 651: /* compound_statement_no_new_scope: LEFT_BRACE statement_list RIGHT_BRACE  */
-#line 4206 "glslang.y"
+  case 656: /* compound_statement_no_new_scope: LEFT_BRACE statement_list RIGHT_BRACE  */
+#line 4242 "glslang.y"
                                             {
         if ((yyvsp[-1].interm.intermNode) && (yyvsp[-1].interm.intermNode)->getAsAggregate()) {
             (yyvsp[-1].interm.intermNode)->getAsAggregate()->setOperator(EOpSequence);
@@ -12750,11 +12816,11 @@ yyreduce:
         }
         (yyval.interm.intermNode) = (yyvsp[-1].interm.intermNode);
     }
-#line 12754 "glslang_tab.cpp"
+#line 12820 "glslang_tab.cpp"
     break;
 
-  case 652: /* statement_list: statement  */
-#line 4216 "glslang.y"
+  case 657: /* statement_list: statement  */
+#line 4252 "glslang.y"
                 {
         (yyval.interm.intermNode) = parseContext.intermediate.makeAggregate((yyvsp[0].interm.intermNode));
         if ((yyvsp[0].interm.intermNode) && (yyvsp[0].interm.intermNode)->getAsBranchNode() && ((yyvsp[0].interm.intermNode)->getAsBranchNode()->getFlowOp() == EOpCase ||
@@ -12763,11 +12829,11 @@ yyreduce:
             (yyval.interm.intermNode) = 0;  // start a fresh subsequence for what's after this case
         }
     }
-#line 12767 "glslang_tab.cpp"
+#line 12833 "glslang_tab.cpp"
     break;
 
-  case 653: /* statement_list: statement_list statement  */
-#line 4224 "glslang.y"
+  case 658: /* statement_list: statement_list statement  */
+#line 4260 "glslang.y"
                                {
         if ((yyvsp[0].interm.intermNode) && (yyvsp[0].interm.intermNode)->getAsBranchNode() && ((yyvsp[0].interm.intermNode)->getAsBranchNode()->getFlowOp() == EOpCase ||
                                             (yyvsp[0].interm.intermNode)->getAsBranchNode()->getFlowOp() == EOpDefault)) {
@@ -12776,106 +12842,106 @@ yyreduce:
         } else
             (yyval.interm.intermNode) = parseContext.intermediate.growAggregate((yyvsp[-1].interm.intermNode), (yyvsp[0].interm.intermNode));
     }
-#line 12780 "glslang_tab.cpp"
+#line 12846 "glslang_tab.cpp"
     break;
 
-  case 654: /* expression_statement: SEMICOLON  */
-#line 4235 "glslang.y"
+  case 659: /* expression_statement: SEMICOLON  */
+#line 4271 "glslang.y"
                  { (yyval.interm.intermNode) = 0; }
-#line 12786 "glslang_tab.cpp"
+#line 12852 "glslang_tab.cpp"
     break;
 
-  case 655: /* expression_statement: expression SEMICOLON  */
-#line 4236 "glslang.y"
+  case 660: /* expression_statement: expression SEMICOLON  */
+#line 4272 "glslang.y"
                             { (yyval.interm.intermNode) = static_cast<TIntermNode*>((yyvsp[-1].interm.intermTypedNode)); }
-#line 12792 "glslang_tab.cpp"
+#line 12858 "glslang_tab.cpp"
     break;
 
-  case 656: /* selection_statement: selection_statement_nonattributed  */
-#line 4240 "glslang.y"
+  case 661: /* selection_statement: selection_statement_nonattributed  */
+#line 4276 "glslang.y"
                                         {
         (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode);
     }
-#line 12800 "glslang_tab.cpp"
+#line 12866 "glslang_tab.cpp"
     break;
 
-  case 657: /* selection_statement: attribute selection_statement_nonattributed  */
-#line 4243 "glslang.y"
+  case 662: /* selection_statement: attribute selection_statement_nonattributed  */
+#line 4279 "glslang.y"
                                                   {
         parseContext.requireExtensions((yyvsp[0].interm.intermNode)->getLoc(), 1, &E_GL_EXT_control_flow_attributes, "attribute");
         parseContext.handleSelectionAttributes(*(yyvsp[-1].interm.attributes), (yyvsp[0].interm.intermNode));
         (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode);
     }
-#line 12810 "glslang_tab.cpp"
+#line 12876 "glslang_tab.cpp"
     break;
 
-  case 658: /* selection_statement_nonattributed: IF LEFT_PAREN expression RIGHT_PAREN selection_rest_statement  */
-#line 4250 "glslang.y"
+  case 663: /* selection_statement_nonattributed: IF LEFT_PAREN expression RIGHT_PAREN selection_rest_statement  */
+#line 4286 "glslang.y"
                                                                     {
         parseContext.boolCheck((yyvsp[-4].lex).loc, (yyvsp[-2].interm.intermTypedNode));
         (yyval.interm.intermNode) = parseContext.intermediate.addSelection((yyvsp[-2].interm.intermTypedNode), (yyvsp[0].interm.nodePair), (yyvsp[-4].lex).loc);
     }
-#line 12819 "glslang_tab.cpp"
+#line 12885 "glslang_tab.cpp"
     break;
 
-  case 659: /* selection_rest_statement: statement_scoped ELSE statement_scoped  */
-#line 4257 "glslang.y"
+  case 664: /* selection_rest_statement: statement_scoped ELSE statement_scoped  */
+#line 4293 "glslang.y"
                                              {
         (yyval.interm.nodePair).node1 = (yyvsp[-2].interm.intermNode);
         (yyval.interm.nodePair).node2 = (yyvsp[0].interm.intermNode);
     }
-#line 12828 "glslang_tab.cpp"
+#line 12894 "glslang_tab.cpp"
     break;
 
-  case 660: /* selection_rest_statement: statement_scoped  */
-#line 4261 "glslang.y"
+  case 665: /* selection_rest_statement: statement_scoped  */
+#line 4297 "glslang.y"
                        {
         (yyval.interm.nodePair).node1 = (yyvsp[0].interm.intermNode);
         (yyval.interm.nodePair).node2 = 0;
     }
-#line 12837 "glslang_tab.cpp"
+#line 12903 "glslang_tab.cpp"
     break;
 
-  case 661: /* condition: expression  */
-#line 4269 "glslang.y"
+  case 666: /* condition: expression  */
+#line 4305 "glslang.y"
                  {
         (yyval.interm.intermNode) = (yyvsp[0].interm.intermTypedNode);
         parseContext.boolCheck((yyvsp[0].interm.intermTypedNode)->getLoc(), (yyvsp[0].interm.intermTypedNode));
     }
-#line 12846 "glslang_tab.cpp"
+#line 12912 "glslang_tab.cpp"
     break;
 
-  case 662: /* condition: fully_specified_type IDENTIFIER EQUAL initializer  */
-#line 4273 "glslang.y"
+  case 667: /* condition: fully_specified_type IDENTIFIER EQUAL initializer  */
+#line 4309 "glslang.y"
                                                         {
         parseContext.boolCheck((yyvsp[-2].lex).loc, (yyvsp[-3].interm.type));
 
         TType type((yyvsp[-3].interm.type));
         (yyval.interm.intermNode) = parseContext.declareVariable((yyvsp[-2].lex).loc, *(yyvsp[-2].lex).string, (yyvsp[-3].interm.type), 0, (yyvsp[0].interm.intermTypedNode));
     }
-#line 12857 "glslang_tab.cpp"
+#line 12923 "glslang_tab.cpp"
     break;
 
-  case 663: /* switch_statement: switch_statement_nonattributed  */
-#line 4282 "glslang.y"
+  case 668: /* switch_statement: switch_statement_nonattributed  */
+#line 4318 "glslang.y"
                                      {
         (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode);
     }
-#line 12865 "glslang_tab.cpp"
+#line 12931 "glslang_tab.cpp"
     break;
 
-  case 664: /* switch_statement: attribute switch_statement_nonattributed  */
-#line 4285 "glslang.y"
+  case 669: /* switch_statement: attribute switch_statement_nonattributed  */
+#line 4321 "glslang.y"
                                                {
         parseContext.requireExtensions((yyvsp[0].interm.intermNode)->getLoc(), 1, &E_GL_EXT_control_flow_attributes, "attribute");
         parseContext.handleSwitchAttributes(*(yyvsp[-1].interm.attributes), (yyvsp[0].interm.intermNode));
         (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode);
     }
-#line 12875 "glslang_tab.cpp"
+#line 12941 "glslang_tab.cpp"
     break;
 
-  case 665: /* $@10: %empty  */
-#line 4292 "glslang.y"
+  case 670: /* $@10: %empty  */
+#line 4328 "glslang.y"
                                                {
         // start new switch sequence on the switch stack
         ++parseContext.controlFlowNestingLevel;
@@ -12884,11 +12950,11 @@ yyreduce:
         parseContext.switchLevel.push_back(parseContext.statementNestingLevel);
         parseContext.symbolTable.push();
     }
-#line 12888 "glslang_tab.cpp"
+#line 12954 "glslang_tab.cpp"
     break;
 
-  case 666: /* switch_statement_nonattributed: SWITCH LEFT_PAREN expression RIGHT_PAREN $@10 LEFT_BRACE switch_statement_list RIGHT_BRACE  */
-#line 4300 "glslang.y"
+  case 671: /* switch_statement_nonattributed: SWITCH LEFT_PAREN expression RIGHT_PAREN $@10 LEFT_BRACE switch_statement_list RIGHT_BRACE  */
+#line 4336 "glslang.y"
                                                  {
         (yyval.interm.intermNode) = parseContext.addSwitch((yyvsp[-7].lex).loc, (yyvsp[-5].interm.intermTypedNode), (yyvsp[-1].interm.intermNode) ? (yyvsp[-1].interm.intermNode)->getAsAggregate() : 0);
         delete parseContext.switchSequenceStack.back();
@@ -12898,27 +12964,27 @@ yyreduce:
         --parseContext.statementNestingLevel;
         --parseContext.controlFlowNestingLevel;
     }
-#line 12902 "glslang_tab.cpp"
+#line 12968 "glslang_tab.cpp"
     break;
 
-  case 667: /* switch_statement_list: %empty  */
-#line 4312 "glslang.y"
+  case 672: /* switch_statement_list: %empty  */
+#line 4348 "glslang.y"
                     {
         (yyval.interm.intermNode) = 0;
     }
-#line 12910 "glslang_tab.cpp"
+#line 12976 "glslang_tab.cpp"
     break;
 
-  case 668: /* switch_statement_list: statement_list  */
-#line 4315 "glslang.y"
+  case 673: /* switch_statement_list: statement_list  */
+#line 4351 "glslang.y"
                      {
         (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode);
     }
-#line 12918 "glslang_tab.cpp"
+#line 12984 "glslang_tab.cpp"
     break;
 
-  case 669: /* case_label: CASE expression COLON  */
-#line 4321 "glslang.y"
+  case 674: /* case_label: CASE expression COLON  */
+#line 4357 "glslang.y"
                             {
         (yyval.interm.intermNode) = 0;
         if (parseContext.switchLevel.size() == 0)
@@ -12931,11 +12997,11 @@ yyreduce:
             (yyval.interm.intermNode) = parseContext.intermediate.addBranch(EOpCase, (yyvsp[-1].interm.intermTypedNode), (yyvsp[-2].lex).loc);
         }
     }
-#line 12935 "glslang_tab.cpp"
+#line 13001 "glslang_tab.cpp"
     break;
 
-  case 670: /* case_label: DEFAULT COLON  */
-#line 4333 "glslang.y"
+  case 675: /* case_label: DEFAULT COLON  */
+#line 4369 "glslang.y"
                     {
         (yyval.interm.intermNode) = 0;
         if (parseContext.switchLevel.size() == 0)
@@ -12945,30 +13011,30 @@ yyreduce:
         else
             (yyval.interm.intermNode) = parseContext.intermediate.addBranch(EOpDefault, (yyvsp[-1].lex).loc);
     }
-#line 12949 "glslang_tab.cpp"
+#line 13015 "glslang_tab.cpp"
     break;
 
-  case 671: /* iteration_statement: iteration_statement_nonattributed  */
-#line 4345 "glslang.y"
+  case 676: /* iteration_statement: iteration_statement_nonattributed  */
+#line 4381 "glslang.y"
                                         {
         (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode);
     }
-#line 12957 "glslang_tab.cpp"
+#line 13023 "glslang_tab.cpp"
     break;
 
-  case 672: /* iteration_statement: attribute iteration_statement_nonattributed  */
-#line 4348 "glslang.y"
+  case 677: /* iteration_statement: attribute iteration_statement_nonattributed  */
+#line 4384 "glslang.y"
                                                   {
         const char * extensions[3] = { E_GL_EXT_control_flow_attributes, E_GL_EXT_control_flow_attributes2, E_GL_QCOM_multiple_wait_queues };
         parseContext.requireExtensions((yyvsp[0].interm.intermNode)->getLoc(), 3, extensions, "attribute");
         parseContext.handleLoopAttributes(*(yyvsp[-1].interm.attributes), (yyvsp[0].interm.intermNode));
         (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode);
     }
-#line 12968 "glslang_tab.cpp"
+#line 13034 "glslang_tab.cpp"
     break;
 
-  case 673: /* $@11: %empty  */
-#line 4356 "glslang.y"
+  case 678: /* $@11: %empty  */
+#line 4392 "glslang.y"
                        {
         if (! parseContext.limits.whileLoops)
             parseContext.error((yyvsp[-1].lex).loc, "while loops not available", "limitation", "");
@@ -12977,11 +13043,11 @@ yyreduce:
         ++parseContext.statementNestingLevel;
         ++parseContext.controlFlowNestingLevel;
     }
-#line 12981 "glslang_tab.cpp"
+#line 13047 "glslang_tab.cpp"
     break;
 
-  case 674: /* iteration_statement_nonattributed: WHILE LEFT_PAREN $@11 condition RIGHT_PAREN statement_no_new_scope  */
-#line 4364 "glslang.y"
+  case 679: /* iteration_statement_nonattributed: WHILE LEFT_PAREN $@11 condition RIGHT_PAREN statement_no_new_scope  */
+#line 4400 "glslang.y"
                                                    {
         parseContext.symbolTable.pop(&parseContext.defaultPrecision[0]);
         (yyval.interm.intermNode) = parseContext.intermediate.addLoop((yyvsp[0].interm.intermNode), (yyvsp[-2].interm.intermNode), 0, true, (yyvsp[-5].lex).loc);
@@ -12993,22 +13059,22 @@ yyreduce:
         --parseContext.statementNestingLevel;
         --parseContext.controlFlowNestingLevel;
     }
-#line 12997 "glslang_tab.cpp"
+#line 13063 "glslang_tab.cpp"
     break;
 
-  case 675: /* $@12: %empty  */
-#line 4375 "glslang.y"
+  case 680: /* $@12: %empty  */
+#line 4411 "glslang.y"
          {
         parseContext.symbolTable.push();
         ++parseContext.loopNestingLevel;
         ++parseContext.statementNestingLevel;
         ++parseContext.controlFlowNestingLevel;
     }
-#line 13008 "glslang_tab.cpp"
+#line 13074 "glslang_tab.cpp"
     break;
 
-  case 676: /* iteration_statement_nonattributed: DO $@12 statement WHILE LEFT_PAREN expression RIGHT_PAREN SEMICOLON  */
-#line 4381 "glslang.y"
+  case 681: /* iteration_statement_nonattributed: DO $@12 statement WHILE LEFT_PAREN expression RIGHT_PAREN SEMICOLON  */
+#line 4417 "glslang.y"
                                                                   {
         if (! parseContext.limits.whileLoops)
             parseContext.error((yyvsp[-7].lex).loc, "do-while loops not available", "limitation", "");
@@ -13025,22 +13091,22 @@ yyreduce:
         --parseContext.statementNestingLevel;
         --parseContext.controlFlowNestingLevel;
     }
-#line 13029 "glslang_tab.cpp"
+#line 13095 "glslang_tab.cpp"
     break;
 
-  case 677: /* $@13: %empty  */
-#line 4397 "glslang.y"
+  case 682: /* $@13: %empty  */
+#line 4433 "glslang.y"
                      {
         parseContext.symbolTable.push();
         ++parseContext.loopNestingLevel;
         ++parseContext.statementNestingLevel;
         ++parseContext.controlFlowNestingLevel;
     }
-#line 13040 "glslang_tab.cpp"
+#line 13106 "glslang_tab.cpp"
     break;
 
-  case 678: /* iteration_statement_nonattributed: FOR LEFT_PAREN $@13 for_init_statement for_rest_statement RIGHT_PAREN statement_no_new_scope  */
-#line 4403 "glslang.y"
+  case 683: /* iteration_statement_nonattributed: FOR LEFT_PAREN $@13 for_init_statement for_rest_statement RIGHT_PAREN statement_no_new_scope  */
+#line 4439 "glslang.y"
                                                                                {
         parseContext.symbolTable.pop(&parseContext.defaultPrecision[0]);
         (yyval.interm.intermNode) = parseContext.intermediate.makeAggregate((yyvsp[-3].interm.intermNode), (yyvsp[-5].lex).loc);
@@ -13053,81 +13119,81 @@ yyreduce:
         --parseContext.statementNestingLevel;
         --parseContext.controlFlowNestingLevel;
     }
-#line 13057 "glslang_tab.cpp"
+#line 13123 "glslang_tab.cpp"
     break;
 
-  case 679: /* for_init_statement: expression_statement  */
-#line 4418 "glslang.y"
+  case 684: /* for_init_statement: expression_statement  */
+#line 4454 "glslang.y"
                            {
         (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode);
     }
-#line 13065 "glslang_tab.cpp"
+#line 13131 "glslang_tab.cpp"
     break;
 
-  case 680: /* for_init_statement: declaration_statement  */
-#line 4421 "glslang.y"
+  case 685: /* for_init_statement: declaration_statement  */
+#line 4457 "glslang.y"
                             {
         (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode);
     }
-#line 13073 "glslang_tab.cpp"
+#line 13139 "glslang_tab.cpp"
     break;
 
-  case 681: /* conditionopt: condition  */
-#line 4427 "glslang.y"
+  case 686: /* conditionopt: condition  */
+#line 4463 "glslang.y"
                 {
         (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode);
     }
-#line 13081 "glslang_tab.cpp"
+#line 13147 "glslang_tab.cpp"
     break;
 
-  case 682: /* conditionopt: %empty  */
-#line 4430 "glslang.y"
+  case 687: /* conditionopt: %empty  */
+#line 4466 "glslang.y"
                         {
         (yyval.interm.intermNode) = 0;
     }
-#line 13089 "glslang_tab.cpp"
+#line 13155 "glslang_tab.cpp"
     break;
 
-  case 683: /* for_rest_statement: conditionopt SEMICOLON  */
-#line 4436 "glslang.y"
+  case 688: /* for_rest_statement: conditionopt SEMICOLON  */
+#line 4472 "glslang.y"
                              {
         (yyval.interm.nodePair).node1 = (yyvsp[-1].interm.intermNode);
         (yyval.interm.nodePair).node2 = 0;
     }
-#line 13098 "glslang_tab.cpp"
+#line 13164 "glslang_tab.cpp"
     break;
 
-  case 684: /* for_rest_statement: conditionopt SEMICOLON expression  */
-#line 4440 "glslang.y"
+  case 689: /* for_rest_statement: conditionopt SEMICOLON expression  */
+#line 4476 "glslang.y"
                                          {
         (yyval.interm.nodePair).node1 = (yyvsp[-2].interm.intermNode);
         (yyval.interm.nodePair).node2 = (yyvsp[0].interm.intermTypedNode);
     }
-#line 13107 "glslang_tab.cpp"
+#line 13173 "glslang_tab.cpp"
     break;
 
-  case 685: /* jump_statement: CONTINUE SEMICOLON  */
-#line 4447 "glslang.y"
+  case 690: /* jump_statement: CONTINUE SEMICOLON  */
+#line 4483 "glslang.y"
                          {
         if (parseContext.loopNestingLevel <= 0)
             parseContext.error((yyvsp[-1].lex).loc, "continue statement only allowed in loops", "", "");
         (yyval.interm.intermNode) = parseContext.intermediate.addBranch(EOpContinue, (yyvsp[-1].lex).loc);
     }
-#line 13117 "glslang_tab.cpp"
+#line 13183 "glslang_tab.cpp"
     break;
 
-  case 686: /* jump_statement: BREAK SEMICOLON  */
-#line 4452 "glslang.y"
+  case 691: /* jump_statement: BREAK SEMICOLON  */
+#line 4488 "glslang.y"
                       {
         if (parseContext.loopNestingLevel + parseContext.switchSequenceStack.size() <= 0)
             parseContext.error((yyvsp[-1].lex).loc, "break statement only allowed in switch and loops", "", "");
         (yyval.interm.intermNode) = parseContext.intermediate.addBranch(EOpBreak, (yyvsp[-1].lex).loc);
     }
-#line 13127 "glslang_tab.cpp"
+#line 13193 "glslang_tab.cpp"
     break;
 
-  case 687: /* jump_statement: RETURN SEMICOLON  */
-#line 4457 "glslang.y"
+  case 692: /* jump_statement: RETURN SEMICOLON  */
+#line 4493 "glslang.y"
                        {
         (yyval.interm.intermNode) = parseContext.intermediate.addBranch(EOpReturn, (yyvsp[-1].lex).loc);
         if (parseContext.currentFunctionType->getBasicType() != EbtVoid)
@@ -13135,101 +13201,101 @@ yyreduce:
         if (parseContext.inMain)
             parseContext.postEntryPointReturn = true;
     }
-#line 13139 "glslang_tab.cpp"
+#line 13205 "glslang_tab.cpp"
     break;
 
-  case 688: /* jump_statement: RETURN expression SEMICOLON  */
-#line 4464 "glslang.y"
+  case 693: /* jump_statement: RETURN expression SEMICOLON  */
+#line 4500 "glslang.y"
                                   {
         (yyval.interm.intermNode) = parseContext.handleReturnValue((yyvsp[-2].lex).loc, (yyvsp[-1].interm.intermTypedNode));
     }
-#line 13147 "glslang_tab.cpp"
+#line 13213 "glslang_tab.cpp"
     break;
 
-  case 689: /* jump_statement: DISCARD SEMICOLON  */
-#line 4467 "glslang.y"
+  case 694: /* jump_statement: DISCARD SEMICOLON  */
+#line 4503 "glslang.y"
                         {
         parseContext.requireStage((yyvsp[-1].lex).loc, EShLangFragment, "discard");
         (yyval.interm.intermNode) = parseContext.intermediate.addBranch(EOpKill, (yyvsp[-1].lex).loc);
     }
-#line 13156 "glslang_tab.cpp"
+#line 13222 "glslang_tab.cpp"
     break;
 
-  case 690: /* jump_statement: TERMINATE_INVOCATION SEMICOLON  */
-#line 4471 "glslang.y"
+  case 695: /* jump_statement: TERMINATE_INVOCATION SEMICOLON  */
+#line 4507 "glslang.y"
                                      {
         parseContext.requireStage((yyvsp[-1].lex).loc, EShLangFragment, "terminateInvocation");
         (yyval.interm.intermNode) = parseContext.intermediate.addBranch(EOpTerminateInvocation, (yyvsp[-1].lex).loc);
     }
-#line 13165 "glslang_tab.cpp"
+#line 13231 "glslang_tab.cpp"
     break;
 
-  case 691: /* jump_statement: TERMINATE_RAY SEMICOLON  */
-#line 4475 "glslang.y"
+  case 696: /* jump_statement: TERMINATE_RAY SEMICOLON  */
+#line 4511 "glslang.y"
                               {
         parseContext.requireStage((yyvsp[-1].lex).loc, EShLangAnyHit, "terminateRayEXT");
         (yyval.interm.intermNode) = parseContext.intermediate.addBranch(EOpTerminateRayKHR, (yyvsp[-1].lex).loc);
     }
-#line 13174 "glslang_tab.cpp"
+#line 13240 "glslang_tab.cpp"
     break;
 
-  case 692: /* jump_statement: IGNORE_INTERSECTION SEMICOLON  */
-#line 4479 "glslang.y"
+  case 697: /* jump_statement: IGNORE_INTERSECTION SEMICOLON  */
+#line 4515 "glslang.y"
                                     {
         parseContext.requireStage((yyvsp[-1].lex).loc, EShLangAnyHit, "ignoreIntersectionEXT");
         (yyval.interm.intermNode) = parseContext.intermediate.addBranch(EOpIgnoreIntersectionKHR, (yyvsp[-1].lex).loc);
     }
-#line 13183 "glslang_tab.cpp"
+#line 13249 "glslang_tab.cpp"
     break;
 
-  case 693: /* translation_unit: external_declaration  */
-#line 4488 "glslang.y"
+  case 698: /* translation_unit: external_declaration  */
+#line 4524 "glslang.y"
                            {
         (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode);
         parseContext.intermediate.setTreeRoot((yyval.interm.intermNode));
     }
-#line 13192 "glslang_tab.cpp"
+#line 13258 "glslang_tab.cpp"
     break;
 
-  case 694: /* translation_unit: translation_unit external_declaration  */
-#line 4492 "glslang.y"
+  case 699: /* translation_unit: translation_unit external_declaration  */
+#line 4528 "glslang.y"
                                             {
         if ((yyvsp[0].interm.intermNode) != nullptr) {
             (yyval.interm.intermNode) = parseContext.intermediate.growAggregate((yyvsp[-1].interm.intermNode), (yyvsp[0].interm.intermNode));
             parseContext.intermediate.setTreeRoot((yyval.interm.intermNode));
         }
     }
-#line 13203 "glslang_tab.cpp"
+#line 13269 "glslang_tab.cpp"
     break;
 
-  case 695: /* external_declaration: function_definition  */
-#line 4501 "glslang.y"
+  case 700: /* external_declaration: function_definition  */
+#line 4537 "glslang.y"
                           {
         (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode);
     }
-#line 13211 "glslang_tab.cpp"
+#line 13277 "glslang_tab.cpp"
     break;
 
-  case 696: /* external_declaration: declaration  */
-#line 4504 "glslang.y"
+  case 701: /* external_declaration: declaration  */
+#line 4540 "glslang.y"
                   {
         (yyval.interm.intermNode) = (yyvsp[0].interm.intermNode);
     }
-#line 13219 "glslang_tab.cpp"
+#line 13285 "glslang_tab.cpp"
     break;
 
-  case 697: /* external_declaration: SEMICOLON  */
-#line 4507 "glslang.y"
+  case 702: /* external_declaration: SEMICOLON  */
+#line 4543 "glslang.y"
                 {
         parseContext.requireProfile((yyvsp[0].lex).loc, ~EEsProfile, "extraneous semicolon");
         parseContext.profileRequires((yyvsp[0].lex).loc, ~EEsProfile, 460, nullptr, "extraneous semicolon");
         (yyval.interm.intermNode) = nullptr;
     }
-#line 13229 "glslang_tab.cpp"
+#line 13295 "glslang_tab.cpp"
     break;
 
-  case 698: /* $@14: %empty  */
-#line 4515 "glslang.y"
+  case 703: /* $@14: %empty  */
+#line 4551 "glslang.y"
                          {
         (yyvsp[0].interm).function = parseContext.handleFunctionDeclarator((yyvsp[0].interm).loc, *(yyvsp[0].interm).function, false /* not prototype */);
         (yyvsp[0].interm).intermNode = parseContext.handleFunctionDefinition((yyvsp[0].interm).loc, *(yyvsp[0].interm).function);
@@ -13242,11 +13308,11 @@ yyreduce:
             ++parseContext.statementNestingLevel;
         }
     }
-#line 13246 "glslang_tab.cpp"
+#line 13312 "glslang_tab.cpp"
     break;
 
-  case 699: /* function_definition: function_prototype $@14 compound_statement_no_new_scope  */
-#line 4527 "glslang.y"
+  case 704: /* function_definition: function_prototype $@14 compound_statement_no_new_scope  */
+#line 4563 "glslang.y"
                                     {
         //   May be best done as post process phase on intermediate code
         if (parseContext.currentFunctionType->getBasicType() != EbtVoid && ! parseContext.functionReturnsValue)
@@ -13275,244 +13341,244 @@ yyreduce:
             --parseContext.statementNestingLevel;
         }
     }
-#line 13279 "glslang_tab.cpp"
+#line 13345 "glslang_tab.cpp"
     break;
 
-  case 700: /* attribute: LEFT_BRACKET LEFT_BRACKET attribute_list RIGHT_BRACKET RIGHT_BRACKET  */
-#line 4558 "glslang.y"
+  case 705: /* attribute: LEFT_BRACKET LEFT_BRACKET attribute_list RIGHT_BRACKET RIGHT_BRACKET  */
+#line 4594 "glslang.y"
                                                                            {
         (yyval.interm.attributes) = (yyvsp[-2].interm.attributes);
     }
-#line 13287 "glslang_tab.cpp"
+#line 13353 "glslang_tab.cpp"
     break;
 
-  case 701: /* attribute_list: single_attribute  */
-#line 4563 "glslang.y"
+  case 706: /* attribute_list: single_attribute  */
+#line 4599 "glslang.y"
                        {
         (yyval.interm.attributes) = (yyvsp[0].interm.attributes);
     }
-#line 13295 "glslang_tab.cpp"
+#line 13361 "glslang_tab.cpp"
     break;
 
-  case 702: /* attribute_list: attribute_list COMMA single_attribute  */
-#line 4566 "glslang.y"
+  case 707: /* attribute_list: attribute_list COMMA single_attribute  */
+#line 4602 "glslang.y"
                                             {
         (yyval.interm.attributes) = parseContext.mergeAttributes((yyvsp[-2].interm.attributes), (yyvsp[0].interm.attributes));
     }
-#line 13303 "glslang_tab.cpp"
+#line 13369 "glslang_tab.cpp"
     break;
 
-  case 703: /* single_attribute: IDENTIFIER  */
-#line 4571 "glslang.y"
+  case 708: /* single_attribute: IDENTIFIER  */
+#line 4607 "glslang.y"
                  {
         (yyval.interm.attributes) = parseContext.makeAttributes(*(yyvsp[0].lex).string);
     }
-#line 13311 "glslang_tab.cpp"
+#line 13377 "glslang_tab.cpp"
     break;
 
-  case 704: /* single_attribute: IDENTIFIER LEFT_PAREN constant_expression RIGHT_PAREN  */
-#line 4574 "glslang.y"
+  case 709: /* single_attribute: IDENTIFIER LEFT_PAREN constant_expression RIGHT_PAREN  */
+#line 4610 "glslang.y"
                                                             {
         (yyval.interm.attributes) = parseContext.makeAttributes(*(yyvsp[-3].lex).string, (yyvsp[-1].interm.intermTypedNode));
     }
-#line 13319 "glslang_tab.cpp"
+#line 13385 "glslang_tab.cpp"
     break;
 
-  case 705: /* single_attribute: INLINE  */
-#line 4577 "glslang.y"
+  case 710: /* single_attribute: INLINE  */
+#line 4613 "glslang.y"
              {
         (yyval.interm.attributes) = parseContext.makeAttributes(TString("inline"));
     }
-#line 13327 "glslang_tab.cpp"
+#line 13393 "glslang_tab.cpp"
     break;
 
-  case 706: /* single_attribute: NOINLINE  */
-#line 4580 "glslang.y"
+  case 711: /* single_attribute: NOINLINE  */
+#line 4616 "glslang.y"
                {
         (yyval.interm.attributes) = parseContext.makeAttributes(TString("noinline"));
     }
-#line 13335 "glslang_tab.cpp"
+#line 13401 "glslang_tab.cpp"
     break;
 
-  case 707: /* spirv_requirements_list: spirv_requirements_parameter  */
-#line 4585 "glslang.y"
+  case 712: /* spirv_requirements_list: spirv_requirements_parameter  */
+#line 4621 "glslang.y"
                                    {
         (yyval.interm.spirvReq) = (yyvsp[0].interm.spirvReq);
     }
-#line 13343 "glslang_tab.cpp"
+#line 13409 "glslang_tab.cpp"
     break;
 
-  case 708: /* spirv_requirements_list: spirv_requirements_list COMMA spirv_requirements_parameter  */
-#line 4588 "glslang.y"
+  case 713: /* spirv_requirements_list: spirv_requirements_list COMMA spirv_requirements_parameter  */
+#line 4624 "glslang.y"
                                                                  {
         (yyval.interm.spirvReq) = parseContext.mergeSpirvRequirements((yyvsp[-1].lex).loc, (yyvsp[-2].interm.spirvReq), (yyvsp[0].interm.spirvReq));
     }
-#line 13351 "glslang_tab.cpp"
+#line 13417 "glslang_tab.cpp"
     break;
 
-  case 709: /* spirv_requirements_parameter: IDENTIFIER EQUAL LEFT_BRACKET spirv_extension_list RIGHT_BRACKET  */
-#line 4593 "glslang.y"
+  case 714: /* spirv_requirements_parameter: IDENTIFIER EQUAL LEFT_BRACKET spirv_extension_list RIGHT_BRACKET  */
+#line 4629 "glslang.y"
                                                                        {
         (yyval.interm.spirvReq) = parseContext.makeSpirvRequirement((yyvsp[-3].lex).loc, *(yyvsp[-4].lex).string, (yyvsp[-1].interm.intermNode)->getAsAggregate(), nullptr);
     }
-#line 13359 "glslang_tab.cpp"
+#line 13425 "glslang_tab.cpp"
     break;
 
-  case 710: /* spirv_requirements_parameter: IDENTIFIER EQUAL LEFT_BRACKET spirv_capability_list RIGHT_BRACKET  */
-#line 4596 "glslang.y"
+  case 715: /* spirv_requirements_parameter: IDENTIFIER EQUAL LEFT_BRACKET spirv_capability_list RIGHT_BRACKET  */
+#line 4632 "glslang.y"
                                                                         {
         (yyval.interm.spirvReq) = parseContext.makeSpirvRequirement((yyvsp[-3].lex).loc, *(yyvsp[-4].lex).string, nullptr, (yyvsp[-1].interm.intermNode)->getAsAggregate());
     }
-#line 13367 "glslang_tab.cpp"
+#line 13433 "glslang_tab.cpp"
     break;
 
-  case 711: /* spirv_extension_list: STRING_LITERAL  */
-#line 4601 "glslang.y"
+  case 716: /* spirv_extension_list: STRING_LITERAL  */
+#line 4637 "glslang.y"
                      {
         (yyval.interm.intermNode) = parseContext.intermediate.makeAggregate(parseContext.intermediate.addConstantUnion((yyvsp[0].lex).string, (yyvsp[0].lex).loc, true));
     }
-#line 13375 "glslang_tab.cpp"
+#line 13441 "glslang_tab.cpp"
     break;
 
-  case 712: /* spirv_extension_list: spirv_extension_list COMMA STRING_LITERAL  */
-#line 4604 "glslang.y"
+  case 717: /* spirv_extension_list: spirv_extension_list COMMA STRING_LITERAL  */
+#line 4640 "glslang.y"
                                                 {
         (yyval.interm.intermNode) = parseContext.intermediate.growAggregate((yyvsp[-2].interm.intermNode), parseContext.intermediate.addConstantUnion((yyvsp[0].lex).string, (yyvsp[0].lex).loc, true));
     }
-#line 13383 "glslang_tab.cpp"
+#line 13449 "glslang_tab.cpp"
     break;
 
-  case 713: /* spirv_capability_list: INTCONSTANT  */
-#line 4609 "glslang.y"
+  case 718: /* spirv_capability_list: INTCONSTANT  */
+#line 4645 "glslang.y"
                   {
         (yyval.interm.intermNode) = parseContext.intermediate.makeAggregate(parseContext.intermediate.addConstantUnion((yyvsp[0].lex).i, (yyvsp[0].lex).loc, true));
     }
-#line 13391 "glslang_tab.cpp"
+#line 13457 "glslang_tab.cpp"
     break;
 
-  case 714: /* spirv_capability_list: spirv_capability_list COMMA INTCONSTANT  */
-#line 4612 "glslang.y"
+  case 719: /* spirv_capability_list: spirv_capability_list COMMA INTCONSTANT  */
+#line 4648 "glslang.y"
                                               {
         (yyval.interm.intermNode) = parseContext.intermediate.growAggregate((yyvsp[-2].interm.intermNode), parseContext.intermediate.addConstantUnion((yyvsp[0].lex).i, (yyvsp[0].lex).loc, true));
     }
-#line 13399 "glslang_tab.cpp"
+#line 13465 "glslang_tab.cpp"
     break;
 
-  case 715: /* spirv_execution_mode_qualifier: SPIRV_EXECUTION_MODE LEFT_PAREN INTCONSTANT RIGHT_PAREN  */
-#line 4617 "glslang.y"
+  case 720: /* spirv_execution_mode_qualifier: SPIRV_EXECUTION_MODE LEFT_PAREN INTCONSTANT RIGHT_PAREN  */
+#line 4653 "glslang.y"
                                                               {
         parseContext.intermediate.insertSpirvExecutionMode((yyvsp[-1].lex).i);
         (yyval.interm.intermNode) = 0;
     }
-#line 13408 "glslang_tab.cpp"
+#line 13474 "glslang_tab.cpp"
     break;
 
-  case 716: /* spirv_execution_mode_qualifier: SPIRV_EXECUTION_MODE LEFT_PAREN spirv_requirements_list COMMA INTCONSTANT RIGHT_PAREN  */
-#line 4621 "glslang.y"
+  case 721: /* spirv_execution_mode_qualifier: SPIRV_EXECUTION_MODE LEFT_PAREN spirv_requirements_list COMMA INTCONSTANT RIGHT_PAREN  */
+#line 4657 "glslang.y"
                                                                                             {
         parseContext.intermediate.insertSpirvRequirement((yyvsp[-3].interm.spirvReq));
         parseContext.intermediate.insertSpirvExecutionMode((yyvsp[-1].lex).i);
         (yyval.interm.intermNode) = 0;
     }
-#line 13418 "glslang_tab.cpp"
+#line 13484 "glslang_tab.cpp"
     break;
 
-  case 717: /* spirv_execution_mode_qualifier: SPIRV_EXECUTION_MODE LEFT_PAREN INTCONSTANT COMMA spirv_execution_mode_parameter_list RIGHT_PAREN  */
-#line 4626 "glslang.y"
+  case 722: /* spirv_execution_mode_qualifier: SPIRV_EXECUTION_MODE LEFT_PAREN INTCONSTANT COMMA spirv_execution_mode_parameter_list RIGHT_PAREN  */
+#line 4662 "glslang.y"
                                                                                                         {
         parseContext.intermediate.insertSpirvExecutionMode((yyvsp[-3].lex).i, (yyvsp[-1].interm.intermNode)->getAsAggregate());
         (yyval.interm.intermNode) = 0;
     }
-#line 13427 "glslang_tab.cpp"
+#line 13493 "glslang_tab.cpp"
     break;
 
-  case 718: /* spirv_execution_mode_qualifier: SPIRV_EXECUTION_MODE LEFT_PAREN spirv_requirements_list COMMA INTCONSTANT COMMA spirv_execution_mode_parameter_list RIGHT_PAREN  */
-#line 4630 "glslang.y"
+  case 723: /* spirv_execution_mode_qualifier: SPIRV_EXECUTION_MODE LEFT_PAREN spirv_requirements_list COMMA INTCONSTANT COMMA spirv_execution_mode_parameter_list RIGHT_PAREN  */
+#line 4666 "glslang.y"
                                                                                                                                       {
         parseContext.intermediate.insertSpirvRequirement((yyvsp[-5].interm.spirvReq));
         parseContext.intermediate.insertSpirvExecutionMode((yyvsp[-3].lex).i, (yyvsp[-1].interm.intermNode)->getAsAggregate());
         (yyval.interm.intermNode) = 0;
     }
-#line 13437 "glslang_tab.cpp"
+#line 13503 "glslang_tab.cpp"
     break;
 
-  case 719: /* spirv_execution_mode_qualifier: SPIRV_EXECUTION_MODE_ID LEFT_PAREN INTCONSTANT COMMA spirv_execution_mode_id_parameter_list RIGHT_PAREN  */
-#line 4635 "glslang.y"
+  case 724: /* spirv_execution_mode_qualifier: SPIRV_EXECUTION_MODE_ID LEFT_PAREN INTCONSTANT COMMA spirv_execution_mode_id_parameter_list RIGHT_PAREN  */
+#line 4671 "glslang.y"
                                                                                                               {
         parseContext.intermediate.insertSpirvExecutionModeId((yyvsp[-3].lex).i, (yyvsp[-1].interm.intermNode)->getAsAggregate());
         (yyval.interm.intermNode) = 0;
     }
-#line 13446 "glslang_tab.cpp"
+#line 13512 "glslang_tab.cpp"
     break;
 
-  case 720: /* spirv_execution_mode_qualifier: SPIRV_EXECUTION_MODE_ID LEFT_PAREN spirv_requirements_list COMMA INTCONSTANT COMMA spirv_execution_mode_id_parameter_list RIGHT_PAREN  */
-#line 4639 "glslang.y"
+  case 725: /* spirv_execution_mode_qualifier: SPIRV_EXECUTION_MODE_ID LEFT_PAREN spirv_requirements_list COMMA INTCONSTANT COMMA spirv_execution_mode_id_parameter_list RIGHT_PAREN  */
+#line 4675 "glslang.y"
                                                                                                                                             {
         parseContext.intermediate.insertSpirvRequirement((yyvsp[-5].interm.spirvReq));
         parseContext.intermediate.insertSpirvExecutionModeId((yyvsp[-3].lex).i, (yyvsp[-1].interm.intermNode)->getAsAggregate());
         (yyval.interm.intermNode) = 0;
     }
-#line 13456 "glslang_tab.cpp"
+#line 13522 "glslang_tab.cpp"
     break;
 
-  case 721: /* spirv_execution_mode_parameter_list: spirv_execution_mode_parameter  */
-#line 4646 "glslang.y"
+  case 726: /* spirv_execution_mode_parameter_list: spirv_execution_mode_parameter  */
+#line 4682 "glslang.y"
                                      {
         (yyval.interm.intermNode) = parseContext.intermediate.makeAggregate((yyvsp[0].interm.intermNode));
     }
-#line 13464 "glslang_tab.cpp"
+#line 13530 "glslang_tab.cpp"
     break;
 
-  case 722: /* spirv_execution_mode_parameter_list: spirv_execution_mode_parameter_list COMMA spirv_execution_mode_parameter  */
-#line 4649 "glslang.y"
+  case 727: /* spirv_execution_mode_parameter_list: spirv_execution_mode_parameter_list COMMA spirv_execution_mode_parameter  */
+#line 4685 "glslang.y"
                                                                                {
         (yyval.interm.intermNode) = parseContext.intermediate.growAggregate((yyvsp[-2].interm.intermNode), (yyvsp[0].interm.intermNode));
     }
-#line 13472 "glslang_tab.cpp"
+#line 13538 "glslang_tab.cpp"
     break;
 
-  case 723: /* spirv_execution_mode_parameter: FLOATCONSTANT  */
-#line 4654 "glslang.y"
+  case 728: /* spirv_execution_mode_parameter: FLOATCONSTANT  */
+#line 4690 "glslang.y"
                     {
         (yyval.interm.intermNode) = parseContext.intermediate.addConstantUnion((yyvsp[0].lex).d, EbtFloat, (yyvsp[0].lex).loc, true);
     }
-#line 13480 "glslang_tab.cpp"
+#line 13546 "glslang_tab.cpp"
     break;
 
-  case 724: /* spirv_execution_mode_parameter: INTCONSTANT  */
-#line 4657 "glslang.y"
+  case 729: /* spirv_execution_mode_parameter: INTCONSTANT  */
+#line 4693 "glslang.y"
                   {
         (yyval.interm.intermNode) = parseContext.intermediate.addConstantUnion((yyvsp[0].lex).i, (yyvsp[0].lex).loc, true);
     }
-#line 13488 "glslang_tab.cpp"
+#line 13554 "glslang_tab.cpp"
     break;
 
-  case 725: /* spirv_execution_mode_parameter: UINTCONSTANT  */
-#line 4660 "glslang.y"
+  case 730: /* spirv_execution_mode_parameter: UINTCONSTANT  */
+#line 4696 "glslang.y"
                    {
         (yyval.interm.intermNode) = parseContext.intermediate.addConstantUnion((yyvsp[0].lex).u, (yyvsp[0].lex).loc, true);
     }
-#line 13496 "glslang_tab.cpp"
+#line 13562 "glslang_tab.cpp"
     break;
 
-  case 726: /* spirv_execution_mode_parameter: BOOLCONSTANT  */
-#line 4663 "glslang.y"
+  case 731: /* spirv_execution_mode_parameter: BOOLCONSTANT  */
+#line 4699 "glslang.y"
                    {
         (yyval.interm.intermNode) = parseContext.intermediate.addConstantUnion((yyvsp[0].lex).b, (yyvsp[0].lex).loc, true);
     }
-#line 13504 "glslang_tab.cpp"
+#line 13570 "glslang_tab.cpp"
     break;
 
-  case 727: /* spirv_execution_mode_parameter: STRING_LITERAL  */
-#line 4666 "glslang.y"
+  case 732: /* spirv_execution_mode_parameter: STRING_LITERAL  */
+#line 4702 "glslang.y"
                      {
         (yyval.interm.intermNode) = parseContext.intermediate.addConstantUnion((yyvsp[0].lex).string, (yyvsp[0].lex).loc, true);
     }
-#line 13512 "glslang_tab.cpp"
+#line 13578 "glslang_tab.cpp"
     break;
 
-  case 728: /* spirv_execution_mode_id_parameter_list: constant_expression  */
-#line 4671 "glslang.y"
+  case 733: /* spirv_execution_mode_id_parameter_list: constant_expression  */
+#line 4707 "glslang.y"
                           {
         if ((yyvsp[0].interm.intermTypedNode)->getBasicType() != EbtFloat &&
             (yyvsp[0].interm.intermTypedNode)->getBasicType() != EbtInt &&
@@ -13522,11 +13588,11 @@ yyreduce:
             parseContext.error((yyvsp[0].interm.intermTypedNode)->getLoc(), "this type not allowed", (yyvsp[0].interm.intermTypedNode)->getType().getBasicString(), "");
         (yyval.interm.intermNode) = parseContext.intermediate.makeAggregate((yyvsp[0].interm.intermTypedNode));
     }
-#line 13526 "glslang_tab.cpp"
+#line 13592 "glslang_tab.cpp"
     break;
 
-  case 729: /* spirv_execution_mode_id_parameter_list: spirv_execution_mode_id_parameter_list COMMA constant_expression  */
-#line 4680 "glslang.y"
+  case 734: /* spirv_execution_mode_id_parameter_list: spirv_execution_mode_id_parameter_list COMMA constant_expression  */
+#line 4716 "glslang.y"
                                                                        {
         if ((yyvsp[0].interm.intermTypedNode)->getBasicType() != EbtFloat &&
             (yyvsp[0].interm.intermTypedNode)->getBasicType() != EbtInt &&
@@ -13536,351 +13602,351 @@ yyreduce:
             parseContext.error((yyvsp[0].interm.intermTypedNode)->getLoc(), "this type not allowed", (yyvsp[0].interm.intermTypedNode)->getType().getBasicString(), "");
         (yyval.interm.intermNode) = parseContext.intermediate.growAggregate((yyvsp[-2].interm.intermNode), (yyvsp[0].interm.intermTypedNode));
     }
-#line 13540 "glslang_tab.cpp"
+#line 13606 "glslang_tab.cpp"
     break;
 
-  case 730: /* spirv_storage_class_qualifier: SPIRV_STORAGE_CLASS LEFT_PAREN INTCONSTANT RIGHT_PAREN  */
-#line 4691 "glslang.y"
+  case 735: /* spirv_storage_class_qualifier: SPIRV_STORAGE_CLASS LEFT_PAREN INTCONSTANT RIGHT_PAREN  */
+#line 4727 "glslang.y"
                                                              {
         (yyval.interm.type).init((yyvsp[-3].lex).loc);
         (yyval.interm.type).qualifier.storage = EvqSpirvStorageClass;
         (yyval.interm.type).qualifier.spirvStorageClass = (yyvsp[-1].lex).i;
     }
-#line 13550 "glslang_tab.cpp"
+#line 13616 "glslang_tab.cpp"
     break;
 
-  case 731: /* spirv_storage_class_qualifier: SPIRV_STORAGE_CLASS LEFT_PAREN spirv_requirements_list COMMA INTCONSTANT RIGHT_PAREN  */
-#line 4696 "glslang.y"
+  case 736: /* spirv_storage_class_qualifier: SPIRV_STORAGE_CLASS LEFT_PAREN spirv_requirements_list COMMA INTCONSTANT RIGHT_PAREN  */
+#line 4732 "glslang.y"
                                                                                            {
         (yyval.interm.type).init((yyvsp[-5].lex).loc);
         parseContext.intermediate.insertSpirvRequirement((yyvsp[-3].interm.spirvReq));
         (yyval.interm.type).qualifier.storage = EvqSpirvStorageClass;
         (yyval.interm.type).qualifier.spirvStorageClass = (yyvsp[-1].lex).i;
     }
-#line 13561 "glslang_tab.cpp"
+#line 13627 "glslang_tab.cpp"
     break;
 
-  case 732: /* spirv_decorate_qualifier: SPIRV_DECORATE LEFT_PAREN INTCONSTANT RIGHT_PAREN  */
-#line 4704 "glslang.y"
+  case 737: /* spirv_decorate_qualifier: SPIRV_DECORATE LEFT_PAREN INTCONSTANT RIGHT_PAREN  */
+#line 4740 "glslang.y"
                                                        {
         (yyval.interm.type).init((yyvsp[-3].lex).loc);
         (yyval.interm.type).qualifier.setSpirvDecorate((yyvsp[-1].lex).i);
     }
-#line 13570 "glslang_tab.cpp"
+#line 13636 "glslang_tab.cpp"
     break;
 
-  case 733: /* spirv_decorate_qualifier: SPIRV_DECORATE LEFT_PAREN spirv_requirements_list COMMA INTCONSTANT RIGHT_PAREN  */
-#line 4708 "glslang.y"
+  case 738: /* spirv_decorate_qualifier: SPIRV_DECORATE LEFT_PAREN spirv_requirements_list COMMA INTCONSTANT RIGHT_PAREN  */
+#line 4744 "glslang.y"
                                                                                      {
         (yyval.interm.type).init((yyvsp[-5].lex).loc);
         parseContext.intermediate.insertSpirvRequirement((yyvsp[-3].interm.spirvReq));
         (yyval.interm.type).qualifier.setSpirvDecorate((yyvsp[-1].lex).i);
     }
-#line 13580 "glslang_tab.cpp"
+#line 13646 "glslang_tab.cpp"
     break;
 
-  case 734: /* spirv_decorate_qualifier: SPIRV_DECORATE LEFT_PAREN INTCONSTANT COMMA spirv_decorate_parameter_list RIGHT_PAREN  */
-#line 4713 "glslang.y"
+  case 739: /* spirv_decorate_qualifier: SPIRV_DECORATE LEFT_PAREN INTCONSTANT COMMA spirv_decorate_parameter_list RIGHT_PAREN  */
+#line 4749 "glslang.y"
                                                                                             {
         (yyval.interm.type).init((yyvsp[-5].lex).loc);
         (yyval.interm.type).qualifier.setSpirvDecorate((yyvsp[-3].lex).i, (yyvsp[-1].interm.intermNode)->getAsAggregate());
     }
-#line 13589 "glslang_tab.cpp"
+#line 13655 "glslang_tab.cpp"
     break;
 
-  case 735: /* spirv_decorate_qualifier: SPIRV_DECORATE LEFT_PAREN spirv_requirements_list COMMA INTCONSTANT COMMA spirv_decorate_parameter_list RIGHT_PAREN  */
-#line 4717 "glslang.y"
+  case 740: /* spirv_decorate_qualifier: SPIRV_DECORATE LEFT_PAREN spirv_requirements_list COMMA INTCONSTANT COMMA spirv_decorate_parameter_list RIGHT_PAREN  */
+#line 4753 "glslang.y"
                                                                                                                           {
         (yyval.interm.type).init((yyvsp[-7].lex).loc);
         parseContext.intermediate.insertSpirvRequirement((yyvsp[-5].interm.spirvReq));
         (yyval.interm.type).qualifier.setSpirvDecorate((yyvsp[-3].lex).i, (yyvsp[-1].interm.intermNode)->getAsAggregate());
     }
-#line 13599 "glslang_tab.cpp"
+#line 13665 "glslang_tab.cpp"
     break;
 
-  case 736: /* spirv_decorate_qualifier: SPIRV_DECORATE_ID LEFT_PAREN INTCONSTANT COMMA spirv_decorate_id_parameter_list RIGHT_PAREN  */
-#line 4722 "glslang.y"
+  case 741: /* spirv_decorate_qualifier: SPIRV_DECORATE_ID LEFT_PAREN INTCONSTANT COMMA spirv_decorate_id_parameter_list RIGHT_PAREN  */
+#line 4758 "glslang.y"
                                                                                                   {
         (yyval.interm.type).init((yyvsp[-5].lex).loc);
         (yyval.interm.type).qualifier.setSpirvDecorateId((yyvsp[-3].lex).i, (yyvsp[-1].interm.intermNode)->getAsAggregate());
     }
-#line 13608 "glslang_tab.cpp"
+#line 13674 "glslang_tab.cpp"
     break;
 
-  case 737: /* spirv_decorate_qualifier: SPIRV_DECORATE_ID LEFT_PAREN spirv_requirements_list COMMA INTCONSTANT COMMA spirv_decorate_id_parameter_list RIGHT_PAREN  */
-#line 4726 "glslang.y"
+  case 742: /* spirv_decorate_qualifier: SPIRV_DECORATE_ID LEFT_PAREN spirv_requirements_list COMMA INTCONSTANT COMMA spirv_decorate_id_parameter_list RIGHT_PAREN  */
+#line 4762 "glslang.y"
                                                                                                                                 {
         (yyval.interm.type).init((yyvsp[-7].lex).loc);
         parseContext.intermediate.insertSpirvRequirement((yyvsp[-5].interm.spirvReq));
         (yyval.interm.type).qualifier.setSpirvDecorateId((yyvsp[-3].lex).i, (yyvsp[-1].interm.intermNode)->getAsAggregate());
     }
-#line 13618 "glslang_tab.cpp"
+#line 13684 "glslang_tab.cpp"
     break;
 
-  case 738: /* spirv_decorate_qualifier: SPIRV_DECORATE_STRING LEFT_PAREN INTCONSTANT COMMA spirv_decorate_string_parameter_list RIGHT_PAREN  */
-#line 4731 "glslang.y"
+  case 743: /* spirv_decorate_qualifier: SPIRV_DECORATE_STRING LEFT_PAREN INTCONSTANT COMMA spirv_decorate_string_parameter_list RIGHT_PAREN  */
+#line 4767 "glslang.y"
                                                                                                           {
         (yyval.interm.type).init((yyvsp[-5].lex).loc);
         (yyval.interm.type).qualifier.setSpirvDecorateString((yyvsp[-3].lex).i, (yyvsp[-1].interm.intermNode)->getAsAggregate());
     }
-#line 13627 "glslang_tab.cpp"
+#line 13693 "glslang_tab.cpp"
     break;
 
-  case 739: /* spirv_decorate_qualifier: SPIRV_DECORATE_STRING LEFT_PAREN spirv_requirements_list COMMA INTCONSTANT COMMA spirv_decorate_string_parameter_list RIGHT_PAREN  */
-#line 4735 "glslang.y"
+  case 744: /* spirv_decorate_qualifier: SPIRV_DECORATE_STRING LEFT_PAREN spirv_requirements_list COMMA INTCONSTANT COMMA spirv_decorate_string_parameter_list RIGHT_PAREN  */
+#line 4771 "glslang.y"
                                                                                                                                         {
         (yyval.interm.type).init((yyvsp[-7].lex).loc);
         parseContext.intermediate.insertSpirvRequirement((yyvsp[-5].interm.spirvReq));
         (yyval.interm.type).qualifier.setSpirvDecorateString((yyvsp[-3].lex).i, (yyvsp[-1].interm.intermNode)->getAsAggregate());
     }
-#line 13637 "glslang_tab.cpp"
+#line 13703 "glslang_tab.cpp"
     break;
 
-  case 740: /* spirv_decorate_parameter_list: spirv_decorate_parameter  */
-#line 4742 "glslang.y"
+  case 745: /* spirv_decorate_parameter_list: spirv_decorate_parameter  */
+#line 4778 "glslang.y"
                                {
         (yyval.interm.intermNode) = parseContext.intermediate.makeAggregate((yyvsp[0].interm.intermNode));
     }
-#line 13645 "glslang_tab.cpp"
+#line 13711 "glslang_tab.cpp"
     break;
 
-  case 741: /* spirv_decorate_parameter_list: spirv_decorate_parameter_list COMMA spirv_decorate_parameter  */
-#line 4745 "glslang.y"
+  case 746: /* spirv_decorate_parameter_list: spirv_decorate_parameter_list COMMA spirv_decorate_parameter  */
+#line 4781 "glslang.y"
                                                                    {
         (yyval.interm.intermNode) = parseContext.intermediate.growAggregate((yyvsp[-2].interm.intermNode), (yyvsp[0].interm.intermNode));
     }
-#line 13653 "glslang_tab.cpp"
+#line 13719 "glslang_tab.cpp"
     break;
 
-  case 742: /* spirv_decorate_parameter: FLOATCONSTANT  */
-#line 4750 "glslang.y"
+  case 747: /* spirv_decorate_parameter: FLOATCONSTANT  */
+#line 4786 "glslang.y"
                     {
         (yyval.interm.intermNode) = parseContext.intermediate.addConstantUnion((yyvsp[0].lex).d, EbtFloat, (yyvsp[0].lex).loc, true);
     }
-#line 13661 "glslang_tab.cpp"
+#line 13727 "glslang_tab.cpp"
     break;
 
-  case 743: /* spirv_decorate_parameter: INTCONSTANT  */
-#line 4753 "glslang.y"
+  case 748: /* spirv_decorate_parameter: INTCONSTANT  */
+#line 4789 "glslang.y"
                   {
         (yyval.interm.intermNode) = parseContext.intermediate.addConstantUnion((yyvsp[0].lex).i, (yyvsp[0].lex).loc, true);
     }
-#line 13669 "glslang_tab.cpp"
+#line 13735 "glslang_tab.cpp"
     break;
 
-  case 744: /* spirv_decorate_parameter: UINTCONSTANT  */
-#line 4756 "glslang.y"
+  case 749: /* spirv_decorate_parameter: UINTCONSTANT  */
+#line 4792 "glslang.y"
                    {
         (yyval.interm.intermNode) = parseContext.intermediate.addConstantUnion((yyvsp[0].lex).u, (yyvsp[0].lex).loc, true);
     }
-#line 13677 "glslang_tab.cpp"
+#line 13743 "glslang_tab.cpp"
     break;
 
-  case 745: /* spirv_decorate_parameter: BOOLCONSTANT  */
-#line 4759 "glslang.y"
+  case 750: /* spirv_decorate_parameter: BOOLCONSTANT  */
+#line 4795 "glslang.y"
                    {
         (yyval.interm.intermNode) = parseContext.intermediate.addConstantUnion((yyvsp[0].lex).b, (yyvsp[0].lex).loc, true);
     }
-#line 13685 "glslang_tab.cpp"
+#line 13751 "glslang_tab.cpp"
     break;
 
-  case 746: /* spirv_decorate_id_parameter_list: spirv_decorate_id_parameter  */
-#line 4764 "glslang.y"
+  case 751: /* spirv_decorate_id_parameter_list: spirv_decorate_id_parameter  */
+#line 4800 "glslang.y"
                                   {
         (yyval.interm.intermNode) = parseContext.intermediate.makeAggregate((yyvsp[0].interm.intermNode));
     }
-#line 13693 "glslang_tab.cpp"
+#line 13759 "glslang_tab.cpp"
     break;
 
-  case 747: /* spirv_decorate_id_parameter_list: spirv_decorate_id_parameter_list COMMA spirv_decorate_id_parameter  */
-#line 4767 "glslang.y"
+  case 752: /* spirv_decorate_id_parameter_list: spirv_decorate_id_parameter_list COMMA spirv_decorate_id_parameter  */
+#line 4803 "glslang.y"
                                                                          {
         (yyval.interm.intermNode) = parseContext.intermediate.growAggregate((yyvsp[-2].interm.intermNode), (yyvsp[0].interm.intermNode));
     }
-#line 13701 "glslang_tab.cpp"
+#line 13767 "glslang_tab.cpp"
     break;
 
-  case 748: /* spirv_decorate_id_parameter: variable_identifier  */
-#line 4772 "glslang.y"
+  case 753: /* spirv_decorate_id_parameter: variable_identifier  */
+#line 4808 "glslang.y"
                           {
         if ((yyvsp[0].interm.intermTypedNode)->getAsConstantUnion() || (yyvsp[0].interm.intermTypedNode)->getAsSymbolNode())
             (yyval.interm.intermNode) = (yyvsp[0].interm.intermTypedNode);
         else
             parseContext.error((yyvsp[0].interm.intermTypedNode)->getLoc(), "only allow constants or variables which are not elements of a composite", "", "");
     }
-#line 13712 "glslang_tab.cpp"
+#line 13778 "glslang_tab.cpp"
     break;
 
-  case 749: /* spirv_decorate_id_parameter: FLOATCONSTANT  */
-#line 4778 "glslang.y"
+  case 754: /* spirv_decorate_id_parameter: FLOATCONSTANT  */
+#line 4814 "glslang.y"
                     {
         (yyval.interm.intermNode) = parseContext.intermediate.addConstantUnion((yyvsp[0].lex).d, EbtFloat, (yyvsp[0].lex).loc, true);
     }
-#line 13720 "glslang_tab.cpp"
+#line 13786 "glslang_tab.cpp"
     break;
 
-  case 750: /* spirv_decorate_id_parameter: INTCONSTANT  */
-#line 4781 "glslang.y"
+  case 755: /* spirv_decorate_id_parameter: INTCONSTANT  */
+#line 4817 "glslang.y"
                   {
         (yyval.interm.intermNode) = parseContext.intermediate.addConstantUnion((yyvsp[0].lex).i, (yyvsp[0].lex).loc, true);
     }
-#line 13728 "glslang_tab.cpp"
+#line 13794 "glslang_tab.cpp"
     break;
 
-  case 751: /* spirv_decorate_id_parameter: UINTCONSTANT  */
-#line 4784 "glslang.y"
+  case 756: /* spirv_decorate_id_parameter: UINTCONSTANT  */
+#line 4820 "glslang.y"
                    {
         (yyval.interm.intermNode) = parseContext.intermediate.addConstantUnion((yyvsp[0].lex).u, (yyvsp[0].lex).loc, true);
     }
-#line 13736 "glslang_tab.cpp"
+#line 13802 "glslang_tab.cpp"
     break;
 
-  case 752: /* spirv_decorate_id_parameter: BOOLCONSTANT  */
-#line 4787 "glslang.y"
+  case 757: /* spirv_decorate_id_parameter: BOOLCONSTANT  */
+#line 4823 "glslang.y"
                    {
         (yyval.interm.intermNode) = parseContext.intermediate.addConstantUnion((yyvsp[0].lex).b, (yyvsp[0].lex).loc, true);
     }
-#line 13744 "glslang_tab.cpp"
+#line 13810 "glslang_tab.cpp"
     break;
 
-  case 753: /* spirv_decorate_string_parameter_list: STRING_LITERAL  */
-#line 4792 "glslang.y"
+  case 758: /* spirv_decorate_string_parameter_list: STRING_LITERAL  */
+#line 4828 "glslang.y"
                      {
         (yyval.interm.intermNode) = parseContext.intermediate.makeAggregate(
             parseContext.intermediate.addConstantUnion((yyvsp[0].lex).string, (yyvsp[0].lex).loc, true));
     }
-#line 13753 "glslang_tab.cpp"
+#line 13819 "glslang_tab.cpp"
     break;
 
-  case 754: /* spirv_decorate_string_parameter_list: spirv_decorate_string_parameter_list COMMA STRING_LITERAL  */
-#line 4796 "glslang.y"
+  case 759: /* spirv_decorate_string_parameter_list: spirv_decorate_string_parameter_list COMMA STRING_LITERAL  */
+#line 4832 "glslang.y"
                                                                 {
         (yyval.interm.intermNode) = parseContext.intermediate.growAggregate((yyvsp[-2].interm.intermNode), parseContext.intermediate.addConstantUnion((yyvsp[0].lex).string, (yyvsp[0].lex).loc, true));
     }
-#line 13761 "glslang_tab.cpp"
+#line 13827 "glslang_tab.cpp"
     break;
 
-  case 755: /* spirv_type_specifier: SPIRV_TYPE LEFT_PAREN spirv_instruction_qualifier_list COMMA spirv_type_parameter_list RIGHT_PAREN  */
-#line 4801 "glslang.y"
+  case 760: /* spirv_type_specifier: SPIRV_TYPE LEFT_PAREN spirv_instruction_qualifier_list COMMA spirv_type_parameter_list RIGHT_PAREN  */
+#line 4837 "glslang.y"
                                                                                                          {
         (yyval.interm.type).init((yyvsp[-5].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).setSpirvType(*(yyvsp[-3].interm.spirvInst), (yyvsp[-1].interm.spirvTypeParams));
     }
-#line 13770 "glslang_tab.cpp"
+#line 13836 "glslang_tab.cpp"
     break;
 
-  case 756: /* spirv_type_specifier: SPIRV_TYPE LEFT_PAREN spirv_requirements_list COMMA spirv_instruction_qualifier_list COMMA spirv_type_parameter_list RIGHT_PAREN  */
-#line 4805 "glslang.y"
+  case 761: /* spirv_type_specifier: SPIRV_TYPE LEFT_PAREN spirv_requirements_list COMMA spirv_instruction_qualifier_list COMMA spirv_type_parameter_list RIGHT_PAREN  */
+#line 4841 "glslang.y"
                                                                                                                                        {
         (yyval.interm.type).init((yyvsp[-7].lex).loc, parseContext.symbolTable.atGlobalLevel());
         parseContext.intermediate.insertSpirvRequirement((yyvsp[-5].interm.spirvReq));
         (yyval.interm.type).setSpirvType(*(yyvsp[-3].interm.spirvInst), (yyvsp[-1].interm.spirvTypeParams));
     }
-#line 13780 "glslang_tab.cpp"
+#line 13846 "glslang_tab.cpp"
     break;
 
-  case 757: /* spirv_type_specifier: SPIRV_TYPE LEFT_PAREN spirv_instruction_qualifier_list RIGHT_PAREN  */
-#line 4810 "glslang.y"
+  case 762: /* spirv_type_specifier: SPIRV_TYPE LEFT_PAREN spirv_instruction_qualifier_list RIGHT_PAREN  */
+#line 4846 "glslang.y"
                                                                          {
         (yyval.interm.type).init((yyvsp[-3].lex).loc, parseContext.symbolTable.atGlobalLevel());
         (yyval.interm.type).setSpirvType(*(yyvsp[-1].interm.spirvInst));
     }
-#line 13789 "glslang_tab.cpp"
+#line 13855 "glslang_tab.cpp"
     break;
 
-  case 758: /* spirv_type_specifier: SPIRV_TYPE LEFT_PAREN spirv_requirements_list COMMA spirv_instruction_qualifier_list RIGHT_PAREN  */
-#line 4814 "glslang.y"
+  case 763: /* spirv_type_specifier: SPIRV_TYPE LEFT_PAREN spirv_requirements_list COMMA spirv_instruction_qualifier_list RIGHT_PAREN  */
+#line 4850 "glslang.y"
                                                                                                        {
         (yyval.interm.type).init((yyvsp[-5].lex).loc, parseContext.symbolTable.atGlobalLevel());
         parseContext.intermediate.insertSpirvRequirement((yyvsp[-3].interm.spirvReq));
         (yyval.interm.type).setSpirvType(*(yyvsp[-1].interm.spirvInst));
     }
-#line 13799 "glslang_tab.cpp"
+#line 13865 "glslang_tab.cpp"
     break;
 
-  case 759: /* spirv_type_parameter_list: spirv_type_parameter  */
-#line 4821 "glslang.y"
+  case 764: /* spirv_type_parameter_list: spirv_type_parameter  */
+#line 4857 "glslang.y"
                            {
         (yyval.interm.spirvTypeParams) = (yyvsp[0].interm.spirvTypeParams);
     }
-#line 13807 "glslang_tab.cpp"
+#line 13873 "glslang_tab.cpp"
     break;
 
-  case 760: /* spirv_type_parameter_list: spirv_type_parameter_list COMMA spirv_type_parameter  */
-#line 4824 "glslang.y"
+  case 765: /* spirv_type_parameter_list: spirv_type_parameter_list COMMA spirv_type_parameter  */
+#line 4860 "glslang.y"
                                                            {
         (yyval.interm.spirvTypeParams) = parseContext.mergeSpirvTypeParameters((yyvsp[-2].interm.spirvTypeParams), (yyvsp[0].interm.spirvTypeParams));
     }
-#line 13815 "glslang_tab.cpp"
+#line 13881 "glslang_tab.cpp"
     break;
 
-  case 761: /* spirv_type_parameter: constant_expression  */
-#line 4829 "glslang.y"
+  case 766: /* spirv_type_parameter: constant_expression  */
+#line 4865 "glslang.y"
                           {
         (yyval.interm.spirvTypeParams) = parseContext.makeSpirvTypeParameters((yyvsp[0].interm.intermTypedNode)->getLoc(), (yyvsp[0].interm.intermTypedNode)->getAsConstantUnion());
     }
-#line 13823 "glslang_tab.cpp"
+#line 13889 "glslang_tab.cpp"
     break;
 
-  case 762: /* spirv_type_parameter: type_specifier_nonarray  */
-#line 4832 "glslang.y"
+  case 767: /* spirv_type_parameter: type_specifier_nonarray  */
+#line 4868 "glslang.y"
                               {
         (yyval.interm.spirvTypeParams) = parseContext.makeSpirvTypeParameters((yyvsp[0].interm.type).loc, (yyvsp[0].interm.type));
     }
-#line 13831 "glslang_tab.cpp"
+#line 13897 "glslang_tab.cpp"
     break;
 
-  case 763: /* spirv_instruction_qualifier: SPIRV_INSTRUCTION LEFT_PAREN spirv_instruction_qualifier_list RIGHT_PAREN  */
-#line 4837 "glslang.y"
+  case 768: /* spirv_instruction_qualifier: SPIRV_INSTRUCTION LEFT_PAREN spirv_instruction_qualifier_list RIGHT_PAREN  */
+#line 4873 "glslang.y"
                                                                                 {
         (yyval.interm.spirvInst) = (yyvsp[-1].interm.spirvInst);
     }
-#line 13839 "glslang_tab.cpp"
+#line 13905 "glslang_tab.cpp"
     break;
 
-  case 764: /* spirv_instruction_qualifier: SPIRV_INSTRUCTION LEFT_PAREN spirv_requirements_list COMMA spirv_instruction_qualifier_list RIGHT_PAREN  */
-#line 4840 "glslang.y"
+  case 769: /* spirv_instruction_qualifier: SPIRV_INSTRUCTION LEFT_PAREN spirv_requirements_list COMMA spirv_instruction_qualifier_list RIGHT_PAREN  */
+#line 4876 "glslang.y"
                                                                                                               {
         parseContext.intermediate.insertSpirvRequirement((yyvsp[-3].interm.spirvReq));
         (yyval.interm.spirvInst) = (yyvsp[-1].interm.spirvInst);
     }
-#line 13848 "glslang_tab.cpp"
+#line 13914 "glslang_tab.cpp"
     break;
 
-  case 765: /* spirv_instruction_qualifier_list: spirv_instruction_qualifier_id  */
-#line 4846 "glslang.y"
+  case 770: /* spirv_instruction_qualifier_list: spirv_instruction_qualifier_id  */
+#line 4882 "glslang.y"
                                      {
         (yyval.interm.spirvInst) = (yyvsp[0].interm.spirvInst);
     }
-#line 13856 "glslang_tab.cpp"
+#line 13922 "glslang_tab.cpp"
     break;
 
-  case 766: /* spirv_instruction_qualifier_list: spirv_instruction_qualifier_list COMMA spirv_instruction_qualifier_id  */
-#line 4849 "glslang.y"
+  case 771: /* spirv_instruction_qualifier_list: spirv_instruction_qualifier_list COMMA spirv_instruction_qualifier_id  */
+#line 4885 "glslang.y"
                                                                             {
         (yyval.interm.spirvInst) = parseContext.mergeSpirvInstruction((yyvsp[-1].lex).loc, (yyvsp[-2].interm.spirvInst), (yyvsp[0].interm.spirvInst));
     }
-#line 13864 "glslang_tab.cpp"
+#line 13930 "glslang_tab.cpp"
     break;
 
-  case 767: /* spirv_instruction_qualifier_id: IDENTIFIER EQUAL STRING_LITERAL  */
-#line 4854 "glslang.y"
+  case 772: /* spirv_instruction_qualifier_id: IDENTIFIER EQUAL STRING_LITERAL  */
+#line 4890 "glslang.y"
                                       {
         (yyval.interm.spirvInst) = parseContext.makeSpirvInstruction((yyvsp[-1].lex).loc, *(yyvsp[-2].lex).string, *(yyvsp[0].lex).string);
     }
-#line 13872 "glslang_tab.cpp"
+#line 13938 "glslang_tab.cpp"
     break;
 
-  case 768: /* spirv_instruction_qualifier_id: IDENTIFIER EQUAL INTCONSTANT  */
-#line 4857 "glslang.y"
+  case 773: /* spirv_instruction_qualifier_id: IDENTIFIER EQUAL INTCONSTANT  */
+#line 4893 "glslang.y"
                                    {
         (yyval.interm.spirvInst) = parseContext.makeSpirvInstruction((yyvsp[-1].lex).loc, *(yyvsp[-2].lex).string, (yyvsp[0].lex).i);
     }
-#line 13880 "glslang_tab.cpp"
+#line 13946 "glslang_tab.cpp"
     break;
 
 
-#line 13884 "glslang_tab.cpp"
+#line 13950 "glslang_tab.cpp"
 
       default: break;
     }
@@ -14104,5 +14170,5 @@ yyreturnlab:
   return yyresult;
 }
 
-#line 4861 "glslang.y"
+#line 4897 "glslang.y"
 

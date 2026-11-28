@@ -484,6 +484,7 @@ public:
     TIntermNode* addSwitch(const TSourceLoc&, TIntermTyped* expression, TIntermAggregate* body);
     const TTypeList* recordStructCopy(TStructRecord&, const TType*, const TType*);
     TLayoutFormat mapLegacyLayoutFormat(const TSourceLoc& loc, TLayoutFormat legacyLayoutFormat, TBasicType imageType);
+    bool imageQualifierAfterTypeCheck(const TSourceLoc&, const TPublicType&);
 
     TAttributeType attributeFromName(const TString& name) const;
     TAttributes* makeAttributes(const TString& identifier) const;
