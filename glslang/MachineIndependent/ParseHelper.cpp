@@ -5822,7 +5822,7 @@ void TParseContext::globalQualifierFixCheck(const TSourceLoc& loc, TQualifier& q
 
         if (publicType != nullptr && publicType->isImage() &&
             (qualifier.layoutFormat > ElfExtSizeGuard && qualifier.layoutFormat < ElfCount))
-            qualifier.layoutFormat = mapLegacyLayoutFormat(qualifier.layoutFormat, publicType->sampler.getBasicType());
+            qualifier.layoutFormat = mapLegacyLayoutFormat(loc, qualifier.layoutFormat, publicType->sampler.getBasicType());
 
         break;
     default:
@@ -6063,6 +6063,12 @@ void TParseContext::mergeQualifiers(const TSourceLoc& loc, TQualifier& dst, cons
     else if ((dst.storage == EvqIn    && src.storage == EvqConst) ||
              (dst.storage == EvqConst && src.storage == EvqIn))
         dst.storage = EvqConstReadOnly;
+    else if (((dst.storage == EvqUniform && src.storage == EvqConst) ||
+              (dst.storage == EvqConst && src.storage == EvqUniform)) &&
+             extensionTurnedOn(E_GL_EXT_shader_image_load_store)) {
+        dst.storage = EvqUniform;
+        dst.readonly = true;
+    }
     else if (src.storage != EvqTemporary &&
              src.storage != EvqGlobal)
         error(loc, "too many storage qualifiers", GetStorageQualifierString(src.storage), "");
@@ -7167,6 +7173,8 @@ void TParseContext::paramCheckFixStorage(const TSourceLoc& loc, const TStorageQu
     case EvqConst:
     case EvqConstReadOnly:
         type.getQualifier().storage = EvqConstReadOnly;
+        if (type.isImage() && extensionTurnedOn(E_GL_EXT_shader_image_load_store))
+            type.getQualifier().readonly = true;
         break;
     case EvqIn:
     case EvqOut:
@@ -7188,24 +7196,29 @@ void TParseContext::paramCheckFixStorage(const TSourceLoc& loc, const TStorageQu
 void TParseContext::paramCheckFix(const TSourceLoc& loc, const TQualifier& qualifier, TType& type)
 {
     if (qualifier.isMemory()) {
-        type.getQualifier().volatil   = qualifier.volatil;
+        type.getQualifier().volatil   |= qualifier.volatil;
         type.getQualifier().nontemporal   = qualifier.nontemporal;
-        type.getQualifier().coherent  = qualifier.coherent;
+        type.getQualifier().coherent  |= qualifier.coherent;
         type.getQualifier().devicecoherent  = qualifier.devicecoherent ;
         type.getQualifier().queuefamilycoherent  = qualifier.queuefamilycoherent;
         type.getQualifier().workgroupcoherent  = qualifier.workgroupcoherent;
         type.getQualifier().subgroupcoherent  = qualifier.subgroupcoherent;
         type.getQualifier().shadercallcoherent = qualifier.shadercallcoherent;
         type.getQualifier().nonprivate = qualifier.nonprivate;
-        type.getQualifier().readonly  = qualifier.readonly;
+        type.getQualifier().readonly  |= qualifier.readonly;
         type.getQualifier().writeonly = qualifier.writeonly;
-        type.getQualifier().restrict  = qualifier.restrict;
+        type.getQualifier().restrict  |= qualifier.restrict;
     }
 
     if (qualifier.isAuxiliary() ||
         qualifier.isInterpolation())
         error(loc, "cannot use auxiliary or interpolation qualifiers on a function parameter", "", "");
-    if (qualifier.hasLayout())
+    TQualifier layout = qualifier;
+    if (type.isImage() && qualifier.layoutFormat > ElfExtSizeGuard && qualifier.layoutFormat < ElfCount) {
+        type.getQualifier().layoutFormat = mapLegacyLayoutFormat(loc, qualifier.layoutFormat, type.getSampler().getBasicType());
+        layout.layoutFormat = ElfNone;
+    }
+    if (layout.hasLayout())
         error(loc, "cannot use layout qualifiers on a function parameter", "", "");
     if (qualifier.invariant)
         error(loc, "cannot use invariant qualifier on a function parameter", "", "");
@@ -7714,6 +7727,8 @@ void TParseContext::setLayoutQualifier(const TSourceLoc& loc, TPublicType& publi
                 requireProfile(loc, ENoProfile | ECoreProfile | ECompatibilityProfile, "image load-store format");
             profileRequires(loc, ENoProfile | ECoreProfile | ECompatibilityProfile, 420, E_GL_ARB_shader_image_load_store, "image load store");
             profileRequires(loc, EEsProfile, 310, E_GL_ARB_shader_image_load_store, "image load store");
+            if (format > ElfExtSizeGuard)
+                requireExtensions(loc, 1, &E_GL_EXT_shader_image_load_store, "size layout qualifier");
             publicType.qualifier.layoutFormat = format;
             return;
         }
@@ -13055,7 +13070,7 @@ const TTypeList* TParseContext::recordStructCopy(TStructRecord& record, const TT
     return originStruct;
 }
 
-TLayoutFormat TParseContext::mapLegacyLayoutFormat(TLayoutFormat legacyLayoutFormat, TBasicType imageType)
+TLayoutFormat TParseContext::mapLegacyLayoutFormat(const TSourceLoc& loc, TLayoutFormat legacyLayoutFormat, TBasicType imageType)
 {
     TLayoutFormat layoutFormat = ElfNone;
     if (imageType == EbtFloat) {
@@ -13064,7 +13079,7 @@ TLayoutFormat TParseContext::mapLegacyLayoutFormat(TLayoutFormat legacyLayoutFor
         case ElfSize1x32: layoutFormat = ElfR32f; break;
         case ElfSize2x32: layoutFormat = ElfRg32f; break;
         case ElfSize4x32: layoutFormat = ElfRgba32f; break;
-        default: break;
+        default: error(loc, "not allowed on a floating-point image", TQualifier::getLayoutFormatString(legacyLayoutFormat), ""); break;
         }
     } else if (imageType == EbtUint) {
         switch (legacyLayoutFormat) {

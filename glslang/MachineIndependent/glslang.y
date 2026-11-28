@@ -331,6 +331,7 @@ extern int yylex(YYSTYPE*, TParseContext&);
 
 %type <interm.type> type_qualifier fully_specified_type type_specifier
 %type <interm.type> single_type_qualifier
+%type <interm.type> image_qualifier image_qualifier_list
 %type <interm.type> type_specifier_nonarray
 %type <interm.type> struct_specifier
 %type <interm.type> block_heap_inner_structure
@@ -1786,6 +1787,43 @@ type_specifier
         $$.typeParameters = $2;
         $$.arraySizes = $3.arraySizes;
         parseContext.typeParametersCheck($1.loc, $$);
+    }
+    | type_specifier_nonarray image_qualifier_list {
+        parseContext.requireExtensions($2.loc, 1, &E_GL_EXT_shader_image_load_store, "qualifier after the type");
+        $$ = $1;
+        $$.qualifier.precision = parseContext.getDefaultPrecision($$);
+        if (! $$.isImage())
+            parseContext.error($2.loc, "memory qualifiers cannot be used on this type", "", "");
+        parseContext.mergeQualifiers($2.loc, $$.qualifier, $2.qualifier, false);
+    }
+    ;
+
+image_qualifier_list
+    : image_qualifier {
+        $$ = $1;
+    }
+    | image_qualifier_list image_qualifier {
+        $$ = $1;
+        parseContext.mergeQualifiers($$.loc, $$.qualifier, $2.qualifier, false);
+    }
+    ;
+
+image_qualifier
+    : COHERENT {
+        $$.init($1.loc);
+        $$.qualifier.coherent = true;
+    }
+    | VOLATILE {
+        $$.init($1.loc);
+        $$.qualifier.volatil = true;
+    }
+    | RESTRICT {
+        $$.init($1.loc);
+        $$.qualifier.restrict = true;
+    }
+    | CONST {
+        $$.init($1.loc);
+        $$.qualifier.readonly = true;
     }
     ;
 
