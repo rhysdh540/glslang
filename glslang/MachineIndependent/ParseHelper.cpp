@@ -7748,11 +7748,13 @@ void TParseContext::setLayoutQualifier(const TSourceLoc& loc, TPublicType& publi
     if (id == "bound_sampler") {
         requireExtensions(loc, 1, &E_GL_ARB_bindless_texture, "bound_sampler");
         publicType.qualifier.layoutBindlessSampler = false;
+        publicType.qualifier.layoutBoundSampler = true;
         return;
     }
     if (id == "bound_image") {
         requireExtensions(loc, 1, &E_GL_ARB_bindless_texture, "bound_image");
         publicType.qualifier.layoutBindlessImage = false;
+        publicType.qualifier.layoutBoundImage = true;
         return;
     }
     if (language == EShLangGeometry || language == EShLangTessEvaluation || language == EShLangMesh) {
@@ -8621,6 +8623,10 @@ void TParseContext::mergeObjectLayoutQualifiers(TQualifier& dst, const TQualifie
             dst.layoutBindlessSampler = true;
         if (src.layoutBindlessImage)
             dst.layoutBindlessImage = true;
+        if (src.layoutBoundSampler)
+            dst.layoutBoundSampler = true;
+        if (src.layoutBoundImage)
+            dst.layoutBoundImage = true;
         if (src.pervertexNV)
             dst.pervertexNV = true;
         if (src.pervertexEXT)
@@ -10280,6 +10286,26 @@ TIntermNode* TParseContext::declareVariable(const TSourceLoc& loc, TString& iden
     type.transferArraySizes(arraySizes);
     type.copyArrayInnerSizes(publicType.arraySizes);
     arrayOfArrayVersionCheck(loc, type.getArraySizes());
+
+    {
+        TQualifier& qualifier = type.getQualifier();
+        const bool image = type.getBasicType() == EbtSampler && type.getSampler().isImage();
+        const bool sampler = type.getBasicType() == EbtSampler && !image;
+        if ((qualifier.layoutBindlessSampler || qualifier.layoutBoundSampler) && (!sampler || qualifier.storage != EvqUniform))
+            error(loc, "can only apply to a sampler uniform", "bindless_sampler", "");
+        if ((qualifier.layoutBindlessImage || qualifier.layoutBoundImage) && (!image || qualifier.storage != EvqUniform))
+            error(loc, "can only apply to an image uniform", "bindless_image", "");
+        if (qualifier.storage == EvqUniform && sampler && globalUniformDefaults.layoutBindlessSampler &&
+            !qualifier.layoutBoundSampler && !qualifier.layoutBindlessSampler) {
+            qualifier.layoutBindlessSampler = true;
+            intermediate.setBindlessTextureMode(currentCaller, AstRefTypeLayout);
+        }
+        if (qualifier.storage == EvqUniform && image && globalUniformDefaults.layoutBindlessImage &&
+            !qualifier.layoutBoundImage && !qualifier.layoutBindlessImage) {
+            qualifier.layoutBindlessImage = true;
+            intermediate.setBindlessImageMode(currentCaller, AstRefTypeLayout);
+        }
+    }
 
     if (initializer) {
         if (type.getBasicType() == EbtRayQuery) {
@@ -12835,6 +12861,14 @@ void TParseContext::updateStandaloneQualifierDefaults(const TSourceLoc& loc, con
             globalUniformDefaults.layoutMatrix = qualifier.layoutMatrix;
         if (qualifier.hasPacking())
             globalUniformDefaults.layoutPacking = qualifier.layoutPacking;
+        if (qualifier.layoutBindlessSampler || qualifier.layoutBoundSampler) {
+            globalUniformDefaults.layoutBindlessSampler = qualifier.layoutBindlessSampler;
+            intermediate.setBindlessDefault(qualifier.layoutBindlessSampler ? 1 : 2);
+        }
+        if (qualifier.layoutBindlessImage || qualifier.layoutBoundImage) {
+            globalUniformDefaults.layoutBindlessImage = qualifier.layoutBindlessImage;
+            intermediate.setBindlessDefault(qualifier.layoutBindlessImage ? 4 : 8);
+        }
         break;
     case EvqBuffer:
         if (qualifier.hasMatrix())

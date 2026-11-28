@@ -498,6 +498,8 @@ void TIntermediate::mergeModes(TInfoSink& infoSink, TIntermediate& unit)
     if (language != unit.language)
         error(infoSink, "stages must match when linking into a single stage");
 
+    bindlessDefaults |= unit.bindlessDefaults;
+
     if (getSource() == EShSourceNone)
         setSource(unit.getSource());
     if (getSource() != unit.getSource())
@@ -1586,6 +1588,11 @@ void TIntermediate::finalCheck(TInfoSink& infoSink, bool keepUncalled)
         else
             warn(infoSink, "Entry point not found");
     }
+
+    if ((bindlessDefaults & 3) == 3)
+        error(infoSink, "bindless_sampler and bound_sampler both declared at global scope");
+    if ((bindlessDefaults & 12) == 12)
+        error(infoSink, "bindless_image and bound_image both declared at global scope");
 
     // recursion and missing body checking
     checkCallGraphCycles(infoSink);

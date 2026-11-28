@@ -884,6 +884,8 @@ public:
         layoutHitObjectShaderRecordEXT = false;
         layoutBindlessSampler = false;
         layoutBindlessImage = false;
+        layoutBoundSampler = false;
+        layoutBoundImage = false;
         layoutBufferReferenceAlign = layoutBufferReferenceAlignEnd;
         layoutFormat = ElfNone;
 
@@ -1013,6 +1015,8 @@ public:
 
     bool layoutBindlessSampler;
     bool layoutBindlessImage;
+    bool layoutBoundSampler;
+    bool layoutBoundImage;
 
     bool layoutTileAttachmentQCOM;
 

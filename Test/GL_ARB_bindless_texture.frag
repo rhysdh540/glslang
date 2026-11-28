@@ -19,7 +19,7 @@ uniform BB {sampler2D s5;} bbs5[2];                 //  case5:  uniform block me
 in samplerBuffer s6;                                //  case6:  samplerBuffer input
 uniform UBO9 {samplerBuffer s7;};                   //  case7:  samplerBuffer as an uniform block member
 buffer SSBO10 {samplerBuffer s8;};                  //  case8:  samplerBuffer as an ssbo member
-layout(rgba8, bindless_image) in image2D i9;        //  case9:  bindless image as an input
+layout(rgba8) in image2D i9;                        //  case9:  bindless image as an input
 
 
 uniform vec2 coord;                                 //  bindless coord 2-D

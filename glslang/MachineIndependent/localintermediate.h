@@ -852,6 +852,9 @@ public:
         return (bindlessImageModeCaller.size() > 0);
     }
 
+    void setBindlessDefault(int which) { bindlessDefaults |= which; }
+    int getBindlessDefaults() const { return bindlessDefaults; }
+
     // Get the global flag for bindless texture
     bool resetTopLevelUncalledStatus(const TString& deadCaller)
     {
@@ -1405,6 +1408,7 @@ protected:
     TSpirvRequirement* spirvRequirement;
     TSpirvExecutionMode* spirvExecutionMode;
     std::map<TString, AstRefType> bindlessTextureModeCaller;
+    int bindlessDefaults = 0;
     std::map<TString, AstRefType> bindlessImageModeCaller;
     std::unordered_map<std::string, int> uniformLocationOverrides;
     int uniformLocationBase;

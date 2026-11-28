@@ -592,7 +592,7 @@ bool TIntermediate::isConversionAllowed(TOperator op, TIntermTyped* node) const
 
         // ARB_bindless_texture makes samplers and images l-values, so they can be
         // initialized and assigned, which is what carries them in and out of functions.
-        if (op == EOpAssign && node->getBasicType() == EbtSampler &&
+        if ((op == EOpAssign || op == EOpSequence) && node->getBasicType() == EbtSampler &&
             IsRequestedExtension(E_GL_ARB_bindless_texture))
             break;
 
