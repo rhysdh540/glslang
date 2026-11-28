@@ -3992,6 +3992,8 @@ void TParseContext::builtInOpCheck(const TSourceLoc& loc, const TFunction& fnCan
     case EOpAtomicCompSwap:
     case EOpAtomicLoad:
     case EOpAtomicStore:
+    case EOpAtomicIncWrap:
+    case EOpAtomicDecWrap:
     {
         if (argp->size() > 3) {
             requireExtensions(loc, 1, &E_GL_KHR_memory_scope_semantics, fnCandidate.getName().c_str());

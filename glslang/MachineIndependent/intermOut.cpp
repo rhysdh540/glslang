@@ -773,6 +773,8 @@ bool TOutputTraverser::visitAggregate(TVisit /* visit */, TIntermAggregate* node
     case EOpAtomicCompSwap:             out.debug << "AtomicCompSwap";        break;
     case EOpAtomicLoad:                 out.debug << "AtomicLoad";            break;
     case EOpAtomicStore:                out.debug << "AtomicStore";           break;
+    case EOpAtomicIncWrap:              out.debug << "AtomicIncWrap";         break;
+    case EOpAtomicDecWrap:              out.debug << "AtomicDecWrap";         break;
 
     case EOpAtomicCounterAdd:           out.debug << "AtomicCounterAdd";      break;
     case EOpAtomicCounterSubtract:      out.debug << "AtomicCounterSubtract"; break;

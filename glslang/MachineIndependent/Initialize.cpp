@@ -1448,6 +1448,13 @@ void TBuiltIns::initialize(int version, EProfile profile, const SpvVersion& spvV
         );
     }
 
+    if (profile != EEsProfile && version >= 400) {
+        commonBuiltins.append(
+            "uint atomicIncWrap(coherent volatile nontemporal inout uint, uint);"
+            "uint atomicDecWrap(coherent volatile nontemporal inout uint, uint);"
+            "\n");
+    }
+
     if ((profile == EEsProfile && version >= 310) ||
         (profile != EEsProfile && version >= 430)) {
         commonBuiltins.append(
@@ -10077,6 +10084,9 @@ void TBuiltIns::identifyBuiltIns(int version, EProfile profile, const SpvVersion
         if (profile != EEsProfile) {
             symbolTable.setFunctionExtensions("imageAtomicIncWrap", 1, &E_GL_EXT_shader_image_load_store);
             symbolTable.setFunctionExtensions("imageAtomicDecWrap", 1, &E_GL_EXT_shader_image_load_store);
+            const char* const wrapExts[] = { E_GL_NV_gpu_shader5, E_GL_NV_shader_buffer_store };
+            symbolTable.setFunctionExtensions("atomicIncWrap", 2, wrapExts);
+            symbolTable.setFunctionExtensions("atomicDecWrap", 2, wrapExts);
         }
 
         // GL_ARB_shader_storage_buffer_object
@@ -11545,6 +11555,8 @@ void TBuiltIns::identifyBuiltIns(int version, EProfile profile, const SpvVersion
         symbolTable.relateToOperator("imageAtomicStore",        EOpImageAtomicStore);
         symbolTable.relateToOperator("imageAtomicIncWrap",      EOpImageAtomicIncWrap);
         symbolTable.relateToOperator("imageAtomicDecWrap",      EOpImageAtomicDecWrap);
+        symbolTable.relateToOperator("atomicIncWrap",           EOpAtomicIncWrap);
+        symbolTable.relateToOperator("atomicDecWrap",           EOpAtomicDecWrap);
 
         symbolTable.relateToOperator("subpassLoad",             EOpSubpassLoad);
         symbolTable.relateToOperator("subpassLoadMS",           EOpSubpassLoadMS);

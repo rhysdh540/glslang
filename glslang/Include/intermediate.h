@@ -456,6 +456,8 @@ enum TOperator {
     EOpAtomicCompSwap,
     EOpAtomicLoad,
     EOpAtomicStore,
+    EOpAtomicIncWrap,
+    EOpAtomicDecWrap,
 
     EOpAtomicCounterIncrement, // results in pre-increment value
     EOpAtomicCounterDecrement, // results in post-decrement value
