@@ -3413,12 +3413,6 @@ void TParseContext::requireDerivativeLayout(const TSourceLoc& loc, const char* f
             requireExtensions(loc, 1, &E_GL_KHR_compute_shader_derivatives, featureDesc);
         }
     }
-
-    // GL_KHR_compute_shader_derivatives requires a derivative group mode to
-    // be specified. GL_NV_compute_shader_derivative does not.
-    if (extensionTurnedOn(E_GL_KHR_compute_shader_derivatives) &&
-        !intermediate.hasLayoutDerivativeModeNone())
-        error(loc, "requires a derivative_group_quads* or derivative_group_linear* layout qualifier", featureDesc, "");
 }
 
 void TParseContext::builtInOpCheck(const TSourceLoc& loc, const TFunction& fnCandidate, TIntermOperator& callNode)
@@ -3472,6 +3466,49 @@ void TParseContext::builtInOpCheck(const TSourceLoc& loc, const TFunction& fnCan
         break;
     default:
         break;
+    }
+
+    if ((language == EShLangCompute || language == EShLangTask || language == EShLangMesh) && arg0 &&
+        arg0->getBasicType() == EbtSampler) {
+        const TSampler& sampler = arg0->getType().getSampler();
+        const TIntermTyped* coord = argp && argp->size() > 1 ? (*argp)[1]->getAsTyped() : nullptr;
+        int compare = (sampler.dim == EsdCube && sampler.arrayed && sampler.shadow) ||
+                      (sampler.shadow && coord && coord->getBasicType() == EbtFloat16);
+        int params = fnCandidate.getParamCount();
+        bool beyond = false;
+        switch (callNode.getOp()) {
+        case EOpTexture:
+        case EOpTextureProj:
+            beyond = params > 2 + compare;
+            break;
+        case EOpTextureOffset:
+        case EOpTextureProjOffset:
+        case EOpSparseTexture:
+        case EOpTextureClamp:
+            beyond = params > 3 + compare;
+            break;
+        case EOpSparseTextureOffset:
+        case EOpTextureOffsetClamp:
+        case EOpSparseTextureClamp:
+            beyond = params > 4 + compare;
+            break;
+        case EOpSparseTextureOffsetClamp:
+            beyond = params > 5 + compare;
+            break;
+        case EOpTextureQueryLod:
+            beyond = true;
+            break;
+        default:
+            break;
+        }
+        if (beyond) {
+            const char* const derivativeExts[] = {E_GL_NV_compute_shader_derivatives,
+                                                  E_GL_KHR_compute_shader_derivatives};
+            if (language == EShLangCompute)
+                requireExtensions(loc, 2, derivativeExts, fnCandidate.getName().c_str());
+            else
+                requireExtensions(loc, 1, &E_GL_KHR_compute_shader_derivatives, fnCandidate.getName().c_str());
+        }
     }
 
     switch (callNode.getOp()) {
@@ -7628,12 +7665,13 @@ void TParseContext::finish()
               E_GL_KHR_compute_shader_derivatives, "");
     }
 
-    if (intermediate.getLayoutDerivativeModeNone() == LayoutDerivativeGroupQuads) {
-        if ((intermediate.getLocalSizeSpecId(0) == TQualifier::layoutNotSet && (intermediate.getLocalSize(0) & 1)) ||
-            (intermediate.getLocalSizeSpecId(1) == TQualifier::layoutNotSet && (intermediate.getLocalSize(1) & 1)))
+    if (intermediate.getLayoutDerivativeModeNone() == LayoutDerivativeGroupQuads && !intermediate.isLocalSizeVariable()) {
+        if ((intermediate.getLocalSizeSpecId(0) == TQualifier::layoutNotSet && intermediate.isLocalSizeSet(0) && (intermediate.getLocalSize(0) & 1)) ||
+            (intermediate.getLocalSizeSpecId(1) == TQualifier::layoutNotSet && intermediate.isLocalSizeSet(1) && (intermediate.getLocalSize(1) & 1)))
             error(getCurrentLoc(), "requires local_size_x and local_size_y to be multiple of two", "derivative_group_quads", "");
-    } else if (intermediate.getLayoutDerivativeModeNone() == LayoutDerivativeGroupLinear) {
-        if (intermediate.getLocalSizeSpecId(0) == TQualifier::layoutNotSet &&
+    } else if (intermediate.getLayoutDerivativeModeNone() == LayoutDerivativeGroupLinear && !intermediate.isLocalSizeVariable()) {
+        if (intermediate.isLocalSizeSet(0) && intermediate.isLocalSizeSet(1) && intermediate.isLocalSizeSet(2) &&
+            intermediate.getLocalSizeSpecId(0) == TQualifier::layoutNotSet &&
             intermediate.getLocalSizeSpecId(1) == TQualifier::layoutNotSet &&
             intermediate.getLocalSizeSpecId(2) == TQualifier::layoutNotSet &&
             (intermediate.getLocalSize(0) *

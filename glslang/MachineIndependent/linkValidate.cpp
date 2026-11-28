@@ -626,6 +626,12 @@ void TIntermediate::mergeModes(TInfoSink& infoSink, TIntermediate& unit)
         error(infoSink, "Contradictory local size: local_size_variable and a fixed local size");
     MERGE_TRUE(localSizeVariable);
 
+    if (computeDerivativeMode == LayoutDerivativeNone) {
+        computeDerivativeMode = unit.computeDerivativeMode;
+        computeDerivativeExtension = unit.computeDerivativeExtension;
+    } else if (unit.computeDerivativeMode != LayoutDerivativeNone && computeDerivativeMode != unit.computeDerivativeMode)
+        error(infoSink, "Contradictory derivative group layouts");
+
     if (numViews == TQualifier::layoutNotSet)
         numViews = unit.numViews;
     else if (unit.numViews != TQualifier::layoutNotSet && numViews != unit.numViews)
@@ -1749,6 +1755,17 @@ void TIntermediate::finalCheck(TInfoSink& infoSink, bool keepUncalled)
     default:
         error(infoSink, "Unknown Stage.");
         break;
+    }
+
+    if ((language == EShLangCompute || language == EShLangTask || language == EShLangMesh) && !localSizeVariable) {
+        if (computeDerivativeMode == LayoutDerivativeGroupQuads &&
+            ((localSizeSpecId[0] == TQualifier::layoutNotSet && (localSize[0] & 1)) ||
+             (localSizeSpecId[1] == TQualifier::layoutNotSet && (localSize[1] & 1))))
+            error(infoSink, "derivative_group_quads requires local_size_x and local_size_y to be multiples of two");
+        if (computeDerivativeMode == LayoutDerivativeGroupLinear && localSizeSpecId[0] == TQualifier::layoutNotSet &&
+            localSizeSpecId[1] == TQualifier::layoutNotSet && localSizeSpecId[2] == TQualifier::layoutNotSet &&
+            (localSize[0] * localSize[1] * localSize[2]) % 4 != 0)
+            error(infoSink, "derivative_group_linear requires a total group size that is a multiple of four");
     }
 }
 

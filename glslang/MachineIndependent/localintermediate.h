@@ -685,6 +685,7 @@ public:
         return true;
     }
     int getNumViews() const { return numViews; }
+    bool isLocalSizeSet(int dim) const { return localSizeNotDefault[dim]; }
     bool isLocalSizeSet() const
     {
         // Return true if any component has been set (i.e. any component is not default).

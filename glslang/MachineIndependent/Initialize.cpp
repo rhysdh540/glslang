@@ -5563,7 +5563,7 @@ void TBuiltIns::initialize(int version, EProfile profile, const SpvVersion& spvV
     // Original-style texture Functions with bias.
     //
     if (spvVersion.spv == 0 && (profile != EEsProfile || version == 100)) {
-        stageBuiltins[EShLangFragment].append(
+        const char* biased =
             "vec4 texture2D(sampler2D, vec2, float);"
             "vec4 texture2DProj(sampler2D, vec3, float);"
             "vec4 texture2DProj(sampler2D, vec4, float);"
@@ -5571,10 +5571,16 @@ void TBuiltIns::initialize(int version, EProfile profile, const SpvVersion& spvV
             "vec4 texture3DProj(sampler3D, vec4, float);"    // OES_texture_3D
             "vec4 textureCube(samplerCube, vec3, float);"
 
-            "\n");
+            "\n";
+        stageBuiltins[EShLangFragment].append(biased);
+        if (profile == ECompatibilityProfile && version >= 430) {
+            stageBuiltins[EShLangCompute].append(biased);
+            stageBuiltins[EShLangTask].append(biased);
+            stageBuiltins[EShLangMesh].append(biased);
+        }
     }
     if (spvVersion.spv == 0 && (profile != EEsProfile && version > 100)) {
-        stageBuiltins[EShLangFragment].append(
+        const char* biased =
             "vec4 texture1D(sampler1D, float, float);"
             "vec4 texture1DProj(sampler1D, vec2, float);"
             "vec4 texture1DProj(sampler1D, vec4, float);"
@@ -5583,7 +5589,13 @@ void TBuiltIns::initialize(int version, EProfile profile, const SpvVersion& spvV
             "vec4 shadow1DProj(sampler1DShadow, vec4, float);"
             "vec4 shadow2DProj(sampler2DShadow, vec4, float);"
 
-            "\n");
+            "\n";
+        stageBuiltins[EShLangFragment].append(biased);
+        if (profile == ECompatibilityProfile && version >= 430) {
+            stageBuiltins[EShLangCompute].append(biased);
+            stageBuiltins[EShLangTask].append(biased);
+            stageBuiltins[EShLangMesh].append(biased);
+        }
     }
     if (spvVersion.spv == 0 && profile == EEsProfile) {
         stageBuiltins[EShLangFragment].append(
@@ -8313,9 +8325,11 @@ void TBuiltIns::addSamplingFunctions(TSampler sampler, const TString& typeName, 
                                             s.append(");\n");
 
                                             // Add to the per-language set of built-ins
-                                            if (!grad && (bias || lodClamp != 0)) {
+                                            if (!grad && bias) {
                                                 stageBuiltins[EShLangFragment].append(s);
                                                 stageBuiltins[EShLangCompute].append(s);
+                                                stageBuiltins[EShLangTask].append(s);
+                                                stageBuiltins[EShLangMesh].append(s);
                                             } else
                                                 commonBuiltins.append(s);
 
@@ -12204,6 +12218,15 @@ void TBuiltIns::identifyBuiltIns(int version, EProfile profile, const SpvVersion
 
         if (profile != EEsProfile && version >= 450) {
             symbolTable.relateToOperator("SetMeshOutputsEXT", EOpSetMeshOutputsEXT);
+            symbolTable.relateToOperator("dFdx",        EOpDPdx);
+            symbolTable.relateToOperator("dFdy",        EOpDPdy);
+            symbolTable.relateToOperator("fwidth",      EOpFwidth);
+            symbolTable.relateToOperator("dFdxFine",    EOpDPdxFine);
+            symbolTable.relateToOperator("dFdyFine",    EOpDPdyFine);
+            symbolTable.relateToOperator("fwidthFine",  EOpFwidthFine);
+            symbolTable.relateToOperator("dFdxCoarse",  EOpDPdxCoarse);
+            symbolTable.relateToOperator("dFdyCoarse",  EOpDPdyCoarse);
+            symbolTable.relateToOperator("fwidthCoarse",EOpFwidthCoarse);
         }
 
         if (profile != EEsProfile && version >= 460) {
@@ -12220,6 +12243,15 @@ void TBuiltIns::identifyBuiltIns(int version, EProfile profile, const SpvVersion
         }
         if (profile != EEsProfile && version >= 450) {
             symbolTable.relateToOperator("EmitMeshTasksEXT", EOpEmitMeshTasksEXT);
+            symbolTable.relateToOperator("dFdx",        EOpDPdx);
+            symbolTable.relateToOperator("dFdy",        EOpDPdy);
+            symbolTable.relateToOperator("fwidth",      EOpFwidth);
+            symbolTable.relateToOperator("dFdxFine",    EOpDPdxFine);
+            symbolTable.relateToOperator("dFdyFine",    EOpDPdyFine);
+            symbolTable.relateToOperator("fwidthFine",  EOpFwidthFine);
+            symbolTable.relateToOperator("dFdxCoarse",  EOpDPdxCoarse);
+            symbolTable.relateToOperator("dFdyCoarse",  EOpDPdyCoarse);
+            symbolTable.relateToOperator("fwidthCoarse",EOpFwidthCoarse);
         }
         break;
 
