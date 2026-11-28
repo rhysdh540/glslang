@@ -3911,6 +3911,15 @@ void TParseContext::builtInOpCheck(const TSourceLoc& loc, const TFunction& fnCan
         profileRequires(loc, ~EEsProfile, 450, E_GL_ARB_shader_texture_image_samples, "textureSamples and imageSamples");
         break;
 
+    case EOpImageAtomicIncWrap:
+    case EOpImageAtomicDecWrap:
+    {
+        TLayoutFormat format = arg0->getType().getQualifier().getFormat();
+        if (format != ElfR32i && format != ElfR32ui && format != ElfR32f)
+            error(loc, "only supported on image with format r32i, r32ui or r32f", fnCandidate.getName().c_str(), "");
+        break;
+    }
+
     case EOpImageAtomicAdd:
     case EOpImageAtomicMin:
     case EOpImageAtomicMax:

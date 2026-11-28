@@ -736,6 +736,8 @@ enum TOperator {
     EOpImageAtomicCompSwap,
     EOpImageAtomicLoad,
     EOpImageAtomicStore,
+    EOpImageAtomicIncWrap,
+    EOpImageAtomicDecWrap,
 
     EOpSubpassLoad,
     EOpSubpassLoadMS,

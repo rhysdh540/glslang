@@ -7987,6 +7987,15 @@ void TBuiltIns::addImageFunctions(TSampler sampler, const TString& typeName, int
         }
     }
 
+    if (profile != EEsProfile && (sampler.type == EbtInt || sampler.type == EbtUint || sampler.type == EbtFloat)) {
+        commonBuiltins.append("uint imageAtomicIncWrap(volatile coherent nontemporal ");
+        commonBuiltins.append(imageParams);
+        commonBuiltins.append(", uint);\n");
+        commonBuiltins.append("uint imageAtomicDecWrap(volatile coherent nontemporal ");
+        commonBuiltins.append(imageParams);
+        commonBuiltins.append(", uint);\n");
+    }
+
     if (sampler.dim == EsdRect || sampler.dim == EsdBuffer || sampler.shadow || sampler.isMultiSample())
         return;
 
@@ -10065,6 +10074,11 @@ void TBuiltIns::identifyBuiltIns(int version, EProfile profile, const SpvVersion
             symbolTable.setFunctionExtensions("imageSize", 1, &E_GL_ARB_shader_image_size);
         }
 
+        if (profile != EEsProfile) {
+            symbolTable.setFunctionExtensions("imageAtomicIncWrap", 1, &E_GL_EXT_shader_image_load_store);
+            symbolTable.setFunctionExtensions("imageAtomicDecWrap", 1, &E_GL_EXT_shader_image_load_store);
+        }
+
         // GL_ARB_shader_storage_buffer_object
         if (profile != EEsProfile && version < 430 ) {
             symbolTable.setFunctionExtensions("atomicAdd", 1, &E_GL_ARB_shader_storage_buffer_object);
@@ -11529,6 +11543,8 @@ void TBuiltIns::identifyBuiltIns(int version, EProfile profile, const SpvVersion
         symbolTable.relateToOperator("imageAtomicCompSwap",     EOpImageAtomicCompSwap);
         symbolTable.relateToOperator("imageAtomicLoad",         EOpImageAtomicLoad);
         symbolTable.relateToOperator("imageAtomicStore",        EOpImageAtomicStore);
+        symbolTable.relateToOperator("imageAtomicIncWrap",      EOpImageAtomicIncWrap);
+        symbolTable.relateToOperator("imageAtomicDecWrap",      EOpImageAtomicDecWrap);
 
         symbolTable.relateToOperator("subpassLoad",             EOpSubpassLoad);
         symbolTable.relateToOperator("subpassLoadMS",           EOpSubpassLoadMS);
