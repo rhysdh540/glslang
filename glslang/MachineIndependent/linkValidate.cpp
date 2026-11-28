@@ -622,6 +622,10 @@ void TIntermediate::mergeModes(TInfoSink& infoSink, TIntermediate& unit)
             error(infoSink, "Contradictory local size specialization ids");
     }
 
+    if ((localSizeVariable && unit.isLocalSizeSet()) || (unit.localSizeVariable && isLocalSizeSet()))
+        error(infoSink, "Contradictory local size: local_size_variable and a fixed local size");
+    MERGE_TRUE(localSizeVariable);
+
     if (numViews == TQualifier::layoutNotSet)
         numViews = unit.numViews;
     else if (unit.numViews != TQualifier::layoutNotSet && numViews != unit.numViews)

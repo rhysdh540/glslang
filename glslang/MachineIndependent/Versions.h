@@ -128,6 +128,7 @@ const char* const E_GL_ARB_texture_gather               = "GL_ARB_texture_gather
 const char* const E_GL_ARB_gpu_shader5                  = "GL_ARB_gpu_shader5";
 const char* const E_GL_ARB_separate_shader_objects      = "GL_ARB_separate_shader_objects";
 const char* const E_GL_ARB_compute_shader               = "GL_ARB_compute_shader";
+const char* const E_GL_ARB_compute_variable_group_size  = "GL_ARB_compute_variable_group_size";
 const char* const E_GL_ARB_tessellation_shader          = "GL_ARB_tessellation_shader";
 const char* const E_GL_ARB_enhanced_layouts             = "GL_ARB_enhanced_layouts";
 const char* const E_GL_ARB_texture_cube_map_array       = "GL_ARB_texture_cube_map_array";

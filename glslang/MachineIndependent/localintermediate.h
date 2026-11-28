@@ -380,6 +380,7 @@ public:
         localSizeSpecId[0] = TQualifier::layoutNotSet;
         localSizeSpecId[1] = TQualifier::layoutNotSet;
         localSizeSpecId[2] = TQualifier::layoutNotSet;
+        localSizeVariable = false;
         numViews = TQualifier::layoutNotSet;
         xfbBuffers.resize(TQualifier::layoutXfbBufferEnd);
         tileShadingRateQCOM[0] = 0;
@@ -697,6 +698,8 @@ public:
         return true;
     }
     int getLocalSizeSpecId(int dim) const { return localSizeSpecId[dim]; }
+    void setLocalSizeVariable() { localSizeVariable = true; }
+    bool isLocalSizeVariable() const { return localSizeVariable; }
     bool isLocalSizeSpecialized() const
     {
         // Return true if any component has been specialized.
@@ -1329,6 +1332,7 @@ protected:
     int numViews;
     bool localSizeNotDefault[3];
     int localSizeSpecId[3];
+    bool localSizeVariable;
     unsigned long long uniqueId;
 
     std::string globalUniformBlockName;

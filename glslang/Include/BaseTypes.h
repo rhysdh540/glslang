@@ -366,6 +366,7 @@ enum TBuiltInVariable {
     // GL_EXT_descriptor_heap
     EbvSamplerHeapEXT,
     EbvResourceHeapEXT,
+    EbvLocalGroupSizeARB,
 
     EbvLast
 };
@@ -425,6 +426,7 @@ __inline const char* GetBuiltInVariableString(TBuiltInVariable v)
     case EbvNone:                 return "";
     case EbvNumWorkGroups:        return "NumWorkGroups";
     case EbvWorkGroupSize:        return "WorkGroupSize";
+    case EbvLocalGroupSizeARB:    return "LocalGroupSizeARB";
     case EbvWorkGroupId:          return "WorkGroupID";
     case EbvLocalInvocationId:    return "LocalInvocationID";
     case EbvGlobalInvocationId:   return "GlobalInvocationID";

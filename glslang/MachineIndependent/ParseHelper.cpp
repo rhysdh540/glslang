@@ -8062,6 +8062,11 @@ void TParseContext::setLayoutQualifier(const TSourceLoc& loc, TPublicType& publi
         }
     }
     if (language == EShLangCompute) {
+        if (id == "local_size_variable") {
+            requireExtensions(loc, 1, &E_GL_ARB_compute_variable_group_size, "local_size_variable");
+            publicType.shaderQualifiers.localSizeVariable = true;
+            return;
+        }
         if (id == "tile_attachmentqcom") {
             requireExtensions(loc, 1, &E_GL_QCOM_tile_shading, "tile shading QCOM");
             publicType.qualifier.layoutTileAttachmentQCOM = true;
@@ -9237,6 +9242,8 @@ void TParseContext::checkNoShaderLayouts(const TSourceLoc& loc, const TShaderQua
         if (shaderQualifiers.localSizeSpecId[i] != TQualifier::layoutNotSet)
             error(loc, message, "local_size id", "");
     }
+    if (shaderQualifiers.localSizeVariable)
+        error(loc, message, "local_size_variable", "");
     if (shaderQualifiers.vertices != TQualifier::layoutNotSet) {
         if (language == EShLangGeometry || language == EShLangMesh)
             error(loc, message, "max_vertices", "");
@@ -12678,8 +12685,24 @@ void TParseContext::updateStandaloneQualifierDefaults(const TSourceLoc& loc, con
             error(loc, "can only apply to 'in'", "point_mode", "");
     }
 
+    if (publicType.shaderQualifiers.localSizeVariable) {
+        if (publicType.qualifier.storage != EvqVaryingIn)
+            error(loc, "can only apply to 'in'", "local_size_variable", "");
+        else {
+            bool fixed = intermediate.isLocalSizeSet() || intermediate.isLocalSizeSpecialized();
+            for (int i = 0; i < 3; ++i)
+                fixed = fixed || publicType.shaderQualifiers.localSizeNotDefault[i] ||
+                        publicType.shaderQualifiers.localSizeSpecId[i] != TQualifier::layoutNotSet;
+            if (fixed)
+                error(loc, "cannot be declared with a fixed local size", "local_size_variable", "");
+            else
+                intermediate.setLocalSizeVariable();
+        }
+    }
     for (int i = 0; i < 3; ++i) {
-        if (publicType.shaderQualifiers.localSizeNotDefault[i]) {
+        if (publicType.shaderQualifiers.localSizeNotDefault[i] && intermediate.isLocalSizeVariable())
+            error(loc, "cannot be declared with local_size_variable", "local_size", "");
+        else if (publicType.shaderQualifiers.localSizeNotDefault[i]) {
             if (publicType.qualifier.storage == EvqVaryingIn) {
                 if (! intermediate.setLocalSize(i, publicType.shaderQualifiers.localSize[i]))
                     error(loc, "cannot change previously set size", "local_size", "");

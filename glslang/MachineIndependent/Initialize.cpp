@@ -6247,6 +6247,12 @@ void TBuiltIns::initialize(int version, EProfile profile, const SpvVersion& spvV
             "\n");
     }
 
+    if (profile != EEsProfile && version >= 420) {
+        stageBuiltins[EShLangCompute].append(
+            "in highp uvec3 gl_LocalGroupSizeARB;"
+            "\n");
+    }
+
     if ((profile != EEsProfile && version >= 140) ||
         (profile == EEsProfile && version >= 310)) {
         stageBuiltins[EShLangCompute].append(
@@ -10386,6 +10392,11 @@ void TBuiltIns::identifyBuiltIns(int version, EProfile profile, const SpvVersion
         BuiltInVariable("gl_LocalInvocationIndex",  EbvLocalInvocationIndex, symbolTable);
         BuiltInVariable("gl_DeviceIndex",           EbvDeviceIndex,          symbolTable);
         BuiltInVariable("gl_ViewIndex",             EbvViewIndex,            symbolTable);
+
+        if (profile != EEsProfile && version >= 420) {
+            BuiltInVariable("gl_LocalGroupSizeARB", EbvLocalGroupSizeARB, symbolTable);
+            symbolTable.setVariableExtensions("gl_LocalGroupSizeARB", 1, &E_GL_ARB_compute_variable_group_size);
+        }
 
         if ((profile != EEsProfile && version >= 140) ||
             (profile == EEsProfile && version >= 310)) {
