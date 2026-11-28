@@ -6363,6 +6363,7 @@ void TBuiltIns::initialize(int version, EProfile profile, const SpvVersion& spvV
             "in highp int gl_DeviceIndex;"     // GL_EXT_device_group
             "in int gl_DrawIDARB;"             // GL_ARB_shader_draw_parameters
             "in int gl_ViewIndex;"             // GL_EXT_multiview
+            "in highp uint gl_ViewID_OVR;"
             "\n");
 
         stageBuiltins[EShLangTask].append(
@@ -6576,7 +6577,7 @@ void TBuiltIns::initialize(int version, EProfile profile, const SpvVersion& spvV
             "\n");
     }
 
-    if (version >= 300 /* both ES and non-ES */) {
+    if (version >= 300 /* both ES and non-ES */ || (profile != EEsProfile && version >= 130)) {
         stageBuiltins[EShLangVertex].append(
             "in highp uint gl_ViewID_OVR;"     // GL_OVR_multiview, GL_OVR_multiview2
             "\n");
@@ -7119,7 +7120,7 @@ void TBuiltIns::initialize(int version, EProfile profile, const SpvVersion& spvV
             "\n");
     }
 
-    if (version >= 300 /* both ES and non-ES */) {
+    if (version >= 300 /* both ES and non-ES */ || (profile != EEsProfile && version >= 130)) {
         stageBuiltins[EShLangFragment].append(
             "flat in highp uint gl_ViewID_OVR;"     // GL_OVR_multiview, GL_OVR_multiview2
             "\n");
@@ -9422,7 +9423,7 @@ void TBuiltIns::identifyBuiltIns(int version, EProfile profile, const SpvVersion
             symbolTable.setFunctionExtensions("imageAtomicCompSwap", 1, &E_GL_OES_shader_image_atomic);
         }
 
-        if (version >= 300 /* both ES and non-ES */) {
+        if (version >= 300 /* both ES and non-ES */ || (profile != EEsProfile && version >= 130)) {
             symbolTable.setVariableExtensions("gl_ViewID_OVR", Num_OVR_multiview_EXTs, OVR_multiview_EXTs);
             BuiltInVariable("gl_ViewID_OVR", EbvViewIndex, symbolTable);
         }
@@ -10125,7 +10126,7 @@ void TBuiltIns::identifyBuiltIns(int version, EProfile profile, const SpvVersion
         BuiltInVariable("gl_DeviceIndex", EbvDeviceIndex, symbolTable);
         symbolTable.setVariableExtensions("gl_ViewIndex", 1, &E_GL_EXT_multiview);
         BuiltInVariable("gl_ViewIndex", EbvViewIndex, symbolTable);
-        if (version >= 300 /* both ES and non-ES */) {
+        if (version >= 300 /* both ES and non-ES */ || (profile != EEsProfile && version >= 130)) {
             symbolTable.setVariableExtensions("gl_ViewID_OVR", Num_OVR_multiview_EXTs, OVR_multiview_EXTs);
             BuiltInVariable("gl_ViewID_OVR", EbvViewIndex, symbolTable);
         }
@@ -11121,6 +11122,8 @@ void TBuiltIns::identifyBuiltIns(int version, EProfile profile, const SpvVersion
             // GL_EXT_multiview
             BuiltInVariable("gl_ViewIndex", EbvViewIndex, symbolTable);
             symbolTable.setVariableExtensions("gl_ViewIndex", 1, &E_GL_EXT_multiview);
+            BuiltInVariable("gl_ViewID_OVR", EbvViewIndex, symbolTable);
+            symbolTable.setVariableExtensions("gl_ViewID_OVR", Num_OVR_multiview_EXTs, OVR_multiview_EXTs);
 
             // GL_ARB_shader_ballot
             symbolTable.setVariableExtensions("gl_SubGroupSizeARB",       1, &E_GL_ARB_shader_ballot);

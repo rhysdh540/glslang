@@ -8104,7 +8104,7 @@ void TParseContext::setLayoutQualifier(const TSourceLoc& loc, TPublicType& publi
     bool nonLiteral = false;
     if (constUnion) {
         value = constUnion->getConstArray()[0].getIConst();
-        if (! constUnion->isLiteral()) {
+        if (! constUnion->isLiteral() && id != "num_views") {
             requireProfile(loc, ECoreProfile | ECompatibilityProfile, nonLiteralFeature);
             profileRequires(loc, ECoreProfile | ECompatibilityProfile, 440, E_GL_ARB_enhanced_layouts, nonLiteralFeature);
         }
@@ -8274,8 +8274,10 @@ void TParseContext::setLayoutQualifier(const TSourceLoc& loc, TPublicType& publi
     if (id == "num_views") {
         requireExtensions(loc, Num_OVR_multiview_EXTs, OVR_multiview_EXTs, "num_views");
         publicType.shaderQualifiers.numViews = value;
-        if (nonLiteral)
+        if (isEsProfile() && (nonLiteral || ! constUnion->isLiteral()))
             error(loc, "needs a literal integer", "num_views", "");
+        if (value <= 0)
+            error(loc, "must be greater than zero", "num_views", "");
         return;
     }
     if (language == EShLangVertex ||
@@ -12660,6 +12662,14 @@ void TParseContext::updateStandaloneQualifierDefaults(const TSourceLoc& loc, con
                 error(loc, "cannot change previously set vertex order", TQualifier::getVertexOrderString(publicType.shaderQualifiers.order), "");
         } else
             error(loc, "can only apply to 'in'", TQualifier::getVertexOrderString(publicType.shaderQualifiers.order), "");
+    }
+    if (publicType.shaderQualifiers.numViews != TQualifier::layoutNotSet) {
+        if (publicType.qualifier.storage != EvqVaryingIn)
+            error(loc, "can only apply to 'in'", "num_views", "");
+        else if (language != EShLangVertex && language != EShLangMesh)
+            error(loc, "can only apply to a vertex or mesh shader", "num_views", "");
+        else if (! intermediate.setNumViews(publicType.shaderQualifiers.numViews))
+            error(loc, "cannot change previously set layout value", "num_views", "");
     }
     if (publicType.shaderQualifiers.pointMode) {
         if (publicType.qualifier.storage == EvqVaryingIn)

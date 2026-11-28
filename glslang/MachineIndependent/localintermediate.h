@@ -380,6 +380,7 @@ public:
         localSizeSpecId[0] = TQualifier::layoutNotSet;
         localSizeSpecId[1] = TQualifier::layoutNotSet;
         localSizeSpecId[2] = TQualifier::layoutNotSet;
+        numViews = TQualifier::layoutNotSet;
         xfbBuffers.resize(TQualifier::layoutXfbBufferEnd);
         tileShadingRateQCOM[0] = 0;
         tileShadingRateQCOM[1] = 0;
@@ -675,6 +676,14 @@ public:
         return true;
     }
     unsigned int getLocalSize(int dim) const { return localSize[dim]; }
+    bool setNumViews(int views)
+    {
+        if (numViews != TQualifier::layoutNotSet)
+            return views == numViews;
+        numViews = views;
+        return true;
+    }
+    int getNumViews() const { return numViews; }
     bool isLocalSizeSet() const
     {
         // Return true if any component has been set (i.e. any component is not default).
@@ -1317,6 +1326,7 @@ protected:
     bool depthReplacing;
     bool stencilReplacing;
     int localSize[3];
+    int numViews;
     bool localSizeNotDefault[3];
     int localSizeSpecId[3];
     unsigned long long uniqueId;

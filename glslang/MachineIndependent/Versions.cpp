@@ -767,7 +767,7 @@ void TParseVersions::getPreamble(std::string& preamble)
         preamble += "#define GL_EXT_texture_offset_non_const 1\n";
     }
 
-    if (version >= 300 /* both ES and non-ES */) {
+    if (version >= 300 /* both ES and non-ES */ || (!isEsProfile() && version >= 130)) {
         preamble +=
             "#define GL_OVR_multiview 1\n"
             "#define GL_OVR_multiview2 1\n"

@@ -622,6 +622,11 @@ void TIntermediate::mergeModes(TInfoSink& infoSink, TIntermediate& unit)
             error(infoSink, "Contradictory local size specialization ids");
     }
 
+    if (numViews == TQualifier::layoutNotSet)
+        numViews = unit.numViews;
+    else if (unit.numViews != TQualifier::layoutNotSet && numViews != unit.numViews)
+        error(infoSink, "Contradictory num_views");
+
     MERGE_TRUE(earlyFragmentTests);
     MERGE_TRUE(postDepthCoverage);
     MERGE_TRUE(nonCoherentColorAttachmentReadEXT);
