@@ -8138,6 +8138,8 @@ void TParseContext::setLayoutQualifier(const TSourceLoc& loc, TPublicType& publi
     const char* feature = "layout-id value";
     const char* nonLiteralFeature = "non-literal layout-id value";
 
+    std::transform(id.begin(), id.end(), id.begin(), ::tolower);
+
     if (id != "heap_offset" && !node->getQualifier().isConstant())
         error(loc, "constant expression required", "", "");
 
@@ -8161,8 +8163,6 @@ void TParseContext::setLayoutQualifier(const TSourceLoc& loc, TPublicType& publi
         error(loc, "cannot be negative", feature, "");
         return;
     }
-
-    std::transform(id.begin(), id.end(), id.begin(), ::tolower);
 
     if (id == "offset") {
         // "offset" can be for either
