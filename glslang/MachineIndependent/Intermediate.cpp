@@ -984,8 +984,11 @@ TIntermTyped* TIntermediate::addConversion(TOperator op, const TType& type, TInt
             // types must match to assign a reference
             if (type == node->getType())
                 return node;
-            else
-                return nullptr;
+            if (type.isNvVoidPointer() && node->getType().isNvPointer() && !node->isArray() && !type.isArray()) {
+                TIntermTyped* address = addBuiltInFunctionCall(node->getLoc(), EOpConvPtrToUint64, true, node, TType(EbtUint64));
+                return addBuiltInFunctionCall(node->getLoc(), EOpConvUint64ToPtr, true, address, type);
+            }
+            return nullptr;
         }
 
         if (type.getBasicType() == node->getType().getBasicType())

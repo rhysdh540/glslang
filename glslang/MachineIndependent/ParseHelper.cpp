@@ -1355,7 +1355,10 @@ TIntermTyped* TParseContext::handleTypeCast(const TSourceLoc& loc, TType *castTy
         error(loc, "a pointer is cast only to a pointer or a 64-bit integer", "typecast", "");
         return base;
     }
-    requireExtensions(loc, 1, &E_GL_NV_explicit_typecast, "explicit typecast");
+    const char* const casts[] = { E_GL_NV_explicit_typecast, E_GL_NV_shader_buffer_load };
+    requireExtensions(loc, 2, casts, "explicit typecast");
+    if (castType->isStruct() && !castType->isArray() && *castType == base->getType())
+        return base;
     if (castType->isScalar() || castType->isVector() || castType->isMatrix() || castType->isReference()) {
         if (base->getAsAggregate() && !base->getAsAggregate()->getSequence().empty() ) {
             warn(loc, "typecast is unary operator and takes only a single expression","","");
@@ -9467,6 +9470,11 @@ const TFunction* TParseContext::findFunctionExact(const TSourceLoc& loc, const T
 }
 
 // Function finding algorithm for desktop versions 120 through 330.
+static bool nvVoided(const TType& from, const TType& to)
+{
+    return to.isNvVoidPointer() && from.isNvPointer() && !from.isArray() && !to.isArray();
+}
+
 const TFunction* TParseContext::findFunction120(const TSourceLoc& loc, const TFunction& call, bool& builtIn)
 {
     // first, look for an exact match
@@ -9499,6 +9507,17 @@ const TFunction* TParseContext::findFunction120(const TSourceLoc& loc, const TFu
             // same types is easy
             if (*function[i].type == *call[i].type)
                 continue;
+
+            if (function[i].type->isNvPointer() || call[i].type->isNvPointer()) {
+                const TType& param = *function[i].type;
+                const TType& arg = *call[i].type;
+                if ((param.getQualifier().isParamInput() && !nvVoided(arg, param)) ||
+                    (param.getQualifier().isParamOutput() && !nvVoided(param, arg)))
+                    possibleMatch = false;
+                if (!possibleMatch)
+                    break;
+                continue;
+            }
 
             // We have a mismatch in type, see if it is implicitly convertible
 
@@ -9592,6 +9611,8 @@ const TFunction* TParseContext::findFunction400(const TSourceLoc& loc, const TFu
     const auto convertible = [this,builtIn](const TType& from, const TType& to, TOperator op, int param) -> bool {
         if (from == to)
             return true;
+        if (from.isNvPointer() || to.isNvPointer())
+            return nvVoided(from, to);
         if (from.coopMatParameterOK(to))
             return true;
         if (from.tensorParameterOK(to))
@@ -9712,6 +9733,8 @@ const TFunction* TParseContext::findFunctionExplicitTypes(const TSourceLoc& loc,
     const auto convertible = [this,builtIn](const TType& from, const TType& to, TOperator op, int param) -> bool {
         if (from == to)
             return true;
+        if (from.isNvPointer() || to.isNvPointer())
+            return nvVoided(from, to);
         if (from.coopMatParameterOK(to))
             return true;
         if (from.tensorParameterOK(to))
