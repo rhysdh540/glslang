@@ -1072,6 +1072,13 @@ enum TOperator {
     // GL_EXT_ray_tracing_position_fetch
     EOpRayQueryGetIntersectionTriangleVertexPositionsEXT,
 
+    EOpRayQueryGetIntersectionPrimitiveDataRDH,
+    EOpRayQueryGetIntersectionInstanceCountRDH,
+    EOpRayQueryGetIntersectionInstanceCustomIndexAtRDH,
+    EOpRayQueryGetIntersectionInstanceIdAtRDH,
+    EOpRayQueryGetIntersectionCurveParameterRDH,
+    EOpRayQueryInitializeWithTimeRDH,
+
     // Shader tile image ops
     EOpStencilAttachmentReadEXT, // Fragment only
     EOpDepthAttachmentReadEXT, // Fragment only

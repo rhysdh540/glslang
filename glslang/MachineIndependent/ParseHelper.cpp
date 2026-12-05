@@ -8323,6 +8323,13 @@ void TParseContext::setLayoutQualifier(const TSourceLoc& loc, TPublicType& publi
             error(loc, "must be greater than zero", "num_views", "");
         return;
     }
+    if (id == "max_instance_levelsrdh") {
+        requireExtensions(loc, 1, &E_GL_RDH_ray_tracing, "max_instance_levelsRDH");
+        publicType.shaderQualifiers.maxInstanceLevels = value;
+        if (value < 1 || value > 15)
+            error(loc, "must be from 1 to 15", "max_instance_levelsRDH", "");
+        return;
+    }
     if (language == EShLangVertex ||
         language == EShLangTessControl ||
         language == EShLangTessEvaluation ||
@@ -9310,6 +9317,8 @@ void TParseContext::checkNoShaderLayouts(const TSourceLoc& loc, const TShaderQua
         error(loc, message, "blend equation", "");
     if (shaderQualifiers.numViews != TQualifier::layoutNotSet)
         error(loc, message, "num_views", "");
+    if (shaderQualifiers.maxInstanceLevels != TQualifier::layoutNotSet)
+        error(loc, message, "max_instance_levelsRDH", "");
     if (shaderQualifiers.interlockOrdering != EioNone)
         error(loc, message, TQualifier::getInterlockOrderingString(shaderQualifiers.interlockOrdering), "");
     if (shaderQualifiers.layoutPrimitiveCulling)
@@ -12715,6 +12724,12 @@ void TParseContext::updateStandaloneQualifierDefaults(const TSourceLoc& loc, con
             error(loc, "can only apply to a vertex or mesh shader", "num_views", "");
         else if (! intermediate.setNumViews(publicType.shaderQualifiers.numViews))
             error(loc, "cannot change previously set layout value", "num_views", "");
+    }
+    if (publicType.shaderQualifiers.maxInstanceLevels != TQualifier::layoutNotSet) {
+        if (publicType.qualifier.storage != EvqVaryingIn)
+            error(loc, "can only apply to 'in'", "max_instance_levelsRDH", "");
+        else if (! intermediate.setMaxInstanceLevels(publicType.shaderQualifiers.maxInstanceLevels))
+            error(loc, "cannot change previously set layout value", "max_instance_levelsRDH", "");
     }
     if (publicType.shaderQualifiers.pointMode) {
         if (publicType.qualifier.storage == EvqVaryingIn)

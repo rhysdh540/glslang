@@ -382,6 +382,7 @@ public:
         localSizeSpecId[2] = TQualifier::layoutNotSet;
         localSizeVariable = false;
         numViews = TQualifier::layoutNotSet;
+        maxInstanceLevels = TQualifier::layoutNotSet;
         xfbBuffers.resize(TQualifier::layoutXfbBufferEnd);
         tileShadingRateQCOM[0] = 0;
         tileShadingRateQCOM[1] = 0;
@@ -685,6 +686,14 @@ public:
         return true;
     }
     int getNumViews() const { return numViews; }
+    bool setMaxInstanceLevels(int levels)
+    {
+        if (maxInstanceLevels != TQualifier::layoutNotSet)
+            return levels == maxInstanceLevels;
+        maxInstanceLevels = levels;
+        return true;
+    }
+    int getMaxInstanceLevels() const { return maxInstanceLevels; }
     bool isLocalSizeSet(int dim) const { return localSizeNotDefault[dim]; }
     bool isLocalSizeSet() const
     {
@@ -1331,6 +1340,7 @@ protected:
     bool stencilReplacing;
     int localSize[3];
     int numViews;
+    int maxInstanceLevels;
     bool localSizeNotDefault[3];
     int localSizeSpecId[3];
     bool localSizeVariable;

@@ -1398,6 +1398,7 @@ struct TShaderQualifiers {
     TLayoutStencil layoutStencil;
     bool blendEquation;       // true if any blend equation was specified
     int numViews;             // multiview extenstions
+    int maxInstanceLevels;
     TInterlockOrdering interlockOrdering;
     bool layoutOverrideCoverage;        // true if layout override_coverage set
     bool layoutDerivativeGroupQuads;    // true if a derivative_group_quads* layout is set
@@ -1441,6 +1442,7 @@ struct TShaderQualifiers {
         layoutStencil = ElsNone;
         blendEquation = false;
         numViews = TQualifier::layoutNotSet;
+        maxInstanceLevels = TQualifier::layoutNotSet;
         layoutOverrideCoverage      = false;
         layoutDerivativeGroupQuads  = false;
         layoutDerivativeGroupLinear = false;
@@ -1512,6 +1514,8 @@ struct TShaderQualifiers {
             blendEquation = src.blendEquation;
         if (src.numViews != TQualifier::layoutNotSet)
             numViews = src.numViews;
+        if (src.maxInstanceLevels != TQualifier::layoutNotSet)
+            maxInstanceLevels = src.maxInstanceLevels;
         if (src.layoutOverrideCoverage)
             layoutOverrideCoverage = src.layoutOverrideCoverage;
         if (src.layoutDerivativeGroupQuads)

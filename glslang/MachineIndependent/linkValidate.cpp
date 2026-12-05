@@ -637,6 +637,11 @@ void TIntermediate::mergeModes(TInfoSink& infoSink, TIntermediate& unit)
     else if (unit.numViews != TQualifier::layoutNotSet && numViews != unit.numViews)
         error(infoSink, "Contradictory num_views");
 
+    if (maxInstanceLevels == TQualifier::layoutNotSet)
+        maxInstanceLevels = unit.maxInstanceLevels;
+    else if (unit.maxInstanceLevels != TQualifier::layoutNotSet && maxInstanceLevels != unit.maxInstanceLevels)
+        error(infoSink, "Contradictory max_instance_levelsRDH");
+
     MERGE_TRUE(earlyFragmentTests);
     MERGE_TRUE(postDepthCoverage);
     MERGE_TRUE(nonCoherentColorAttachmentReadEXT);

@@ -5762,6 +5762,12 @@ void TBuiltIns::initialize(int version, EProfile profile, const SpvVersion& spvV
             "mat4x3 rayQueryGetIntersectionObjectToWorldEXT(rayQueryEXT, bool);"
             "mat4x3 rayQueryGetIntersectionWorldToObjectEXT(rayQueryEXT, bool);"
             "void rayQueryGetIntersectionTriangleVertexPositionsEXT(rayQueryEXT, bool, out vec3[3]);"
+            "uint rayQueryGetIntersectionPrimitiveDataRDH(rayQueryEXT, bool, uint);"
+            "int rayQueryGetIntersectionInstanceCountRDH(rayQueryEXT, bool);"
+            "int rayQueryGetIntersectionInstanceCustomIndexAtRDH(rayQueryEXT, bool, int);"
+            "int rayQueryGetIntersectionInstanceIdAtRDH(rayQueryEXT, bool, int);"
+            "float rayQueryGetIntersectionCurveParameterRDH(rayQueryEXT, bool);"
+            "void rayQueryInitializeWithTimeRDH(rayQueryEXT, accelerationStructureEXT, uint, uint, vec3, float, vec3, float, float);"
             "int rayQueryGetIntersectionClusterIdNV(rayQueryEXT, bool);"
             "vec3 rayQueryGetIntersectionSpherePositionNV(rayQueryEXT, bool);"
             "float rayQueryGetIntersectionSphereRadiusNV(rayQueryEXT, bool);"
@@ -7319,6 +7325,7 @@ void TBuiltIns::initialize(int version, EProfile profile, const SpvVersion& spvV
             "const uint gl_RayFlagsSkipTrianglesEXT = 256U;"
             "const uint gl_RayFlagsSkipBuiltinPrimitivesNV = 256U;"
             "const uint gl_RayFlagsSkipAABBEXT = 512U;"
+            "const uint gl_RayFlagsSkipCurvesRDH = 2048U;"
             "const uint gl_RayFlagsForceOpacityMicromap2StateEXT = 1024U;"
             "const bool gl_EnableOpacityMicromapEXT = false;"
             "const uint gl_HitKindFrontFacingTriangleEXT = 254U;"
@@ -7336,6 +7343,8 @@ void TBuiltIns::initialize(int version, EProfile profile, const SpvVersion& spvV
             "const uint gl_RayQueryCommittedIntersectionGeneratedEXT = 2U;"
             "const uint gl_RayQueryCandidateIntersectionTriangleEXT = 0U;"
             "const uint gl_RayQueryCandidateIntersectionAABBEXT = 1U;"
+            "const uint gl_RayQueryCandidateIntersectionCurveRDH = 2U;"
+            "const uint gl_RayQueryCommittedIntersectionCurveRDH = 3U;"
             "\n";
 
         const char *rayGenDecls =
@@ -9778,6 +9787,15 @@ void TBuiltIns::identifyBuiltIns(int version, EProfile profile, const SpvVersion
             symbolTable.setFunctionExtensions("rayQueryGetWorldRayOriginEXT",                                     1, &E_GL_EXT_ray_query);
             symbolTable.setFunctionExtensions("rayQueryGetWorldRayDirectionEXT",                                  1, &E_GL_EXT_ray_query);
             symbolTable.setFunctionExtensions("rayQueryGetIntersectionTriangleVertexPositionsEXT",                1, &E_GL_EXT_ray_tracing_position_fetch);
+            symbolTable.setFunctionExtensions("rayQueryGetIntersectionPrimitiveDataRDH",                          1, &E_GL_RDH_ray_tracing);
+            symbolTable.setFunctionExtensions("rayQueryGetIntersectionInstanceCountRDH",                          1, &E_GL_RDH_ray_tracing);
+            symbolTable.setFunctionExtensions("rayQueryGetIntersectionInstanceCustomIndexAtRDH",                  1, &E_GL_RDH_ray_tracing);
+            symbolTable.setFunctionExtensions("rayQueryGetIntersectionInstanceIdAtRDH",                           1, &E_GL_RDH_ray_tracing);
+            symbolTable.setFunctionExtensions("rayQueryGetIntersectionCurveParameterRDH",                         1, &E_GL_RDH_ray_tracing);
+            symbolTable.setFunctionExtensions("rayQueryInitializeWithTimeRDH",                                    1, &E_GL_RDH_ray_tracing);
+            symbolTable.setVariableExtensions("gl_RayFlagsSkipCurvesRDH",                       1, &E_GL_RDH_ray_tracing);
+            symbolTable.setVariableExtensions("gl_RayQueryCandidateIntersectionCurveRDH",       1, &E_GL_RDH_ray_tracing);
+            symbolTable.setVariableExtensions("gl_RayQueryCommittedIntersectionCurveRDH",       1, &E_GL_RDH_ray_tracing);
             symbolTable.setFunctionExtensions("rayQueryGetIntersectionClusterIdNV",                               1, &E_GL_NV_cluster_acceleration_structure);
             symbolTable.setFunctionExtensions("rayQueryGetIntersectionSpherePositionNV",                          1, &E_GL_NV_linear_swept_spheres);
             symbolTable.setFunctionExtensions("rayQueryGetIntersectionSphereRadiusNV",                            1, &E_GL_NV_linear_swept_spheres);
@@ -12014,6 +12032,12 @@ void TBuiltIns::identifyBuiltIns(int version, EProfile profile, const SpvVersion
             symbolTable.relateToOperator("rayQueryGetIntersectionObjectToWorldEXT",                           EOpRayQueryGetIntersectionObjectToWorld);
             symbolTable.relateToOperator("rayQueryGetIntersectionWorldToObjectEXT",                           EOpRayQueryGetIntersectionWorldToObject);
             symbolTable.relateToOperator("rayQueryGetIntersectionTriangleVertexPositionsEXT",                 EOpRayQueryGetIntersectionTriangleVertexPositionsEXT);
+            symbolTable.relateToOperator("rayQueryGetIntersectionPrimitiveDataRDH",                           EOpRayQueryGetIntersectionPrimitiveDataRDH);
+            symbolTable.relateToOperator("rayQueryGetIntersectionInstanceCountRDH",                           EOpRayQueryGetIntersectionInstanceCountRDH);
+            symbolTable.relateToOperator("rayQueryGetIntersectionInstanceCustomIndexAtRDH",                   EOpRayQueryGetIntersectionInstanceCustomIndexAtRDH);
+            symbolTable.relateToOperator("rayQueryGetIntersectionInstanceIdAtRDH",                            EOpRayQueryGetIntersectionInstanceIdAtRDH);
+            symbolTable.relateToOperator("rayQueryGetIntersectionCurveParameterRDH",                          EOpRayQueryGetIntersectionCurveParameterRDH);
+            symbolTable.relateToOperator("rayQueryInitializeWithTimeRDH",                                     EOpRayQueryInitializeWithTimeRDH);
             symbolTable.relateToOperator("rayQueryGetIntersectionClusterIdNV",                                EOpRayQueryGetIntersectionClusterIdNV);
             symbolTable.relateToOperator("rayQueryGetIntersectionSpherePositionNV",                           EOpRayQueryGetIntersectionSpherePositionNV);
             symbolTable.relateToOperator("rayQueryGetIntersectionSphereRadiusNV",                             EOpRayQueryGetIntersectionSphereRadiusNV);
