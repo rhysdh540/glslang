@@ -6522,7 +6522,7 @@ void TBuiltIns::initialize(int version, EProfile profile, const SpvVersion& spvV
                 "in int gl_InstanceID;"
                 );
 
-        if (version >= 440) {
+        if (version >= 140) {
             stageBuiltins[EShLangVertex].append(
                 "in int gl_BaseVertexARB;"
                 "in int gl_BaseInstanceARB;"
@@ -9310,7 +9310,7 @@ void TBuiltIns::identifyBuiltIns(int version, EProfile profile, const SpvVersion
         }
 
         if (profile != EEsProfile) {
-            if (version >= 440) {
+            if (version >= 140) {
                 symbolTable.setVariableExtensions("gl_BaseVertexARB",   1, &E_GL_ARB_shader_draw_parameters);
                 symbolTable.setVariableExtensions("gl_BaseInstanceARB", 1, &E_GL_ARB_shader_draw_parameters);
                 symbolTable.setVariableExtensions("gl_DrawIDARB",       1, &E_GL_ARB_shader_draw_parameters);
