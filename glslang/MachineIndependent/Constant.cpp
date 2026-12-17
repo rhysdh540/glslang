@@ -1018,6 +1018,9 @@ TIntermTyped* TIntermediate::fold(TIntermAggregate* aggrNode)
     case EOpMix:
     case EOpMod:
     case EOpClamp:
+    case EOpMin3:
+    case EOpMax3:
+    case EOpMid3:
     case EOpLessThan:
     case EOpGreaterThan:
     case EOpLessThanEqual:
@@ -1228,6 +1231,23 @@ TIntermTyped* TIntermediate::fold(TIntermAggregate* aggrNode)
                 default: assert(false && "Default missing");
                 }
                 break;
+            case EOpMin3:
+            case EOpMax3:
+            case EOpMid3:
+            {
+                const TConstUnion& a = childConstUnions[0][arg0comp];
+                const TConstUnion& b = childConstUnions[1][arg1comp];
+                const TConstUnion& c = childConstUnions[2][arg2comp];
+                const TConstUnion& lo = b < a ? b : a;
+                const TConstUnion& hi = b < a ? a : b;
+                if (aggrNode->getOp() == EOpMin3)
+                    newConstArray[comp] = c < lo ? c : lo;
+                else if (aggrNode->getOp() == EOpMax3)
+                    newConstArray[comp] = hi < c ? c : hi;
+                else
+                    newConstArray[comp] = c < lo ? lo : (hi < c ? hi : c);
+                break;
+            }
             case EOpLessThan:
                 newConstArray[comp].setBConst(childConstUnions[0][arg0comp] < childConstUnions[1][arg1comp]);
                 break;
