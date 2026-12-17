@@ -11945,6 +11945,15 @@ TIntermNode* TParseContext::declareBlock(const TSourceLoc& loc, TTypeList& typeL
         TQualifier newMemberQualification = defaultQualification;
         mergeQualifiers(memberLoc, newMemberQualification, memberQualifier, false);
         memberQualifier = newMemberQualification;
+
+        const TType& memberType = *typeList[member].type;
+        if (currentBlockQualifier.storage == EvqVaryingIn && language == EShLangFragment && !memberQualifier.flat &&
+            !memberQualifier.isExplicitInterpolation() && !memberQualifier.isPervertexNV() &&
+            !memberQualifier.isPervertexEXT() && !memberQualifier.perPrimitiveNV &&
+            (memberType.containsBasicType(EbtInt) || memberType.containsBasicType(EbtUint) ||
+             memberType.contains16BitInt() || memberType.contains8BitInt() || memberType.contains64BitInt() ||
+             memberType.containsDouble()))
+            error(memberLoc, "must be qualified as flat", memberType.getFieldName().c_str(), "in");
     }
 
     layoutMemberLocationArrayCheck(loc, memberWithLocation, arraySizes);
