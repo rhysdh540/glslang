@@ -11625,8 +11625,7 @@ void TBuiltIns::identifyBuiltIns(int version, EProfile profile, const SpvVersion
         if (spvVersion.spv == 0 && IncludeLegacy(version, profile, spvVersion))
             symbolTable.relateToOperator("ftransform", EOpFtransform);
 
-        if (spvVersion.spv == 0 && (IncludeLegacy(version, profile, spvVersion) ||
-            (profile == EEsProfile && version == 100))) {
+        if (spvVersion.spv == 0 && (profile != EEsProfile || version == 100)) {
 
             symbolTable.relateToOperator("texture1D",                EOpTexture);
             symbolTable.relateToOperator("texture1DGradARB",         EOpTextureGrad);
