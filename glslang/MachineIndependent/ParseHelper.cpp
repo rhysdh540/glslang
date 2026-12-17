@@ -2940,8 +2940,10 @@ TIntermTyped* TParseContext::handleLengthMethod(const TSourceLoc& loc, TFunction
                     else if (isRuntimeLength(*intermNode->getAsTyped())) {
                         // Create a unary op and let the back end handle it
                         return intermediate.addBuiltInFunctionCall(loc, EOpArrayLength, true, intermNode, function->getType());
-                    } else
+                    } else if (isEsProfile() || (version < 430 && !extensionTurnedOn(E_GL_ARB_shader_storage_buffer_object)))
                         error(loc, "", function->getName().c_str(), "array must be declared with a size before using this method");
+                    else
+                        return intermediate.addBuiltInFunctionCall(loc, EOpArrayLength, true, intermNode, function->getType());
                 }
             } else if (type.getOuterArrayNode()) {
                 // If the array's outer size is specified by an intermediate node, it means the array's length
