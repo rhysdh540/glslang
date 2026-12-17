@@ -7743,7 +7743,7 @@ void TBuiltIns::addQueryFunctions(TSampler sampler, const TString& typeName, int
 
     // GL_ARB_shader_texture_image_samples
     // TODO: spec issue? there are no memory qualifiers; how to query a writeonly/readonly image, etc?
-    if (profile != EEsProfile && version >= 430 && sampler.isMultiSample()) {
+    if (profile != EEsProfile && version >= (sampler.isImage() ? 420 : 150) && sampler.isMultiSample()) {
         commonBuiltins.append("int ");
         if (sampler.isImage())
             commonBuiltins.append("imageSamples(readonly writeonly volatile coherent nontemporal ");
