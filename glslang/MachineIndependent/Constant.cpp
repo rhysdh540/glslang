@@ -42,6 +42,7 @@
 #include <cstdlib>
 #include <climits>
 #include <cstring>
+#include <functional>
 
 namespace {
 
@@ -346,26 +347,32 @@ TIntermTyped* TIntermConstantUnion::fold(TOperator op, const TIntermTyped* right
         break;
 
     case EOpLessThan:
+        newConstArray = TConstUnionArray(1);
         newConstArray[0].setBConst(leftUnionArray[0] < rightUnionArray[0]);
         returnType.shallowCopy(constBool);
         break;
     case EOpGreaterThan:
+        newConstArray = TConstUnionArray(1);
         newConstArray[0].setBConst(leftUnionArray[0] > rightUnionArray[0]);
         returnType.shallowCopy(constBool);
         break;
     case EOpLessThanEqual:
+        newConstArray = TConstUnionArray(1);
         newConstArray[0].setBConst(! (leftUnionArray[0] > rightUnionArray[0]));
         returnType.shallowCopy(constBool);
         break;
     case EOpGreaterThanEqual:
+        newConstArray = TConstUnionArray(1);
         newConstArray[0].setBConst(! (leftUnionArray[0] < rightUnionArray[0]));
         returnType.shallowCopy(constBool);
         break;
     case EOpEqual:
+        newConstArray = TConstUnionArray(1);
         newConstArray[0].setBConst(rightNode->getConstArray() == leftUnionArray);
         returnType.shallowCopy(constBool);
         break;
     case EOpNotEqual:
+        newConstArray = TConstUnionArray(1);
         newConstArray[0].setBConst(rightNode->getConstArray() != leftUnionArray);
         returnType.shallowCopy(constBool);
         break;
@@ -429,6 +436,8 @@ TIntermTyped* TIntermConstantUnion::fold(TOperator op, const TType& returnType) 
     case EOpUnpack16:
     case EOpUnpack8:
     case EOpNormalize:
+    case EOpTranspose:
+    case EOpMatrixInverse:
         componentWise = false;
         resultSize = objectSize;
         break;
@@ -494,11 +503,58 @@ TIntermTyped* TIntermConstantUnion::fold(TOperator op, const TType& returnType) 
     case EOpUnpackSnorm2x16:
     case EOpUnpackUnorm2x16:
     case EOpUnpackHalf2x16:
+        return nullptr;
+
+    case EOpTranspose:
+    {
+        int cols = getType().getMatrixCols(), rows = getType().getMatrixRows();
+        for (int c = 0; c < cols; c++)
+            for (int r = 0; r < rows; r++)
+                newConstArray[r * cols + c].setDConst(unionArray[c * rows + r].getDConst());
+        break;
+    }
 
     case EOpDeterminant:
     case EOpMatrixInverse:
-    case EOpTranspose:
-        return nullptr;
+    {
+        int n = getType().getMatrixCols();
+        std::function<double(int, unsigned, unsigned)> det = [&](int size, unsigned colsLeft, unsigned rowsLeft) {
+            int c = 0;
+            while (!(colsLeft & (1u << c)))
+                c++;
+            if (size == 1) {
+                int r = 0;
+                while (!(rowsLeft & (1u << r)))
+                    r++;
+                return unionArray[c * n + r].getDConst();
+            }
+            double sum = 0;
+            double sign = 1;
+            for (int r = 0; r < n; r++) {
+                if (!(rowsLeft & (1u << r)))
+                    continue;
+                sum += sign * unionArray[c * n + r].getDConst() * det(size - 1, colsLeft & ~(1u << c), rowsLeft & ~(1u << r));
+                sign = -sign;
+            }
+            return sum;
+        };
+        unsigned all = (1u << n) - 1;
+        double d = det(n, all, all);
+        if (op == EOpDeterminant) {
+            newConstArray[0].setDConst(d);
+            break;
+        }
+        if (n == 1) {
+            newConstArray[0].setDConst(1.0 / d);
+            break;
+        }
+        for (int c = 0; c < n; c++)
+            for (int r = 0; r < n; r++) {
+                double minor = det(n - 1, all & ~(1u << r), all & ~(1u << c));
+                newConstArray[c * n + r].setDConst(((r + c) % 2 ? -minor : minor) / d);
+            }
+        break;
+    }
 
     default:
         assert(componentWise);
