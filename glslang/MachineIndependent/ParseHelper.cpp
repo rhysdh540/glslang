@@ -4226,6 +4226,8 @@ void TParseContext::builtInOpCheck(const TSourceLoc& loc, const TFunction& fnCan
                 (*argp)[0]->getAsTyped()->getBasicType() != EbtDouble &&
                 (*argp)[1]->getAsTyped()->getBasicType() != EbtFloat &&
                 (*argp)[1]->getAsTyped()->getBasicType() != EbtDouble &&
+                (*argp)[0]->getAsTyped()->getBasicType() != EbtInt64 &&
+                (*argp)[0]->getAsTyped()->getBasicType() != EbtUint64 &&
                 (*argp)[2]->getAsTyped()->getBasicType() == EbtBool) {
                 requireExtensions(loc, 1, &E_GL_EXT_shader_integer_mix, fnCandidate.getName().c_str());
             }

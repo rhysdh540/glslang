@@ -277,7 +277,8 @@ TIntermTyped* TIntermConstantUnion::fold(TOperator op, const TIntermTyped* right
 
     case EOpMod:
         for (int i = 0; i < newComps; i++) {
-            if (rightUnionArray[i] == 0)
+            if (getType().getBasicType() == EbtInt64 || getType().getBasicType() == EbtUint64
+                    ? rightUnionArray[i].getU64Const() == 0 : rightUnionArray[i] == 0)
                 newConstArray[i] = leftUnionArray[i];
             else {
                 switch (getType().getBasicType()) {
@@ -1267,13 +1268,13 @@ TIntermTyped* TIntermediate::fold(TIntermAggregate* aggrNode)
                 newConstArray[comp].setBConst(childConstUnions[0][arg0comp] != childConstUnions[1][arg1comp]);
                 break;
             case EOpMix:
-                if (!children[0]->getAsTyped()->isFloatingDomain())
-                    return aggrNode;
                 if (children[2]->getAsTyped()->getBasicType() == EbtBool) {
-                    newConstArray[comp].setDConst(childConstUnions[2][arg2comp].getBConst()
-                        ? childConstUnions[1][arg1comp].getDConst()
-                        : childConstUnions[0][arg0comp].getDConst());
+                    newConstArray[comp] = childConstUnions[2][arg2comp].getBConst()
+                        ? childConstUnions[1][arg1comp]
+                        : childConstUnions[0][arg0comp];
                 } else {
+                    if (!children[0]->getAsTyped()->isFloatingDomain())
+                        return aggrNode;
                     newConstArray[comp].setDConst(
                         childConstUnions[0][arg0comp].getDConst() * (1.0 - childConstUnions[2][arg2comp].getDConst()) +
                         childConstUnions[1][arg1comp].getDConst() *        childConstUnions[2][arg2comp].getDConst());
